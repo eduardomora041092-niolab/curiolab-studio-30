@@ -1232,3 +1232,16 @@ timestamp_local,level,message
 2026-11-29T18:54:15-05:00,INFO,092 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-092/CurioLab_092.mp4
 2026-11-29T18:54:18-05:00,ERROR,093 public URL not verified https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4
 2026-11-29T18:55:26-05:00,INFO,093 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4
+2026-11-29T18:56:08-05:00,INFO,"etapa pre-create: PASS ocupados 0/10, crear 6, en espera 0"
+2026-11-29T18:56:21-05:00,INFO,091 youtube 6b0cbba3fdca5b489414ebd6 scheduled 
+2026-11-29T18:56:27-05:00,INFO,091 tiktok 6b0cbba93e3c740122fa2e9e scheduled 
+2026-11-29T18:56:34-05:00,INFO,092 youtube 6b0cbbb0fdca5b489414efa5 scheduled 
+2026-11-29T18:56:40-05:00,INFO,092 tiktok 6b0cbbb629c771e720ebc9f3 scheduled 
+2026-11-29T18:56:58-05:00,ERROR,create_post 093 youtube falló: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-29T18:56:58-05:00,ERROR,etapa scheduling: FAIL create_post 093 youtube: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+2026-11-29T18:58:09-05:00,ERROR,etapa confirm: FAIL 2 sin programar tras crear
+2026-11-29T18:58:09-05:00,INFO,confirm_1541402f6d85: recent.json reutiliza el texto JSON idéntico de la respuesta real (mismos 4 posts que open.json) con su propio rateLimit real
+2026-11-29T18:59:19-05:00,INFO,"etapa reconcile: PASS pre-create_8171d0de986d: cola vacía, límite 10"
+2026-11-29T18:59:19-05:00,INFO,etapa metrics: SKIP temporada 2 sin publicaciones aún
+2026-11-29T18:59:19-05:00,INFO,"etapa pre-create: PASS plan 6 posts, capacidad 9"
+2026-11-29T18:59:19-05:00,INFO,"etapa confirm: PASS confirm_1541402f6d85: 4 creados verificados (091, 092 YT+TT), sin duplicados"

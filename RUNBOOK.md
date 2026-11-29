@@ -11,7 +11,35 @@ ejecución nunca debe crear publicaciones duplicadas.
 - PROHIBIDO: usar Metricool; tocar NIO LAB u otras marcas; editar o borrar publicaciones existentes;
   activar planes o funciones de pago; usar créditos de vidIQ para generar audio o vídeo; publicar fuera
   del calendario; publicar dos veces el mismo vídeo en un mismo canal.
-- Ventana del experimento: del 2026-10-20 al 2026-11-18 (America/New_York).
+- Ventana activa: **Temporada 2, del 2026-11-30 al 2027-02-27** (America/New_York), vídeos 091–360, tope duro de 270
+  (`pipeline/config.json` → `season`). La temporada 1 (001–090, 2026-10-20 a 2026-11-18) está cerrada: no se toca.
+
+## Temporada 2 — reglas adicionales (autorización del dueño del 2026-11-29, ver DEPENDENCIAS.md)
+- **Voz latino neutra:** cada `template/videos/vNNN.py` desde 091 declara `LANG = "es-419"` (Kokoro con fonética
+  latinoamericana, seseo). Con `"es"` sonaba como en España (θ). El QA editorial falla si falta.
+- **Léxico latino neutro:** el QA rechaza términos de uso de España (`SPAIN_ONLY` en queue_editorial.py: muelle→resorte,
+  móvil→celular, coche→auto, ordenador→computadora, grifo→llave del agua, gafas→lentes, vosotros…).
+- **Experimento `pregunta_situada` (091–120), UN solo cambio:** `status` da para cada vídeo `brazo` y `tipo_gancho`.
+  - Brazo **A** (control): la primera frase es una pregunta **definitoria** que empieza por «¿Cómo funciona…?», «¿Qué es…?»,
+    «¿Qué son…?», «¿Qué hace…?», «¿Para qué sirve…?» o «¿Cómo se hace…?».
+  - Brazo **B** (tratamiento): pregunta **situada**: una situación cotidiana que el espectador vivió + el comportamiento
+    visible («¿Por qué el metal se siente más frío que la madera?»); nunca con esos comienzos definitorios.
+  - Todo lo demás es idéntico en ambos brazos: acción desde 0 s, ≤ 33 s, gancho ≤ 12 palabras, cierre «Sígueme para…» de
+    T1, título y texto de la publicación (en T2 el texto ya no lleva el gancho). El QA comprueba el brazo (`arm_ok`).
+  - En `visual_review.md` añade `Gancho situado: sí` (B) o `Gancho definitorio: sí` (A).
+  - Cada ficha del calendario trae `cambio`, `respaldo`, `evidencia` (DATO / HIPÓTESIS) y `metrica`: respétalas.
+- **Decisión del experimento:** en cada ejecución, `python3 pipeline/daily.py compare-arms 72h`. Cuando `decision` deje de
+  ser null (≥ 10 vídeos por brazo medidos en TikTok a ~72 h, previsto ~2026-12-13): escribe en `pipeline/editorial.json`
+  `experiment.decision` (con la salida completa) y `rules.hook_type` = "situada" si la decisión es "B"; si es
+  "sin diferencia", deja "situada" y márcalo como HIPÓTESIS no confirmada. Anótalo en `logs/editorial_log.md`.
+  Desde 121 se usa `rules.hook_type`. Un cambio editorial NUEVO solo se introduce después de esa decisión, de uno en uno,
+  con su ficha (dato que lo respalda o HIPÓTESIS + métrica) en editorial_log.md; nunca dos a la vez.
+- **Métricas de YouTube que faltan:** Buffer no da «decidió ver» ni «porcentaje medio visto»; anótalo así en cada
+  informe. No uses TikTok como sustituto de esas métricas de YouTube.
+- **Límite diario de YouTube en Buffer:** el 2026-11-29 Buffer rechazó un tercer Short de YouTube para el 2026-11-30 con
+  «Limit reached: … maximum number of posts YouTube allows in a day (2)». Si vuelve a ocurrir: `record … failed`, el
+  plan se detiene; NO cambies la fecha, la hora ni el modo para esquivarlo; repórtalo con ❌ y el texto exacto.
+  El post de TikTok del mismo vídeo se crea igualmente en la siguiente ejecución.
 
 ## 0. Preparación
 1. `git clone --depth 1 --single-branch -b main https://github.com/eduardomora041092-niolab/curiolab-studio-30 curiolab && cd curiolab`.
@@ -35,7 +63,7 @@ paso 7 (después del push y de comprobar la copia en Drive), también si la ejec
 
 ## 1. Guarda de fechas
 `python3 pipeline/daily.py guard`
-- `ENDED`: haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
+- `ENDED` (después del 2027-02-27 o con los 270 vídeos de T2 publicados): haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
   "CurioLab — producción diaria" con `update_trigger` (enabled=false), registra `daily.py log INFO "experimento finalizado"`, exporta, haz push, ejecuta `lock release` y termina con
   el mensaje "✅ CurioLab: experimento finalizado".
 - `WAITING`: no hagas nada más que `lock release` y termina.

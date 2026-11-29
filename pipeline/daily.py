@@ -407,7 +407,12 @@ def cmd_export(_):
         r["archivo"] = v.get("media_url") or ""
         if v["estado"] == "PUBLISHED": r["notas"] = ""
     with open(f"{REPO}/calendar/CurioLab_calendario_90.csv", "w", newline="", encoding="utf-8-sig") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(cal[0].keys())); w.writeheader(); w.writerows(cal)
+        fields = list(dict.fromkeys(k for r in cal for k in r))   # season-2 rows carry extra ficha fields
+        w = csv.DictWriter(fh, fieldnames=fields, restval=""); w.writeheader(); w.writerows(cal)
+    t2 = [r for r in cal if r.get("temporada") == 2]
+    if t2:
+        with open(f"{REPO}/calendar/CurioLab_T2_calendario_270.csv", "w", newline="", encoding="utf-8-sig") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(t2[0].keys()), restval=""); w.writeheader(); w.writerows(t2)
     counts = {}
     for r in cal: counts[r["estado"]] = counts.get(r["estado"], 0) + 1
     L = ["# CurioLab Studio 30 — Manifiesto maestro", "", f"Actualizado: {now_local().isoformat(timespec='minutes')} (America/New_York) · Costo real: US$0", "",

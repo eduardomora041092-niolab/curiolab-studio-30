@@ -1,9 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-11-19T06:49-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-11-29T18:59-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
+- **PLANNED**: 267
+- **PRODUCED**: 3
 - **PUBLISHED**: 90
 
 ## Vídeos con actividad
@@ -100,6 +102,9 @@ Actualizado: 2026-11-19T06:49-05:00 (America/New_York) · Costo real: US$0
 | 088 | 2026-11-18 | ¿Cómo funciona una tecla de teclado mecánico? | PUBLISHED | — | — | PASS 29.0 s -15.7 LUFS |
 | 089 | 2026-11-18 | ¿Cómo se ajusta una llave inglesa? | PUBLISHED | — | — | PASS 27.9 s -15.7 LUFS |
 | 090 | 2026-11-18 | ¿Cómo trepa un gecko por el cristal? | PUBLISHED | — | — | PASS 28.667 s -15.7 LUFS |
+| 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PRODUCED | — | — | PASS 28.067 s -15.8 LUFS |
+| 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PRODUCED | — | — | PASS 29.033 s -15.6 LUFS |
+| 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PRODUCED | — | — | PASS 27.133 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -193,3 +198,273 @@ Actualizado: 2026-11-19T06:49-05:00 (America/New_York) · Costo real: US$0
 - 088 · 2026-11-18 · Mecanismo · ¿Cómo funciona una tecla de teclado mecánico? · PUBLISHED
 - 089 · 2026-11-18 · Mecanismo · ¿Cómo se ajusta una llave inglesa? · PUBLISHED
 - 090 · 2026-11-18 · Ciencia · ¿Cómo trepa un gecko por el cristal? · PUBLISHED
+- 091 · 2026-11-30 · Mecanismo · ¿Cómo se cierra el velcro? · PRODUCED
+- 092 · 2026-11-30 · Mecanismo · ¿Cómo sabe el celular que lo giraste? · PRODUCED
+- 093 · 2026-11-30 · Ciencia · ¿Por qué el metal se siente más frío que la madera? · PRODUCED
+- 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PLANNED
+- 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PLANNED
+- 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PLANNED
+- 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PLANNED
+- 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PLANNED
+- 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PLANNED
+- 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PLANNED
+- 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PLANNED
+- 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PLANNED
+- 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PLANNED
+- 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PLANNED
+- 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PLANNED
+- 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PLANNED
+- 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PLANNED
+- 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PLANNED
+- 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PLANNED
+- 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PLANNED
+- 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PLANNED
+- 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PLANNED
+- 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PLANNED
+- 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PLANNED
+- 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PLANNED
+- 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PLANNED
+- 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PLANNED
+- 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PLANNED
+- 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PLANNED
+- 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PLANNED
+- 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PLANNED
+- 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PLANNED
+- 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PLANNED
+- 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PLANNED
+- 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PLANNED
+- 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PLANNED
+- 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PLANNED
+- 128 · 2026-12-12 · Mecanismo · ¿Cómo avanza un carrito de juguete a fricción? · PLANNED
+- 129 · 2026-12-12 · Ciencia · ¿Por qué flotan los astronautas? · PLANNED
+- 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PLANNED
+- 131 · 2026-12-13 · Mecanismo · ¿Cómo gira una rueda de la fortuna? · PLANNED
+- 132 · 2026-12-13 · Ciencia · ¿Por qué duele la cabeza al comer helado rápido? · PLANNED
+- 133 · 2026-12-14 · Mecanismo · ¿Cómo se sumerge un submarino? · PLANNED
+- 134 · 2026-12-14 · Mecanismo · ¿Cómo lee la música un tocadiscos? · PLANNED
+- 135 · 2026-12-14 · Ciencia · ¿Por qué se oxida el hierro? · PLANNED
+- 136 · 2026-12-15 · Mecanismo · ¿Cómo saca un espresso una cafetera de presión? · PLANNED
+- 137 · 2026-12-15 · Mecanismo · ¿Cómo enciende la gasolina una bujía? · PLANNED
+- 138 · 2026-12-15 · Ciencia · ¿Por qué el hielo seco echa humo? · PLANNED
+- 139 · 2026-12-16 · Mecanismo · ¿Por qué el lavabo tiene un tubo en forma de U? · PLANNED
+- 140 · 2026-12-16 · Mecanismo · ¿Cómo enfría un cuarto el aire acondicionado? · PLANNED
+- 141 · 2026-12-16 · Ciencia · ¿Por qué no hay sonido en el espacio? · PLANNED
+- 142 · 2026-12-17 · Mecanismo · ¿Cómo cocina parejo un horno de convección? · PLANNED
+- 143 · 2026-12-17 · Mecanismo · ¿Cómo dispara una cámara de fotos con temporizador? · PLANNED
+- 144 · 2026-12-17 · Ciencia · ¿Por qué se pone café una manzana cortada? · PLANNED
+- 145 · 2026-12-18 · Mecanismo · ¿Cómo entrega el producto una máquina expendedora? · PLANNED
+- 146 · 2026-12-18 · Mecanismo · ¿Cómo cobra un peaje sin detenerte? · PLANNED
+- 147 · 2026-12-18 · Ciencia · ¿Cómo quita la grasa el jabón? · PLANNED
+- 148 · 2026-12-19 · Mecanismo · ¿Cómo mide la fiebre un termómetro de oído? · PLANNED
+- 149 · 2026-12-19 · Mecanismo · ¿Cómo corta el pasto una podadora? · PLANNED
+- 150 · 2026-12-19 · Ciencia · ¿Por qué los flamencos son rosados? · PLANNED
+- 151 · 2026-12-20 · Mecanismo · ¿Cómo vuela un helicóptero? · PLANNED
+- 152 · 2026-12-20 · Mecanismo · ¿Cómo alisa el pelo una plancha de cabello? · PLANNED
+- 153 · 2026-12-20 · Ciencia · ¿Por qué jadean los perros? · PLANNED
+- 154 · 2026-12-21 · Mecanismo · ¿Cómo gira un cubo de colores sin desarmarse? · PLANNED
+- 155 · 2026-12-21 · Mecanismo · ¿Por qué se baja el interruptor diferencial? · PLANNED
+- 156 · 2026-12-21 · Ciencia · ¿Por qué se arruga la piel en el agua? · PLANNED
+- 157 · 2026-12-22 · Mecanismo · ¿Cómo se mantiene quieto un dron en el aire? · PLANNED
+- 158 · 2026-12-22 · Mecanismo · ¿Cómo hace agujeros una perforadora de papel? · PLANNED
+- 159 · 2026-12-22 · Ciencia · ¿Cómo se forman las montañas? · PLANNED
+- 160 · 2026-12-23 · Mecanismo · ¿Cómo sopla un ventilador sin aspas? · PLANNED
+- 161 · 2026-12-23 · Mecanismo · ¿Cómo limpia el aire un purificador? · PLANNED
+- 162 · 2026-12-23 · Ciencia · ¿Por qué el diamante es tan duro? · PLANNED
+- 163 · 2026-12-24 · Mecanismo · ¿Cómo baja escaleras un resorte de juguete? · PLANNED
+- 164 · 2026-12-24 · Mecanismo · ¿Cómo se cierra un broche de presión? · PLANNED
+- 165 · 2026-12-24 · Ciencia · ¿Por qué parece haber agua en la carretera caliente? · PLANNED
+- 166 · 2026-12-25 · Mecanismo · ¿Cómo mide la presión un tensiómetro? · PLANNED
+- 167 · 2026-12-25 · Mecanismo · ¿Cómo limpia el agua un filtro de carbón? · PLANNED
+- 168 · 2026-12-25 · Ciencia · ¿Por qué los girasoles jóvenes siguen al Sol? · PLANNED
+- 169 · 2026-12-26 · Mecanismo · ¿Cómo copia una hoja una fotocopiadora? · PLANNED
+- 170 · 2026-12-26 · Mecanismo · ¿Cómo se abre la tapa deportiva de una botella? · PLANNED
+- 171 · 2026-12-26 · Ciencia · ¿Cómo sube el agua hasta la punta de un árbol? · PLANNED
+- 172 · 2026-12-27 · Mecanismo · ¿Cómo ayuda una polea a levantar peso? · PLANNED
+- 173 · 2026-12-27 · Mecanismo · ¿Cómo suena un silbato? · PLANNED
+- 174 · 2026-12-27 · Ciencia · ¿Por qué la Luna se ve más grande en el horizonte? · PLANNED
+- 175 · 2026-12-28 · Mecanismo · ¿Cómo se abre una caja fuerte? · PLANNED
+- 176 · 2026-12-28 · Mecanismo · ¿Cómo infla una bomba de aire eléctrica? · PLANNED
+- 177 · 2026-12-28 · Ciencia · ¿Por qué el mar se ve azul? · PLANNED
+- 178 · 2026-12-29 · Mecanismo · ¿Qué evita que un elevador caiga? · PLANNED
+- 179 · 2026-12-29 · Mecanismo · ¿Cómo funciona una tapa a prueba de niños? · PLANNED
+- 180 · 2026-12-29 · Ciencia · ¿Por qué un lápiz se ve quebrado dentro del agua? · PLANNED
+- 181 · 2026-12-30 · Mecanismo · ¿Cómo empuja un motor a reacción? · PLANNED
+- 182 · 2026-12-30 · Mecanismo · ¿Cómo encuentra metal un detector de metales? · PLANNED
+- 183 · 2026-12-30 · Ciencia · ¿Por qué la leche se derrama al hervir? · PLANNED
+- 184 · 2026-12-31 · Mecanismo · ¿Cómo mide la velocidad un velocímetro? · PLANNED
+- 185 · 2026-12-31 · Mecanismo · ¿Cómo suena una guitarra eléctrica? · PLANNED
+- 186 · 2026-12-31 · Ciencia · ¿Cómo siguen el camino las hormigas? · PLANNED
+- 187 · 2027-01-01 · Mecanismo · ¿Cómo levanta un auto un gato de tijera? · PLANNED
+- 188 · 2027-01-01 · Mecanismo · ¿Cómo manda internet un router wifi? · PLANNED
+- 189 · 2027-01-01 · Ciencia · ¿Por qué a veces vemos la Luna de día? · PLANNED
+- 190 · 2027-01-02 · Mecanismo · ¿Cómo reciben el sonido los audífonos inalámbricos? · PLANNED
+- 191 · 2027-01-02 · Mecanismo · ¿Cómo suelta un chicle una máquina de monedas? · PLANNED
+- 192 · 2027-01-02 · Ciencia · ¿Cómo respiran los peces bajo el agua? · PLANNED
+- 193 · 2027-01-03 · Mecanismo · ¿Cómo flota un tren de levitación magnética? · PLANNED
+- 194 · 2027-01-03 · Mecanismo · ¿Cómo se abre un portón eléctrico? · PLANNED
+- 195 · 2027-01-03 · Ciencia · ¿Por qué no se cae un trompo mientras gira? · PLANNED
+- 196 · 2027-01-04 · Mecanismo · ¿Cómo limpia el humo un catalizador? · PLANNED
+- 197 · 2027-01-04 · Mecanismo · ¿Cómo recarga la batería un auto híbrido al frenar? · PLANNED
+- 198 · 2027-01-04 · Ciencia · ¿Cómo se forma una costra? · PLANNED
+- 199 · 2027-01-05 · Mecanismo · ¿Cómo tritura una batidora de mano? · PLANNED
+- 200 · 2027-01-05 · Mecanismo · ¿Cómo tritura una licuadora? · PLANNED
+- 201 · 2027-01-05 · Ciencia · ¿Por qué pica el chile? · PLANNED
+- 202 · 2027-01-06 · Mecanismo · ¿Cómo corta una motosierra? · PLANNED
+- 203 · 2027-01-06 · Mecanismo · ¿Cómo se bloquea un candado de llave? · PLANNED
+- 204 · 2027-01-06 · Ciencia · ¿Por qué se pone duro el pan? · PLANNED
+- 205 · 2027-01-07 · Mecanismo · ¿Cómo sabe una arrocera que el arroz está listo? · PLANNED
+- 206 · 2027-01-07 · Mecanismo · ¿Por qué no se cae una grúa torre? · PLANNED
+- 207 · 2027-01-07 · Ciencia · ¿Por qué las plantas crecen hacia la luz? · PLANNED
+- 208 · 2027-01-08 · Mecanismo · ¿Cómo ve en la oscuridad una cámara de seguridad? · PLANNED
+- 209 · 2027-01-08 · Mecanismo · ¿Cómo calienta el agua un calentador? · PLANNED
+- 210 · 2027-01-08 · Ciencia · ¿Cómo duermen los delfines? · PLANNED
+- 211 · 2027-01-09 · Mecanismo · ¿Cómo dispara agua una pistola de agua? · PLANNED
+- 212 · 2027-01-09 · Mecanismo · ¿Cómo cambia de color un semáforo a tiempo? · PLANNED
+- 213 · 2027-01-09 · Ciencia · ¿Por qué el aceite y el agua no se mezclan? · PLANNED
+- 214 · 2027-01-10 · Mecanismo · ¿Cómo marca lo horizontal un nivel de burbuja? · PLANNED
+- 215 · 2027-01-10 · Mecanismo · ¿Cómo se infla solo un chaleco salvavidas? · PLANNED
+- 216 · 2027-01-10 · Ciencia · ¿Qué es una estrella fugaz? · PLANNED
+- 217 · 2027-01-11 · Mecanismo · ¿Cómo avisa un sensor de estacionamiento? · PLANNED
+- 218 · 2027-01-11 · Mecanismo · ¿Cómo funciona una pantalla de tinta electrónica? · PLANNED
+- 219 · 2027-01-11 · Ciencia · ¿Por qué tu voz grabada suena distinta? · PLANNED
+- 220 · 2027-01-12 · Mecanismo · ¿Cómo absorben los baches los amortiguadores? · PLANNED
+- 221 · 2027-01-12 · Mecanismo · ¿Cómo cuenta personas un torniquete del metro? · PLANNED
+- 222 · 2027-01-12 · Ciencia · ¿Por qué hay eclipses? · PLANNED
+- 223 · 2027-01-13 · Mecanismo · ¿Cómo vibra un control de videojuegos? · PLANNED
+- 224 · 2027-01-13 · Mecanismo · ¿Cómo revela la foto una cámara instantánea? · PLANNED
+- 225 · 2027-01-13 · Ciencia · ¿Por qué suena una copa al frotar el borde? · PLANNED
+- 226 · 2027-01-14 · Mecanismo · ¿Cómo levanta un auto un gato hidráulico? · PLANNED
+- 227 · 2027-01-14 · Mecanismo · ¿Cómo te sostiene un colchón de resortes? · PLANNED
+- 228 · 2027-01-14 · Ciencia · ¿Por qué un imán atrae al hierro? · PLANNED
+- 229 · 2027-01-15 · Mecanismo · ¿Cómo giran distinto las ruedas en una curva? · PLANNED
+- 230 · 2027-01-15 · Mecanismo · ¿Cómo mide tu velocidad un radar? · PLANNED
+- 231 · 2027-01-15 · Ciencia · ¿Por qué sube un globo de helio? · PLANNED
+- 232 · 2027-01-16 · Mecanismo · ¿Cómo recibe canales una antena de TV? · PLANNED
+- 233 · 2027-01-16 · Mecanismo · ¿Cómo te ayuda a pedalear una bici eléctrica? · PLANNED
+- 234 · 2027-01-16 · Ciencia · ¿Por qué pega el pegamento? · PLANNED
+- 235 · 2027-01-17 · Mecanismo · ¿Cómo lee un código QR la cámara? · PLANNED
+- 236 · 2027-01-17 · Mecanismo · ¿Por qué el tren no se sale de la vía en las curvas? · PLANNED
+- 237 · 2027-01-17 · Ciencia · ¿Cómo hacen miel las abejas? · PLANNED
+- 238 · 2027-01-18 · Mecanismo · ¿Cómo cambian las notas los pistones de una trompeta? · PLANNED
+- 239 · 2027-01-18 · Mecanismo · ¿Cómo detecta el movimiento un sensor de luz? · PLANNED
+- 240 · 2027-01-18 · Ciencia · ¿Por qué la clara se pone blanca al cocinarla? · PLANNED
+- 241 · 2027-01-19 · Mecanismo · ¿Cómo gira una patineta al inclinarte? · PLANNED
+- 242 · 2027-01-19 · Mecanismo · ¿Cómo guarda archivos una memoria USB? · PLANNED
+- 243 · 2027-01-19 · Ciencia · ¿Por qué estornudamos? · PLANNED
+- 244 · 2027-01-20 · Mecanismo · ¿Cómo sabe el mouse hacia dónde lo mueves? · PLANNED
+- 245 · 2027-01-20 · Mecanismo · ¿Cómo pega una engrapadora de pared? · PLANNED
+- 246 · 2027-01-20 · Ciencia · ¿Por qué revienta una palomita de maíz? · PLANNED
+- 247 · 2027-01-21 · Mecanismo · ¿Cómo se mueve un motor de cuatro tiempos? · PLANNED
+- 248 · 2027-01-21 · Mecanismo · ¿Cómo cose una máquina de coser? · PLANNED
+- 249 · 2027-01-21 · Ciencia · ¿Por qué la menta se siente fría? · PLANNED
+- 250 · 2027-01-22 · Mecanismo · ¿Cómo protege un fusible? · PLANNED
+- 251 · 2027-01-22 · Mecanismo · ¿Cómo viaja la luz por la fibra óptica? · PLANNED
+- 252 · 2027-01-22 · Ciencia · ¿Por qué nos da hipo? · PLANNED
+- 253 · 2027-01-23 · Mecanismo · ¿Cómo sabe un termostato cuándo apagar la calefacción? · PLANNED
+- 254 · 2027-01-23 · Mecanismo · ¿Cómo funciona un exprimidor de palanca? · PLANNED
+- 255 · 2027-01-23 · Ciencia · ¿Cómo ven los murciélagos en la oscuridad? · PLANNED
+- 256 · 2027-01-24 · Mecanismo · ¿Cómo levanta cajas un montacargas? · PLANNED
+- 257 · 2027-01-24 · Mecanismo · ¿Cómo mide la gasolina el tanque de un auto? · PLANNED
+- 258 · 2027-01-24 · Ciencia · ¿Cómo se forma un fósil? · PLANNED
+- 259 · 2027-01-25 · Mecanismo · ¿Cómo se apaga solo un hervidor eléctrico? · PLANNED
+- 260 · 2027-01-25 · Mecanismo · ¿Cómo calienta un calentador eléctrico de aceite? · PLANNED
+- 261 · 2027-01-25 · Ciencia · ¿Por qué el vidrio es transparente? · PLANNED
+- 262 · 2027-01-26 · Mecanismo · ¿Cómo marca el tiempo un reloj de cuarzo? · PLANNED
+- 263 · 2027-01-26 · Mecanismo · ¿Cómo gira solo un aspersor de riego? · PLANNED
+- 264 · 2027-01-26 · Ciencia · ¿Por qué rompen las olas en la orilla? · PLANNED
+- 265 · 2027-01-27 · Mecanismo · ¿Cómo vuelve a tu mano un yoyo? · PLANNED
+- 266 · 2027-01-27 · Mecanismo · ¿Cómo se enciende una lámpara fluorescente? · PLANNED
+- 267 · 2027-01-27 · Ciencia · ¿Cómo caminan algunos insectos sobre el agua? · PLANNED
+- 268 · 2027-01-28 · Mecanismo · ¿Cómo pagas acercando la tarjeta? · PLANNED
+- 269 · 2027-01-28 · Mecanismo · ¿Cómo prepara el café una cafetera de goteo? · PLANNED
+- 270 · 2027-01-28 · Ciencia · ¿Por qué Marte es rojo? · PLANNED
+- 271 · 2027-01-29 · Mecanismo · ¿Cómo empuja el agua la hélice de un barco? · PLANNED
+- 272 · 2027-01-29 · Mecanismo · ¿Cómo toca una melodía una caja de música? · PLANNED
+- 273 · 2027-01-29 · Ciencia · ¿Por qué se nos pone la piel de gallina? · PLANNED
+- 274 · 2027-01-30 · Mecanismo · ¿Cómo suena una armónica? · PLANNED
+- 275 · 2027-01-30 · Mecanismo · ¿Cómo frena la caída un paracaídas? · PLANNED
+- 276 · 2027-01-30 · Ciencia · ¿Cómo te hacen ver mejor los lentes? · PLANNED
+- 277 · 2027-01-31 · Mecanismo · ¿Cómo forma figuras un caleidoscopio? · PLANNED
+- 278 · 2027-01-31 · Mecanismo · ¿Cómo destella el flash de una cámara? · PLANNED
+- 279 · 2027-01-31 · Ciencia · ¿Por qué el cielo se pone rojo al atardecer? · PLANNED
+- 280 · 2027-02-01 · Mecanismo · ¿Cómo baja el voltaje un cargador de celular? · PLANNED
+- 281 · 2027-02-01 · Mecanismo · ¿Cómo abre una tarjeta la puerta del hotel? · PLANNED
+- 282 · 2027-02-01 · Ciencia · ¿Cómo sabe una semilla hacia dónde crecer? · PLANNED
+- 283 · 2027-02-02 · Mecanismo · ¿Cómo se enrolla el cable de una aspiradora? · PLANNED
+- 284 · 2027-02-02 · Mecanismo · ¿Cómo saca agua del aire un deshumidificador? · PLANNED
+- 285 · 2027-02-02 · Ciencia · ¿Por qué el fuego es naranja y a veces azul? · PLANNED
+- 286 · 2027-02-03 · Mecanismo · ¿Cómo limpia un cepillo de dientes eléctrico? · PLANNED
+- 287 · 2027-02-03 · Mecanismo · ¿Cómo sabe la luz del refrigerador que abriste la puerta? · PLANNED
+- 288 · 2027-02-03 · Ciencia · ¿Cómo se forma la niebla? · PLANNED
+- 289 · 2027-02-04 · Mecanismo · ¿Cómo sube y baja una silla de oficina? · PLANNED
+- 290 · 2027-02-04 · Mecanismo · ¿Cómo abre una botella un destapador? · PLANNED
+- 291 · 2027-02-04 · Ciencia · ¿Por qué un géiser lanza agua? · PLANNED
+- 292 · 2027-02-05 · Mecanismo · ¿Cómo bate un batidor de manivela? · PLANNED
+- 293 · 2027-02-05 · Mecanismo · ¿Cómo gira las ruedas el volante? · PLANNED
+- 294 · 2027-02-05 · Ciencia · ¿Por qué no se cae un satélite? · PLANNED
+- 295 · 2027-02-06 · Mecanismo · ¿Cómo guarda datos un disco duro? · PLANNED
+- 296 · 2027-02-06 · Mecanismo · ¿Cómo sella una bolsa con cierre hermético? · PLANNED
+- 297 · 2027-02-06 · Ciencia · ¿Por qué brilla el Sol? · PLANNED
+- 298 · 2027-02-07 · Mecanismo · ¿Cómo golpea y gira un taladro percutor? · PLANNED
+- 299 · 2027-02-07 · Mecanismo · ¿Cómo forma la imagen una pantalla LCD? · PLANNED
+- 300 · 2027-02-07 · Ciencia · ¿Cómo borra el lápiz una goma? · PLANNED
+- 301 · 2027-02-08 · Mecanismo · ¿Cómo se plancha el pelo con aire caliente? · PLANNED
+- 302 · 2027-02-08 · Mecanismo · ¿Cómo se enciende la llama de una estufa de gas? · PLANNED
+- 303 · 2027-02-08 · Ciencia · ¿Cómo atrapa moscas una planta carnívora? · PLANNED
+- 304 · 2027-02-09 · Mecanismo · ¿Cómo funciona una puerta giratoria? · PLANNED
+- 305 · 2027-02-09 · Mecanismo · ¿Cómo funciona la caja de cambios de un auto? · PLANNED
+- 306 · 2027-02-09 · Ciencia · ¿Cómo se queda quieto en el aire un colibrí? · PLANNED
+- 307 · 2027-02-10 · Mecanismo · ¿Cómo cuenta tus pasos un reloj inteligente? · PLANNED
+- 308 · 2027-02-10 · Mecanismo · ¿Cómo suena un despertador de campana? · PLANNED
+- 309 · 2027-02-10 · Ciencia · ¿Por qué se dora el pan al tostarlo? · PLANNED
+- 310 · 2027-02-11 · Mecanismo · ¿Cómo funciona una llave de trinquete? · PLANNED
+- 311 · 2027-02-11 · Mecanismo · ¿Cómo marca la hora un reloj de péndulo? · PLANNED
+- 312 · 2027-02-11 · Ciencia · ¿Qué son las burbujas del agua hirviendo? · PLANNED
+- 313 · 2027-02-12 · Mecanismo · ¿Cómo frena una bisagra de cierre suave? · PLANNED
+- 314 · 2027-02-12 · Mecanismo · ¿Cómo pela un pelador de papas? · PLANNED
+- 315 · 2027-02-12 · Ciencia · ¿Cómo se forma el algodón de azúcar? · PLANNED
+- 316 · 2027-02-13 · Mecanismo · ¿Cómo marca el ritmo un metrónomo? · PLANNED
+- 317 · 2027-02-13 · Mecanismo · ¿Cómo sabe una llave de agua con sensor que acercaste las manos? · PLANNED
+- 318 · 2027-02-13 · Ciencia · ¿Cómo se forma el rocío? · PLANNED
+- 319 · 2027-02-14 · Mecanismo · ¿Cómo gira un avión en el aire? · PLANNED
+- 320 · 2027-02-14 · Mecanismo · ¿Cómo hace palomitas una máquina de palomitas? · PLANNED
+- 321 · 2027-02-14 · Ciencia · ¿Por qué el cielo de noche es oscuro? · PLANNED
+- 322 · 2027-02-15 · Mecanismo · ¿Cómo despega un cohete? · PLANNED
+- 323 · 2027-02-15 · Mecanismo · ¿Cómo se mueve un juguete de cuerda? · PLANNED
+- 324 · 2027-02-15 · Ciencia · ¿Por qué Saturno tiene anillos? · PLANNED
+- 325 · 2027-02-16 · Mecanismo · ¿Cómo rompe una nuez un cascanueces? · PLANNED
+- 326 · 2027-02-16 · Mecanismo · ¿Cómo sabe una farola que ya es de noche? · PLANNED
+- 327 · 2027-02-16 · Ciencia · ¿De dónde sale la arena de la playa? · PLANNED
+- 328 · 2027-02-17 · Mecanismo · ¿Cómo se abre un puente levadizo? · PLANNED
+- 329 · 2027-02-17 · Mecanismo · ¿Cómo imprime una impresora láser? · PLANNED
+- 330 · 2027-02-17 · Ciencia · ¿Por qué el helio cambia la voz? · PLANNED
+- 331 · 2027-02-18 · Mecanismo · ¿Cómo se esconde la cuchilla de un cúter? · PLANNED
+- 332 · 2027-02-18 · Mecanismo · ¿Cómo aprieta una pinza de ropa? · PLANNED
+- 333 · 2027-02-18 · Ciencia · ¿Por qué truena el hielo en una bebida? · PLANNED
+- 334 · 2027-02-19 · Mecanismo · ¿Cómo avanza un velero contra el viento? · PLANNED
+- 335 · 2027-02-19 · Mecanismo · ¿Cómo sube sola una persiana enrollable? · PLANNED
+- 336 · 2027-02-19 · Ciencia · ¿Cómo marca el norte una brújula? · PLANNED
+- 337 · 2027-02-20 · Mecanismo · ¿Cómo suena un timbre eléctrico? · PLANNED
+- 338 · 2027-02-20 · Mecanismo · ¿Cómo genera electricidad una represa? · PLANNED
+- 339 · 2027-02-20 · Ciencia · ¿Por qué se duerme una pierna? · PLANNED
+- 340 · 2027-02-21 · Mecanismo · ¿Cómo da energía una pila alcalina? · PLANNED
+- 341 · 2027-02-21 · Mecanismo · ¿Cómo afila un sacapuntas? · PLANNED
+- 342 · 2027-02-21 · Ciencia · ¿Por qué una hoja cae más lento que una piedra? · PLANNED
+- 343 · 2027-02-22 · Mecanismo · ¿Cómo derrite una pistola de silicona caliente? · PLANNED
+- 344 · 2027-02-22 · Mecanismo · ¿Cómo limpia solo un robot aspirador? · PLANNED
+- 345 · 2027-02-22 · Ciencia · ¿Cómo se forma un huracán? · PLANNED
+- 346 · 2027-02-23 · Mecanismo · ¿Cómo ves hacia afuera por una mirilla? · PLANNED
+- 347 · 2027-02-23 · Mecanismo · ¿Cómo mide una balanza de cocina con resorte? · PLANNED
+- 348 · 2027-02-23 · Ciencia · ¿Por qué los aviones dejan estelas blancas? · PLANNED
+- 349 · 2027-02-24 · Mecanismo · ¿Cómo sube un globo aerostático? · PLANNED
+- 350 · 2027-02-24 · Mecanismo · ¿Cómo enciende la luz un interruptor? · PLANNED
+- 351 · 2027-02-24 · Ciencia · ¿Por qué la nieve es blanca? · PLANNED
+- 352 · 2027-02-25 · Mecanismo · ¿Cómo mueve cosas una banda transportadora? · PLANNED
+- 353 · 2027-02-25 · Mecanismo · ¿Cómo mide el oxígeno un oxímetro de dedo? · PLANNED
+- 354 · 2027-02-25 · Ciencia · ¿Cómo encuentran presas los tiburones? · PLANNED
+- 355 · 2027-02-26 · Mecanismo · ¿Cómo evitan los frenos ABS que el auto derrape? · PLANNED
+- 356 · 2027-02-26 · Mecanismo · ¿Cómo brilla un foco incandescente? · PLANNED
+- 357 · 2027-02-26 · Ciencia · ¿Cómo se hace el queso? · PLANNED
+- 358 · 2027-02-27 · Mecanismo · ¿Cómo frena una bicicleta? · PLANNED
+- 359 · 2027-02-27 · Mecanismo · ¿Cómo fríe sin aceite una freidora de aire? · PLANNED
+- 360 · 2027-02-27 · Ciencia · ¿Por qué las burbujas de jabón tienen colores? · PLANNED

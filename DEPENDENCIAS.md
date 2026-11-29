@@ -43,3 +43,11 @@ no incluye nuevos gastos ni desactivar controles de seguridad."
 
 Si el control de seguridad deniega un paso, la ejecución lo registra (paso exacto y motivo) y lo notifica con ❌;
 no se intenta otra vía.
+
+
+## Temporada 2 — autorización del dueño (texto literal recibido el 2026-11-29 23:32 UTC)
+"Eduardo autorizó producir y programar la segunda temporada de CurioLab Studio 30: 270 Shorts nuevos, 3 al día por 90 días consecutivos, con el mismo flujo de YouTube Shorts y TikTok, horarios de publicación del primer experimento según Buffer en hora de Nueva York y voz latino neutra. Usa el repositorio y los canales existentes, no mezcles proyectos." … "Eduardo autoriza esta programación y la producción de la temporada, con herramientas y suscripciones existentes, sin compras nuevas."
+Alcance: vídeos 091–360 (tope 270), 2026-11-30 a 2027-02-27, canales de Buffer YouTube 6ad73b1a778b240e2f677dbf y TikTok
+6ad739bd778b240e2f677654 (organización 6ad737f3bb7377f2534a518d). Mismas dependencias fijadas por hash que la temporada 1;
+la voz latino neutra usa el mismo modelo Kokoro con `lang="es-419"` (sin descargas nuevas).
+Skills externos (yt-audit, yt-retention, yt-script): NO instalados; plan y paso de aprobación en docs/skills_install_plan.md.
