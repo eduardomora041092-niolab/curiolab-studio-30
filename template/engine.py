@@ -201,13 +201,14 @@ class Timeline:
         return Image.alpha_composite(fr.convert("RGBA"), ov).convert("RGB")
 
 # ---------- narration (Kokoro, local) ----------
-def tts(lines, voice, speed, wav_path, segs_path, gap=0.25):
+def tts(lines, voice, speed, wav_path, segs_path, gap=0.25, lang="es"):
+    """lang: espeak-ng code. "es" = Spanish of Spain (season 1); "es-419" = Latin American Spanish (season 2, seseo)."""
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
     out, segs, t, sr = [], [], 0.0, 24000
     for i, l in enumerate(lines):
-        s, sr = k.create(l, voice=voice, speed=speed, lang="es")
+        s, sr = k.create(l, voice=voice, speed=speed, lang=lang)
         d_ = len(s) / sr
         segs.append({"i": i, "text": l, "start": round(t, 3), "end": round(t + d_, 3)})
         out += [s, np.zeros(int(gap * sr), dtype=s.dtype)]; t += d_ + gap

@@ -59,7 +59,7 @@ def main():
     segs_p, wav = f"{work}/segs.json", f"{work}/narr.wav"
     # regenerate narration whenever ANY line changed (previously only the first line was compared)
     if not os.path.exists(segs_p) or [s["text"] for s in json.load(open(segs_p))] != list(spec.LINES):
-        segs = E.tts(spec.LINES, spec.VOICE, spec.SPEED, wav, segs_p)
+        segs = E.tts(spec.LINES, spec.VOICE, spec.SPEED, wav, segs_p, lang=getattr(spec, "LANG", "es"))
     segs = json.load(open(segs_p))
     if "--preview" in sys.argv:
         times = [round(s["start"] + 0.75 * (s["end"] - s["start"]), 2) for s in segs]

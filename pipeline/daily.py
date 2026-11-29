@@ -23,7 +23,14 @@ from zoneinfo import ZoneInfo
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("America/New_York")
-START, END = dt.date(2026, 10, 20), dt.date(2026, 11, 18)
+CONFIG_PATH = os.path.join(REPO, "pipeline", "config.json")
+SEASON = (json.load(open(CONFIG_PATH)).get("season") or {}) if os.path.exists(CONFIG_PATH) else {}
+# Active season window (season 2: 2026-11-30 .. 2027-02-27, ids 091..360, hard cap 270 videos). Season 1 was 001..090.
+START = dt.date.fromisoformat(SEASON.get("start", "2026-10-20")); END = dt.date.fromisoformat(SEASON.get("end", "2026-11-18"))
+FIRST_ID, LAST_ID = SEASON.get("first_id", "001"), SEASON.get("last_id", "090"); MAX_VIDEOS = SEASON.get("max_videos", 90)
+
+def in_season(vid):
+    return FIRST_ID <= vid <= LAST_ID
 STATE = f"{REPO}/pipeline/state.json"
 CAL = f"{REPO}/calendar/calendar.json"
 CHANNELS = {"youtube": "6ad73b1a778b240e2f677dbf", "tiktok": "6ad739bd778b240e2f677654"}
@@ -43,6 +50,9 @@ def save(p, obj):
 
 def state():
     st = load(STATE)
+    if st is not None:
+        for r in load(CAL):   # season-2 calendar rows appended after state.json was created
+            st["videos"].setdefault(r["id"], {"estado": r["estado"], "posts": {}, "qa": None, "media_url": None, "errors": []})
     if st is None:
         st = {"videos": {r["id"]: {"estado": r["estado"], "posts": {}, "qa": None, "media_url": None, "errors": []} for r in load(CAL)}}
     return st
@@ -71,7 +81,8 @@ def cmd_stage(args):
 def cmd_guard(_):
     today = now_local().date()
     st = state()
-    done = all(v["estado"] == "PUBLISHED" for v in st["videos"].values())
+    ids = [k for k in st["videos"] if in_season(k)]
+    done = bool(ids) and all(st["videos"][k]["estado"] == "PUBLISHED" for k in ids)
     print("ENDED" if today > END or done else ("WAITING" if today < START else "ACTIVE"))
 
 def published_platforms(v):
@@ -81,9 +92,12 @@ def cmd_status(args):
     # default: everything due through TOMORROW (one day of production slack); publishing respects the Buffer limit
     day = dt.date.fromisoformat(args[1]) if len(args) > 1 and args[0] in ("--date", "--through") else now_local().date() + dt.timedelta(days=1)
     cal = {r["id"]: r for r in load(CAL)}; st = state(); out = []
+    season_ids = [k for k in cal if in_season(k)]
+    if len(season_ids) > MAX_VIDEOS:   # hard cap of the season (270): never plan more than authorised
+        print(f"BLOCKED: calendario con {len(season_ids)} vídeos en la temporada > tope {MAX_VIDEOS}"); sys.exit(3)
     for vid, r in cal.items():
-        if dt.date.fromisoformat(r["fecha"]) > day: continue
-        v = st["videos"][vid]
+        if not in_season(vid) or dt.date.fromisoformat(r["fecha"]) > day or dt.date.fromisoformat(r["fecha"]) > END: continue
+        v = st["videos"].setdefault(vid, {"estado": "PLANNED", "posts": {}, "qa": None, "media_url": None, "errors": []})
         missing = [p for p in CHANNELS if p not in published_platforms(v)]
         if not missing: continue
         spec = os.path.exists(f"{REPO}/template/videos/v{vid}.py")
@@ -91,6 +105,7 @@ def cmd_status(args):
         if not spec and sum(1 for o in out if "spec" in o["needs"]) >= MAX_NEW_PER_RUN: continue
         out.append({"id": vid, "fecha": r["fecha"], "slot": r["slot"], "titulo": r["titulo"], "categoria": r["categoria"],
                     "gancho": r["gancho"], "concepto_visual": r["concepto_visual"], "estado": v["estado"],
+                    "brazo": r.get("brazo"), "tipo_gancho": r.get("tipo_gancho"), "ficha": {k: r.get(k) for k in ("cambio", "respaldo", "evidencia", "metrica")},
                     "needs": [n for n, c in (("spec", not spec), ("render", not (mp4 and v["qa"] and v["qa"]["all_pass"])),
                                              ("host", not v["media_url"]), ("publish", True)) if c],
                     "missing_platforms": missing, "overdue": dt.date.fromisoformat(r["fecha"]) < day})
@@ -111,7 +126,7 @@ def cmd_render(args):
     # editorial rules derived from metrics (pipeline/editorial.json); they apply from rules.applies_from onwards
     import importlib.util, queue_editorial as QE
     sp = importlib.util.spec_from_file_location("spec", spec); mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
-    ok, info = QE.editorial_check(vid, mod.LINES, qa["duration_s"])
+    ok, info = QE.editorial_check(vid, mod.LINES, qa["duration_s"], spec=mod)
     if ok is not None:
         v["qa"]["editorial"] = info; v["qa"]["editorial_pass"] = ok
         qa["editorial"] = info; qa["all_pass"] = qa["all_pass"] and ok; v["qa"]["all_pass"] = qa["all_pass"]
@@ -162,7 +177,8 @@ def caption(vid, now=None):
     if rules.get("applies_from") and vid < rules["applies_from"] and ed.get("rules_before"):
         rules = ed["rules_before"]   # never retroactive: videos before applies_from keep the rules they were made with
     cta = bool(rules.get("caption_cta"))          # editorial rule R2 (metrics-driven)
-    text = f"{r['gancho']} {r['titulo']}\n\nExplicado en menos de 35 segundos." + (f"\n\n{CTA_LINE}" if cta else "") + f"\n\n{tags} #Shorts"
+    lead = "" if in_season(vid) and FIRST_ID >= "091" else f"{r['gancho']} "   # season 2: caption identical for both hook arms
+    text = f"{lead}{r['titulo']}\n\nExplicado en menos de 35 segundos." + (f"\n\n{CTA_LINE}" if cta else "") + f"\n\n{tags} #Shorts"
     due = dt.datetime.combine(dt.date.fromisoformat(r["fecha"]), dt.time.fromisoformat(SLOT_TIMES[r["slot"]]), TZ)
     # Calendar slot in the future -> scheduled for that slot (normal design). Slot already passed -> shareNow.
     # If a safety check denies an action, it is recorded and reported; it is never worked around.
@@ -284,6 +300,40 @@ def cmd_compare(args):
               f"prop. media vista {statistics.median(tt_prop):.0%}" if tt_prop else f"  sin datos en esta franja (n=0)", end="")
         print(f", YT vistas {med(yt_views)}" if tt_prop else "")
 
+def cmd_compare_arms(args):
+    """compare-arms [72h|24h] -> season-2 hook experiment: arm A (definitional question) vs arm B (situated question),
+    per-video exact ages and medians. TikTok 'prop. media vista' = average watch time / duration (NOT completion).
+    YouTube 'stayed to watch' and 'average percentage viewed' are NOT in Buffer: they need the YouTube Studio export."""
+    import statistics
+    band = args[0] if args else "72h"; lo, hi = BANDS[band]; centre = 72 if band == "72h" else 24
+    ed = load(f"{REPO}/pipeline/editorial.json", {}) or {}; arms = (ed.get("experiment") or {}).get("arms") or {}
+    sent = load(SENT_AT, {}) or {}; st = state(); best = {}
+    if os.path.exists(f"{REPO}/logs/metrics.csv"):
+        rows = {}
+        for r in csv.DictReader(open(f"{REPO}/logs/metrics.csv")):
+            if r["post_id"] not in sent or r["video_id"] not in arms: continue
+            a = (dt.datetime.fromisoformat(r["captured_local"]) - dt.datetime.fromisoformat(sent[r["post_id"]].replace("Z", "+00:00"))).total_seconds() / 3600
+            if lo <= a <= hi: rows.setdefault((r["video_id"], r["platform"], r["captured_local"]), {"age": a})[r["metric"]] = float(r["value"])
+        for (v, p, c), m in rows.items():
+            if (v, p) not in best or abs(m["age"] - centre) < abs(best[(v, p)]["age"] - centre): best[(v, p)] = m
+    out = {"band": band, "arms": {}, "missing": "YouTube: decidió ver y porcentaje medio visto requieren export de YouTube Studio"}
+    for arm in ("A", "B"):
+        ids = sorted(v for v, a in arms.items() if a == arm); prop, ytv = [], []
+        for v in ids:
+            t, y = best.get((v, "tiktok")), best.get((v, "youtube")); d = (st["videos"].get(v, {}).get("qa") or {}).get("duration_s")
+            if t and d: prop.append(t.get("averageTimeWatched", 0) / d)
+            if y: ytv.append(y.get("views", 0))
+        out["arms"][arm] = {"ids": ids, "n_tt": len(prop), "n_yt": len(ytv),
+                            "tt_prop_media_vista_mediana": round(statistics.median(prop), 3) if prop else None,
+                            "yt_vistas_mediana": statistics.median(ytv) if ytv else None}
+    a, b = out["arms"]["A"], out["arms"]["B"]
+    ready = a["n_tt"] >= 10 and b["n_tt"] >= 10
+    out["decision"] = (None if not ready else
+        ("B" if (b["tt_prop_media_vista_mediana"] - a["tt_prop_media_vista_mediana"] >= 0.02 and
+                 (a["yt_vistas_mediana"] is None or b["yt_vistas_mediana"] is None or b["yt_vistas_mediana"] >= 0.9 * a["yt_vistas_mediana"]))
+         else "sin diferencia"))
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
 LOCK_TTL = dt.timedelta(hours=2)
 
 def cmd_lock(args):
@@ -378,6 +428,6 @@ def cmd_export(_):
 
 if __name__ == "__main__":
     {"guard": cmd_guard, "status": cmd_status, "render": cmd_render, "host": cmd_host, "caption": cmd_caption,
-     "record": cmd_record, "lock": cmd_lock, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage,
+     "record": cmd_record, "lock": cmd_lock, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "compare-arms": cmd_compare_arms, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage,
      **{k: (lambda a, k=k: getattr(__import__("queue_editorial"), "cmd_" + k.replace("-", "_"))(a))
         for k in ("snapshot-query", "snapshot-links", "queue", "create-next", "editorial", "cycle")}}[sys.argv[1]](sys.argv[2:])

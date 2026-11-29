@@ -541,7 +541,25 @@ def cmd_editorial(_):
         D.log("INFO", f"editorial: cambios {changed} aplican desde {rules['applies_from']}")
     print(json.dumps({k: out[k] for k in ("rules", "reasons", "evaluation", "videos_measured")}, ensure_ascii=False, indent=1))
 
-def editorial_check(vid, lines, duration_s):
+# Season 2 (091+): Latin-American neutral Spanish. Words of Spain-only usage found in season-1 scripts (27/90 used them).
+SPAIN_ONLY = ["muelle", "muelles", "móvil", "móviles", "coche", "coches", "ordenador", "ordenadores", "grifo", "grifos",
+              "vosotros", "vosotras", "vuestro", "vuestra", "zumo", "patata", "patatas", "coger", "gafas", "frigorífico",
+              "mando a distancia", "pajita", "tirita", "chaval", "guay", "vale?"]
+DEFINITIONAL = re.compile(r"^¿\s*(cómo funciona|qué es|qué son|qué hace|para qué sirve|cómo se hace)\b", re.I)
+
+def season2_check(vid, lines, spec):
+    """Extra season-2 checks: voice language, lexicon, hook arm (A definitional / B situated) of the experiment."""
+    ed = D.load(EDITORIAL, None) or {}; ex = ed.get("experiment") or {}
+    text = " ".join(lines).lower()
+    bad = [w for w in SPAIN_ONLY if re.search(r"(?<![\wáéíóúñ])" + re.escape(w.rstrip("?")) + r"(?![\wáéíóúñ])", text)]
+    arm = (ex.get("arms") or {}).get(vid) or ("A" if (ed.get("rules") or {}).get("hook_type") == "definitoria" else "B")
+    q = lines[0].strip(); is_def = bool(DEFINITIONAL.match(q))
+    res = {"tts_lang": getattr(spec, "LANG", None), "lang_ok": getattr(spec, "LANG", None) == "es-419",
+           "spain_only_words": bad, "lexicon_ok": not bad, "arm": arm, "hook_definitional": is_def,
+           "arm_ok": is_def if arm == "A" else not is_def}
+    return res["lang_ok"] and res["lexicon_ok"] and res["arm_ok"], res
+
+def editorial_check(vid, lines, duration_s, spec=None):
     """Used by `daily.py render`: True/False/None (None = rules do not apply to this video)."""
     ed = D.load(EDITORIAL, None)
     if not ed or not ed["rules"].get("applies_from") or vid < ed["rules"]["applies_from"]: return None, {}
@@ -554,7 +572,10 @@ def editorial_check(vid, lines, duration_s):
         # experiment "gancho en acción": first line is ONE clear question (the in-action first scene is checked visually)
         q = lines[0].strip(); res["experiment"] = ex.get("name")
         res["hook_question_ok"] = q.startswith("¿") and q.endswith("?") and q.count("?") == 1
-        return res["duration_ok"] and res["hook_ok"] and res["hook_question_ok"], res
+        ok = res["duration_ok"] and res["hook_ok"] and res["hook_question_ok"]
+        if vid >= "091":
+            ok2, extra = season2_check(vid, lines, spec); res.update(extra); res["season2_ok"] = ok2; ok = ok and ok2
+        return ok, res
     return res["duration_ok"] and res["hook_ok"], res
 
 # ---------------------------------------------------------------- cycle evidence

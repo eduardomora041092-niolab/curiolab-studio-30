@@ -1218,3 +1218,17 @@ timestamp_local,level,message
 2026-11-19T06:49:26-05:00,INFO,"etapa pre-create: SKIP guard ENDED: experimento finalizado, nada que programar"
 2026-11-19T06:49:26-05:00,INFO,"etapa scheduling: SKIP guard ENDED: experimento finalizado, nada que programar"
 2026-11-19T06:49:26-05:00,INFO,"etapa confirm: SKIP guard ENDED: experimento finalizado, nada que programar"
+2026-11-29T18:49:41-05:00,INFO,091 QA all_pass=True
+2026-11-29T18:49:41-05:00,INFO,etapa production_091: PASS 28.067 s
+2026-11-29T18:49:42-05:00,INFO,093 QA all_pass=True
+2026-11-29T18:49:42-05:00,INFO,etapa production_093: PASS 27.133 s
+2026-11-29T18:49:45-05:00,INFO,092 QA all_pass=True
+2026-11-29T18:49:45-05:00,INFO,etapa production_092: PASS 29.033 s
+2026-11-29T18:51:42-05:00,INFO,091 QA all_pass=True
+2026-11-29T18:51:42-05:00,INFO,etapa production_091: PASS 28.067 s
+2026-11-29T18:51:46-05:00,INFO,092 QA all_pass=True
+2026-11-29T18:51:46-05:00,INFO,etapa production_092: PASS 29.033 s
+2026-11-29T18:53:10-05:00,INFO,091 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-091/CurioLab_091.mp4
+2026-11-29T18:54:15-05:00,INFO,092 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-092/CurioLab_092.mp4
+2026-11-29T18:54:18-05:00,ERROR,093 public URL not verified https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4
+2026-11-29T18:55:26-05:00,INFO,093 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4

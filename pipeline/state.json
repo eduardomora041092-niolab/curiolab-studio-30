@@ -7852,6 +7852,2274 @@
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-090/CurioLab_090.mp4",
    "errors": [],
    "duration_ms": 28667
+  },
+  "091": {
+   "estado": "PRODUCED",
+   "posts": {},
+   "qa": {
+    "all_pass": true,
+    "duration_s": 28.067,
+    "lufs": -15.8,
+    "checks": {
+     "resolution_1080x1920": true,
+     "fps_30": true,
+     "video_h264": true,
+     "audio_aac": true,
+     "duration_25_35s": true,
+     "duration_matches_narration": true,
+     "one_scene_per_line": true,
+     "segments_ordered": true,
+     "narration_ends_before_video": true,
+     "loudness_-17_to_-12_LUFS": true
+    },
+    "editorial": {
+     "duration_s": 28.067,
+     "target_max_s": 33.0,
+     "duration_ok": true,
+     "hook_words": 9,
+     "hook_max_words": 12,
+     "hook_ok": true,
+     "rules_updated": "2026-11-19T06:49:08-05:00",
+     "measured": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
+      "027",
+      "028",
+      "029",
+      "030",
+      "031",
+      "032",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "040",
+      "041",
+      "042",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "059",
+      "060",
+      "061",
+      "062",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088"
+     ],
+     "experiment": "pregunta_situada",
+     "hook_question_ok": true,
+     "tts_lang": "es-419",
+     "lang_ok": true,
+     "spain_only_words": [],
+     "lexicon_ok": true,
+     "arm": "B",
+     "hook_definitional": false,
+     "arm_ok": true,
+     "season2_ok": true
+    },
+    "editorial_pass": true
+   },
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-091/CurioLab_091.mp4",
+   "errors": []
+  },
+  "092": {
+   "estado": "PRODUCED",
+   "posts": {},
+   "qa": {
+    "all_pass": true,
+    "duration_s": 29.033,
+    "lufs": -15.6,
+    "checks": {
+     "resolution_1080x1920": true,
+     "fps_30": true,
+     "video_h264": true,
+     "audio_aac": true,
+     "duration_25_35s": true,
+     "duration_matches_narration": true,
+     "one_scene_per_line": true,
+     "segments_ordered": true,
+     "narration_ends_before_video": true,
+     "loudness_-17_to_-12_LUFS": true
+    },
+    "editorial": {
+     "duration_s": 29.033,
+     "target_max_s": 33.0,
+     "duration_ok": true,
+     "hook_words": 12,
+     "hook_max_words": 12,
+     "hook_ok": true,
+     "rules_updated": "2026-11-19T06:49:08-05:00",
+     "measured": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
+      "027",
+      "028",
+      "029",
+      "030",
+      "031",
+      "032",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "040",
+      "041",
+      "042",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "059",
+      "060",
+      "061",
+      "062",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088"
+     ],
+     "experiment": "pregunta_situada",
+     "hook_question_ok": true,
+     "tts_lang": "es-419",
+     "lang_ok": true,
+     "spain_only_words": [],
+     "lexicon_ok": true,
+     "arm": "B",
+     "hook_definitional": false,
+     "arm_ok": true,
+     "season2_ok": true
+    },
+    "editorial_pass": true
+   },
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-092/CurioLab_092.mp4",
+   "errors": []
+  },
+  "093": {
+   "estado": "PRODUCED",
+   "posts": {},
+   "qa": {
+    "all_pass": true,
+    "duration_s": 27.133,
+    "lufs": -15.7,
+    "checks": {
+     "resolution_1080x1920": true,
+     "fps_30": true,
+     "video_h264": true,
+     "audio_aac": true,
+     "duration_25_35s": true,
+     "duration_matches_narration": true,
+     "one_scene_per_line": true,
+     "segments_ordered": true,
+     "narration_ends_before_video": true,
+     "loudness_-17_to_-12_LUFS": true
+    },
+    "editorial": {
+     "duration_s": 27.133,
+     "target_max_s": 33.0,
+     "duration_ok": true,
+     "hook_words": 11,
+     "hook_max_words": 12,
+     "hook_ok": true,
+     "rules_updated": "2026-11-19T06:49:08-05:00",
+     "measured": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
+      "027",
+      "028",
+      "029",
+      "030",
+      "031",
+      "032",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "040",
+      "041",
+      "042",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "059",
+      "060",
+      "061",
+      "062",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088"
+     ],
+     "experiment": "pregunta_situada",
+     "hook_question_ok": true,
+     "tts_lang": "es-419",
+     "lang_ok": true,
+     "spain_only_words": [],
+     "lexicon_ok": true,
+     "arm": "B",
+     "hook_definitional": false,
+     "arm_ok": true,
+     "season2_ok": true
+    },
+    "editorial_pass": true
+   },
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4",
+   "errors": []
+  },
+  "094": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "095": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "096": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "097": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "098": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "099": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "100": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "101": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "102": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "103": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "104": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "105": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "106": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "107": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "108": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "109": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "110": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "111": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "112": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "113": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "114": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "115": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "116": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "117": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "118": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "119": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "120": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "121": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "122": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "123": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "124": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "125": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "126": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "127": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "128": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "129": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "130": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "131": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "132": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "133": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "134": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "135": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "136": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "137": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "138": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "139": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "140": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "141": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "142": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "143": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "144": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "145": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "146": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "147": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "148": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "149": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "150": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "151": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "152": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "153": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "154": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "155": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "156": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "157": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "158": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "159": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "160": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "161": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "162": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "163": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "164": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "165": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "166": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "167": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "168": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "169": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "170": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "171": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "172": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "173": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "174": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "175": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "176": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "177": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "178": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "179": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "180": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "181": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "182": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "183": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "184": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "185": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "186": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "187": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "188": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "189": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "190": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "191": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "192": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "193": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "194": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "195": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "196": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "197": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "198": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "199": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "200": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "201": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "202": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "203": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "204": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "205": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "206": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "207": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "208": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "209": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "210": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "211": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "212": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "213": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "214": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "215": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "216": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "217": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "218": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "219": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "220": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "221": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "222": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "223": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "224": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "225": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "226": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "227": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "228": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "229": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "230": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "231": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "232": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "233": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "234": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "235": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "236": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "237": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "238": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "239": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "240": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "241": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "242": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "243": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "244": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "245": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "246": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "247": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "248": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "249": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "250": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "251": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "252": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "253": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "254": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "255": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "256": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "257": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "258": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "259": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "260": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "261": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "262": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "263": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "264": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "265": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "266": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "267": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "268": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "269": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "270": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "271": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "272": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "273": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "274": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "275": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "276": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "277": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "278": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "279": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "280": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "281": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "282": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "283": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "284": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "285": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "286": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "287": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "288": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "289": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "290": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "291": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "292": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "293": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "294": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "295": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "296": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "297": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "298": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "299": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "300": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "301": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "302": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "303": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "304": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "305": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "306": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "307": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "308": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "309": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "310": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "311": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "312": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "313": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "314": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "315": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "316": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "317": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "318": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "319": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "320": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "321": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "322": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "323": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "324": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "325": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "326": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "327": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "328": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "329": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "330": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "331": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "332": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "333": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "334": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "335": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "336": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "337": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "338": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "339": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "340": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "341": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "342": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "343": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "344": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "345": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "346": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "347": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "348": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "349": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "350": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "351": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "352": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "353": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "354": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "355": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "356": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "357": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "358": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "359": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
+  },
+  "360": {
+   "estado": "PLANNED",
+   "posts": {},
+   "qa": null,
+   "media_url": null,
+   "errors": []
   }
  }
 }

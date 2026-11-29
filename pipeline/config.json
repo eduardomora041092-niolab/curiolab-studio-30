@@ -3,13 +3,29 @@
  "media_raw_base": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30",
  "drive_folder_id": "1TBANuVlSLiGgyTtx3yWWSwSuGtfKIVGV",
  "timezone": "America/New_York",
- "experiment_start": "2026-10-20",
- "experiment_end": "2026-11-18",
+ "experiment_start": "2026-11-30",
+ "experiment_end": "2027-02-27",
  "notes": "Cada MP4 vive en una rama huérfana media-NNN; URL = media_raw_base/media-NNN/CurioLab_NNN.mp4",
- "cycle_from_id": "010",
+ "cycle_from_id": "091",
  "buffer_free": {
   "scheduled_posts_limit_org": 10,
   "safety_margin": 1,
   "note": "límite consultado en cada ejecución (account.organizations.limits.scheduledPosts)"
+ },
+ "season": {
+  "n": 2,
+  "name": "Temporada 2",
+  "start": "2026-11-30",
+  "end": "2027-02-27",
+  "first_id": "091",
+  "last_id": "360",
+  "max_videos": 270,
+  "authorized": "2026-11-29 (Eduardo, ver DEPENDENCIAS.md)",
+  "tts_lang": "es-419"
+ },
+ "season1": {
+  "start": "2026-10-20",
+  "end": "2026-11-18",
+  "ids": "001-090"
  }
 }

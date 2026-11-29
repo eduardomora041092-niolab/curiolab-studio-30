@@ -5,7 +5,8 @@
   "hook_max_words": 12,
   "caption_cta": false,
   "weak_category": null,
-  "applies_from": "046"
+  "applies_from": "046",
+  "hook_type": "situada"
  },
  "reasons": [
   "R1: proporción media vista (visionado medio / duración) mediana TikTok 33% en 88 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
@@ -1169,23 +1170,48 @@
   "088"
  ],
  "experiment": {
-  "name": "gancho_en_accion",
-  "applies_from": "019",
-  "freeze_until": "027",
-  "change": "Desde el segundo 0 el objeto o fenómeno aparece YA en acción (sin pantalla de título ni objeto estático) y la primera frase es una única pregunta clara (≤ 9 palabras, empieza por ¿ y termina en ?).",
-  "kept": "R1 duración ≤ 28 s y gancho ≤ 9 palabras; R2 pregunta en el texto; R3 categoría débil = Ciencia (gancho cotidiano). Congeladas 019–027.",
-  "baseline": [
-   "016",
-   "017",
-   "018"
-  ],
-  "compare": "019–027 frente a 016–018 (mismas reglas R1+R2+R3; única diferencia: gancho en acción). 013–015 (R1+R2, sin R3) se muestra aparte, no se mezcla. Métricas a igual antigüedad con la hora exacta de cada medición: TikTok vistas, visionado medio y proporción media vista (= visionado medio / duración; no es el % de personas que terminan el vídeo); YouTube vistas.",
-  "registered": "2026-10-24T07:20:00-04:00",
-  "baseline_secondary": [
-   "013",
-   "014",
-   "015"
-  ]
+  "name": "pregunta_situada",
+  "applies_from": "091",
+  "freeze_until": "120",
+  "arms": {
+   "091": "B",
+   "092": "B",
+   "093": "B",
+   "094": "A",
+   "095": "B",
+   "096": "A",
+   "097": "B",
+   "098": "A",
+   "099": "B",
+   "100": "A",
+   "101": "B",
+   "102": "A",
+   "103": "B",
+   "104": "A",
+   "105": "B",
+   "106": "A",
+   "107": "B",
+   "108": "A",
+   "109": "B",
+   "110": "A",
+   "111": "B",
+   "112": "A",
+   "113": "B",
+   "114": "A",
+   "115": "B",
+   "116": "A",
+   "117": "B",
+   "118": "A",
+   "119": "B",
+   "120": "A"
+  },
+  "change": "Primera frase hablada: pregunta situada (B) frente a pregunta definitoria (A). Todo lo demás igual.",
+  "baseline": "brazo A dentro de la misma temporada (mismas fechas, mismos horarios), no la temporada 1",
+  "metric": "Primaria: TikTok proporción media vista (visionado medio / duración; NO es % que terminó) a ~72 h (captura más cercana dentro de 69-93 h), mediana brazo B - brazo A >= 2 pp con n >= 10 por brazo. Secundaria: YouTube vistas a ~72 h, B >= 90 % de A. FALTAN en Buffer: YouTube 'decidió ver' y 'porcentaje medio visto' (requieren el export de YouTube Studio por vídeo).",
+  "support": "T1 (a ~72 h): los 8 ganchos definitorios rindieron 31 % de proporción media vista en TikTok frente a 34 % del resto de ganchos-pregunta, y 804 frente a ~1.000 vistas en YouTube. Débil: n=8, solo vistas en YouTube, y los 5 peores de YouTube (047, 063, 067, 069, 073) NO eran definitorios.",
+  "status": "HIPÓTESIS",
+  "decide_with": "python3 pipeline/daily.py compare-arms 72h",
+  "decision": null
  },
  "rules_before": {
   "target_max_s": 28.0,
@@ -1193,5 +1219,26 @@
   "caption_cta": false,
   "weak_category": null,
   "applies_from": "034"
- }
+ },
+ "experiments_history": [
+  {
+   "name": "gancho_en_accion",
+   "applies_from": "019",
+   "freeze_until": "027",
+   "change": "Desde el segundo 0 el objeto o fenómeno aparece YA en acción (sin pantalla de título ni objeto estático) y la primera frase es una única pregunta clara (≤ 9 palabras, empieza por ¿ y termina en ?).",
+   "kept": "R1 duración ≤ 28 s y gancho ≤ 9 palabras; R2 pregunta en el texto; R3 categoría débil = Ciencia (gancho cotidiano). Congeladas 019–027.",
+   "baseline": [
+    "016",
+    "017",
+    "018"
+   ],
+   "compare": "019–027 frente a 016–018 (mismas reglas R1+R2+R3; única diferencia: gancho en acción). 013–015 (R1+R2, sin R3) se muestra aparte, no se mezcla. Métricas a igual antigüedad con la hora exacta de cada medición: TikTok vistas, visionado medio y proporción media vista (= visionado medio / duración; no es el % de personas que terminan el vídeo); YouTube vistas.",
+   "registered": "2026-10-24T07:20:00-04:00",
+   "baseline_secondary": [
+    "013",
+    "014",
+    "015"
+   ]
+  }
+ ]
 }

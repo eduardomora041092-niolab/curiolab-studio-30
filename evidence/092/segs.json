@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué la pantalla gira sola cuando pones el celular de lado?",
+  "start": 0.0,
+  "end": 3.392
+ },
+ {
+  "i": 1,
+  "text": "Dentro hay un chip que siente hacia dónde está el suelo.",
+  "start": 3.642,
+  "end": 6.565
+ },
+ {
+  "i": 2,
+  "text": "Tiene una pieza de silicio diminuta, colgada de resortes muy finos.",
+  "start": 6.815,
+  "end": 10.591
+ },
+ {
+  "i": 3,
+  "text": "Al girar el celular, la gravedad mueve esa pieza apenas unos nanómetros.",
+  "start": 10.841,
+  "end": 14.958
+ },
+ {
+  "i": 4,
+  "text": "Así cambia la distancia entre la pieza y unas placas fijas.",
+  "start": 15.208,
+  "end": 18.621
+ },
+ {
+  "i": 5,
+  "text": "El chip mide ese cambio eléctrico en tres direcciones.",
+  "start": 18.871,
+  "end": 22.029
+ },
+ {
+  "i": 6,
+  "text": "Con eso sabe dónde está el suelo, y gira la pantalla.",
+  "start": 22.279,
+  "end": 25.137
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 25.387,
+  "end": 28.054
+ }
+]
