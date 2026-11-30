@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29T18:56:08-05:00",
+ "generated": "2026-11-30T06:50:31-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 0,
- "free_after_plan": 3,
+ "occupied": 4,
+ "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
+   "scheduled": 2,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -16,7 +16,7 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
+   "scheduled": 2,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -27,88 +27,6 @@
  ],
  "reconciled": [],
  "create": [
-  {
-   "id": "091",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-11-30T09:00:00-05:00",
-   "text": "¿Cómo se cierra el velcro?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-091/CurioLab_091.mp4",
-    "title": "CurioLab_091.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo se cierra el velcro?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "091",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-11-30T09:00:00-05:00",
-   "text": "¿Cómo se cierra el velcro?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-091/CurioLab_091.mp4",
-    "title": "CurioLab_091.mp4",
-    "thumbnailOffset": 2453
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "092",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-11-30T13:00:00-05:00",
-   "text": "¿Cómo sabe el celular que lo giraste?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-092/CurioLab_092.mp4",
-    "title": "CurioLab_092.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo sabe el celular que lo giraste?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "092",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-11-30T13:00:00-05:00",
-   "text": "¿Cómo sabe el celular que lo giraste?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-092/CurioLab_092.mp4",
-    "title": "CurioLab_092.mp4",
-    "thumbnailOffset": 3242
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
   {
    "id": "093",
    "platform": "youtube",
@@ -149,23 +67,105 @@
      "isAiGenerated": true
     }
    }
+  },
+  {
+   "id": "094",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-01T09:00:00-05:00",
+   "text": "¿Cómo agranda la imagen un proyector?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
+    "title": "CurioLab_094.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo agranda la imagen un proyector?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "094",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-01T09:00:00-05:00",
+   "text": "¿Cómo agranda la imagen un proyector?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
+    "title": "CurioLab_094.mp4",
+    "thumbnailOffset": 1471
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "095",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-01T13:00:00-05:00",
+   "text": "¿Cómo sube un barco por una esclusa?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-095/CurioLab_095.mp4",
+    "title": "CurioLab_095.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo sube un barco por una esclusa?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "id": "095",
+   "platform": "tiktok",
+   "dueAt": "2026-12-01T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "096",
+   "platform": "youtube",
+   "dueAt": "2026-12-01T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "096",
+   "platform": "tiktok",
+   "dueAt": "2026-12-01T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  }
+ ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261129T185608_pre-create_8171d0de986d/",
+   "file": "evidence/buffer/20261130T065031_pre-create_d28356d968a1/",
    "files": {
-    "account.json": "9c38e10b6bc63201a59facadebcb633ea2596d242db08f884d6938c3e1b2954d",
-    "errors.json": "570f41ccb69a11c21c6eed754cd900e4c7767b55a556a6283e9ff64171a5ac78",
-    "open.json": "4f79aad5257e9dba51dc94e5c3d717e2946e5ea779bd0c1df7f3e36ae19514b5",
-    "recent.json": "8796d26befb75fc671b6c44e6d48db3b77566f61937af40ed28d7fe437cf99ec"
+    "account.json": "ac513bb3d557a4beee4f17ce0da6b7fe4cdf131275487a1e7112bb342f863d94",
+    "errors.json": "32fd716f89eb4feb97a7232ecd99181abdd515a6712eea7775ba3414992e2c15",
+    "open.json": "51ff017af6e7cb512d10b8ef2f559366fb367baa8e90f54ad47e1252169af794",
+    "recent.json": "4442e161360be61bec8cdee3e65a14f1f745a50d50242759fae8017fd372cdd5"
    },
-   "nonce": "8171d0de986d",
-   "nonce_issued": "2026-11-29T18:55:37-05:00",
-   "buffer_time": "2026-11-29T18:55:42-05:00",
+   "nonce": "d28356d968a1",
+   "nonce_issued": "2026-11-30T06:50:15-05:00",
+   "buffer_time": "2026-11-30T06:50:22-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -175,56 +175,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-11-29T19:06:08-05:00",
+ "valid_until": "2026-11-30T07:00:31-05:00",
  "offered": [
-  {
-   "id": "091",
-   "platform": "youtube",
-   "offered": "2026-11-29T18:56:10-05:00",
-   "result": {
-    "post_id": "6b0cbba3fdca5b489414ebd6",
-    "status": "scheduled",
-    "at": "2026-11-29T18:56:21-05:00"
-   }
-  },
-  {
-   "id": "091",
-   "platform": "tiktok",
-   "offered": "2026-11-29T18:56:21-05:00",
-   "result": {
-    "post_id": "6b0cbba93e3c740122fa2e9e",
-    "status": "scheduled",
-    "at": "2026-11-29T18:56:27-05:00"
-   }
-  },
-  {
-   "id": "092",
-   "platform": "youtube",
-   "offered": "2026-11-29T18:56:27-05:00",
-   "result": {
-    "post_id": "6b0cbbb0fdca5b489414efa5",
-    "status": "scheduled",
-    "at": "2026-11-29T18:56:34-05:00"
-   }
-  },
-  {
-   "id": "092",
-   "platform": "tiktok",
-   "offered": "2026-11-29T18:56:34-05:00",
-   "result": {
-    "post_id": "6b0cbbb629c771e720ebc9f3",
-    "status": "scheduled",
-    "at": "2026-11-29T18:56:40-05:00"
-   }
-  },
   {
    "id": "093",
    "platform": "youtube",
-   "offered": "2026-11-29T18:56:40-05:00",
+   "offered": "2026-11-30T06:50:32-05:00",
    "result": {
     "post_id": "-",
     "status": "failed",
-    "at": "2026-11-29T18:56:58-05:00"
+    "at": "2026-11-30T06:50:48-05:00"
    }
   }
  ],

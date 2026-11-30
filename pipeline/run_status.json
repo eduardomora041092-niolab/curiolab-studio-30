@@ -1,5 +1,46 @@
 {
  "run_id": "e94958",
  "started": "2026-11-30T06:38:49-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 4/10, crear 2, en espera 0",
+   "at": "2026-11-30T06:39:41-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "sin capturas pendientes",
+   "at": "2026-11-30T06:39:45-05:00"
+  },
+  "production_094": {
+   "status": "PASS",
+   "msg": "27.3 s",
+   "at": "2026-11-30T06:46:25-05:00"
+  },
+  "production_096": {
+   "status": "PASS",
+   "msg": "26.933 s",
+   "at": "2026-11-30T06:46:28-05:00"
+  },
+  "production_095": {
+   "status": "PASS",
+   "msg": "28.6 s",
+   "at": "2026-11-30T06:46:31-05:00"
+  },
+  "pre-create": {
+   "status": "PASS",
+   "msg": "ocupados 4/10, crear 5, en espera 3",
+   "at": "2026-11-30T06:50:31-05:00"
+  },
+  "scheduling": {
+   "status": "FAIL",
+   "msg": "create_post 093 youtube: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.. Check your plan limits with get_account. (httpCode 400)",
+   "at": "2026-11-30T06:50:48-05:00"
+  },
+  "confirm": {
+   "status": "FAIL",
+   "msg": "5 sin programar tras crear",
+   "at": "2026-11-30T06:51:04-05:00"
+  }
+ }
 }

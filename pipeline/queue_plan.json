@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29T18:58:08-05:00",
+ "generated": "2026-11-30T06:51:04-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 4,
- "free_after_plan": 3,
+ "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
+   "scheduled": 2,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -16,7 +16,7 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
+   "scheduled": 2,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -67,23 +67,105 @@
      "isAiGenerated": true
     }
    }
+  },
+  {
+   "id": "094",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-01T09:00:00-05:00",
+   "text": "¿Cómo agranda la imagen un proyector?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
+    "title": "CurioLab_094.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo agranda la imagen un proyector?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "094",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-01T09:00:00-05:00",
+   "text": "¿Cómo agranda la imagen un proyector?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
+    "title": "CurioLab_094.mp4",
+    "thumbnailOffset": 1471
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "095",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-01T13:00:00-05:00",
+   "text": "¿Cómo sube un barco por una esclusa?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-095/CurioLab_095.mp4",
+    "title": "CurioLab_095.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo sube un barco por una esclusa?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "id": "095",
+   "platform": "tiktok",
+   "dueAt": "2026-12-01T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "096",
+   "platform": "youtube",
+   "dueAt": "2026-12-01T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "096",
+   "platform": "tiktok",
+   "dueAt": "2026-12-01T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  }
+ ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261129T185808_confirm_1541402f6d85/",
+   "file": "evidence/buffer/20261130T065104_confirm_ce3a740c672c/",
    "files": {
-    "account.json": "ab338584d2b928d6f5cf7495844654347b51d71c2e266badf0f2d1e380737868",
-    "errors.json": "16f5250a2612e0a5db663e8ba970eb20716cbbdcef413bbb737e7441f6bf8d18",
-    "open.json": "2480fb2c3bfd84c0be27783ea9623fa8d918047452a81c4c99f322ff0811a3b5",
-    "recent.json": "b48d04df9e9593a2b2ca57b03d1a0e89032e845169894d7324f755c5ceffd993"
+    "account.json": "9bb1162fc1e86540e91837a2bbebbc1eb4a9e0b72f352bdba0c2b12edb802fef",
+    "errors.json": "d57324fbb419a60d0b3ed34efd5c6a368d1931f027c9c3e4d04af8b4590928f4",
+    "open.json": "dbad9eb1916efa4371585fb8a7ea3489c8640181eea83f148177ff6be3cd4def",
+    "recent.json": "be810a9e0258b3ec0ef801d99d29b3b266e67b6f4b53c1fedc190f59294e6e57"
    },
-   "nonce": "1541402f6d85",
-   "nonce_issued": "2026-11-29T18:57:29-05:00",
-   "buffer_time": "2026-11-29T18:57:37-05:00",
+   "nonce": "ce3a740c672c",
+   "nonce_issued": "2026-11-30T06:50:50-05:00",
+   "buffer_time": "2026-11-30T06:50:57-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,

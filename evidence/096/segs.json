@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Para qué sirve el sudor?",
+  "start": 0.0,
+  "end": 1.451
+ },
+ {
+  "i": 1,
+  "text": "Cuando corres o hace calor, tu cuerpo se calienta de más.",
+  "start": 1.701,
+  "end": 4.879
+ },
+ {
+  "i": 2,
+  "text": "El cerebro lo detecta y activa millones de glándulas en la piel.",
+  "start": 5.129,
+  "end": 8.671
+ },
+ {
+  "i": 3,
+  "text": "Ellas sacan agua con un poco de sal a la superficie.",
+  "start": 8.921,
+  "end": 11.907
+ },
+ {
+  "i": 4,
+  "text": "Para evaporarse, el agua necesita energía, y toma calor de tu piel.",
+  "start": 12.157,
+  "end": 15.976
+ },
+ {
+  "i": 5,
+  "text": "Así la piel se enfría, y también la sangre que pasa por debajo.",
+  "start": 16.226,
+  "end": 19.725
+ },
+ {
+  "i": 6,
+  "text": "Si el aire está muy húmedo, el sudor se evapora menos y enfría menos.",
+  "start": 19.975,
+  "end": 23.751
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir más ciencia.",
+  "start": 24.001,
+  "end": 25.942
+ }
+]

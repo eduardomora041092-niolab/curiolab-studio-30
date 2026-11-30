@@ -1,17 +1,14 @@
 {
- "updated": "2026-11-19T06:49:08-05:00",
+ "updated": "2026-11-30T06:39:48-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
   "caption_cta": false,
   "weak_category": null,
-  "applies_from": "046",
-  "hook_type": "situada"
+  "applies_from": "046"
  },
  "reasons": [
-  "R1: proporción media vista (visionado medio / duración) mediana TikTok 33% en 88 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
-  "R2: 9 comentarios en 176 publicaciones medidas → pregunta en el texto: no",
-  "R3: visionado medio TikTok Mecanismo 9.1 s, Ciencia 8.9 s → categoría débil: ninguna"
+  "Reglas R1–R3 congeladas por el experimento 'pregunta_situada' (091–120)"
  ],
  "evaluation": {
   "R1": {
@@ -1219,26 +1216,5 @@
   "caption_cta": false,
   "weak_category": null,
   "applies_from": "034"
- },
- "experiments_history": [
-  {
-   "name": "gancho_en_accion",
-   "applies_from": "019",
-   "freeze_until": "027",
-   "change": "Desde el segundo 0 el objeto o fenómeno aparece YA en acción (sin pantalla de título ni objeto estático) y la primera frase es una única pregunta clara (≤ 9 palabras, empieza por ¿ y termina en ?).",
-   "kept": "R1 duración ≤ 28 s y gancho ≤ 9 palabras; R2 pregunta en el texto; R3 categoría débil = Ciencia (gancho cotidiano). Congeladas 019–027.",
-   "baseline": [
-    "016",
-    "017",
-    "018"
-   ],
-   "compare": "019–027 frente a 016–018 (mismas reglas R1+R2+R3; única diferencia: gancho en acción). 013–015 (R1+R2, sin R3) se muestra aparte, no se mezcla. Métricas a igual antigüedad con la hora exacta de cada medición: TikTok vistas, visionado medio y proporción media vista (= visionado medio / duración; no es el % de personas que terminan el vídeo); YouTube vistas.",
-   "registered": "2026-10-24T07:20:00-04:00",
-   "baseline_secondary": [
-    "013",
-    "014",
-    "015"
-   ]
-  }
- ]
+ }
 }

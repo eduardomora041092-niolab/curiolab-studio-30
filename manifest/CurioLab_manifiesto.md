@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-11-29T18:59-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-11-30T06:51-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 267
-- **PRODUCED**: 3
+- **PLANNED**: 264
+- **PRODUCED**: 6
 - **PUBLISHED**: 90
 
 ## Vídeos con actividad
@@ -105,6 +105,9 @@ Actualizado: 2026-11-29T18:59-05:00 (America/New_York) · Costo real: US$0
 | 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PRODUCED | — | — | PASS 28.067 s -15.8 LUFS |
 | 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PRODUCED | — | — | PASS 29.033 s -15.6 LUFS |
 | 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PRODUCED | — | — | PASS 27.133 s -15.7 LUFS |
+| 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
+| 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
+| 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | — | PASS 26.933 s -15.5 LUFS |
 
 ## Calendario completo
 
@@ -201,9 +204,9 @@ Actualizado: 2026-11-29T18:59-05:00 (America/New_York) · Costo real: US$0
 - 091 · 2026-11-30 · Mecanismo · ¿Cómo se cierra el velcro? · PRODUCED
 - 092 · 2026-11-30 · Mecanismo · ¿Cómo sabe el celular que lo giraste? · PRODUCED
 - 093 · 2026-11-30 · Ciencia · ¿Por qué el metal se siente más frío que la madera? · PRODUCED
-- 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PLANNED
-- 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PLANNED
-- 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PLANNED
+- 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PRODUCED
+- 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PRODUCED
+- 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PRODUCED
 - 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PLANNED
 - 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PLANNED
 - 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PLANNED

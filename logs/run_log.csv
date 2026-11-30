@@ -1246,3 +1246,21 @@ timestamp_local,level,message
 2026-11-29T18:59:19-05:00,INFO,"etapa pre-create: PASS plan 6 posts, capacidad 9"
 2026-11-29T18:59:19-05:00,INFO,"etapa confirm: PASS confirm_1541402f6d85: 4 creados verificados (091, 092 YT+TT), sin duplicados"
 2026-11-29T19:07:16-05:00,INFO,"skills yt-audit/yt-retention/yt-script instalados en .claude/skills (a2feb21, SHA-256 OK, sin ejecutables) por autorización del dueño 2026-11-29 19:06"
+2026-11-30T06:39:41-05:00,INFO,"etapa reconcile: PASS ocupados 4/10, crear 2, en espera 0"
+2026-11-30T06:39:45-05:00,INFO,etapa metrics: PASS sin capturas pendientes
+2026-11-30T06:46:25-05:00,INFO,094 QA all_pass=True
+2026-11-30T06:46:25-05:00,INFO,etapa production_094: PASS 27.3 s
+2026-11-30T06:46:28-05:00,INFO,096 QA all_pass=True
+2026-11-30T06:46:28-05:00,INFO,etapa production_096: PASS 26.933 s
+2026-11-30T06:46:31-05:00,INFO,095 QA all_pass=True
+2026-11-30T06:46:31-05:00,INFO,etapa production_095: PASS 28.6 s
+2026-11-30T06:48:03-05:00,INFO,094 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4
+2026-11-30T06:49:08-05:00,INFO,095 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-095/CurioLab_095.mp4
+2026-11-30T06:50:13-05:00,INFO,096 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-096/CurioLab_096.mp4
+2026-11-30T06:50:31-05:00,INFO,"en espera por capacidad: 095 tiktok (cola de Buffer llena), 096 youtube (cola de Buffer llena), 096 tiktok (cola de Buffer llena)"
+2026-11-30T06:50:31-05:00,INFO,"etapa pre-create: PASS ocupados 4/10, crear 5, en espera 3"
+2026-11-30T06:50:48-05:00,ERROR,create_post 093 youtube falló: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.. Check your plan limits with get_account. (httpCode 400)
+2026-11-30T06:50:48-05:00,ERROR,etapa scheduling: FAIL create_post 093 youtube: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.. Check your plan limits with get_account. (httpCode 400)
+2026-11-30T06:51:04-05:00,INFO,"en espera por capacidad: 095 tiktok (cola de Buffer llena), 096 youtube (cola de Buffer llena), 096 tiktok (cola de Buffer llena)"
+2026-11-30T06:51:04-05:00,ERROR,etapa confirm: FAIL 5 sin programar tras crear
+2026-11-30T06:51:09-05:00,ERROR,"093 youtube: Buffer LimitReached (2 YouTube/día) al programar 2026-11-30 18:00; plan detenido, no se cambia fecha/hora/modo"

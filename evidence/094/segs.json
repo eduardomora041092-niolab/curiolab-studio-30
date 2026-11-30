@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Cómo funciona un proyector?",
+  "start": 0.0,
+  "end": 1.621
+ },
+ {
+  "i": 1,
+  "text": "Adentro, una lámpara muy brillante ilumina una imagen diminuta.",
+  "start": 1.871,
+  "end": 5.391
+ },
+ {
+  "i": 2,
+  "text": "La luz sale de esa imagen y llega a una lente.",
+  "start": 5.641,
+  "end": 8.244
+ },
+ {
+  "i": 3,
+  "text": "La lente desvía los rayos y los hace cruzarse en un punto.",
+  "start": 8.494,
+  "end": 11.779
+ },
+ {
+  "i": 4,
+  "text": "Como se cruzan, la imagen de adentro va de cabeza para salir derecha.",
+  "start": 12.029,
+  "end": 15.955
+ },
+ {
+  "i": 5,
+  "text": "Después del cruce, los rayos se separan cada vez más.",
+  "start": 16.205,
+  "end": 19.362
+ },
+ {
+  "i": 6,
+  "text": "Por eso, cuanto más lejos está la pared, más grande se ve la imagen.",
+  "start": 19.612,
+  "end": 23.388
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 23.638,
+  "end": 26.305
+ }
+]
