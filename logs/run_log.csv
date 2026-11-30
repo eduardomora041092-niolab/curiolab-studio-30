@@ -1245,3 +1245,4 @@ timestamp_local,level,message
 2026-11-29T18:59:19-05:00,INFO,etapa metrics: SKIP temporada 2 sin publicaciones aún
 2026-11-29T18:59:19-05:00,INFO,"etapa pre-create: PASS plan 6 posts, capacidad 9"
 2026-11-29T18:59:19-05:00,INFO,"etapa confirm: PASS confirm_1541402f6d85: 4 creados verificados (091, 092 YT+TT), sin duplicados"
+2026-11-29T19:07:16-05:00,INFO,"skills yt-audit/yt-retention/yt-script instalados en .claude/skills (a2feb21, SHA-256 OK, sin ejecutables) por autorización del dueño 2026-11-29 19:06"
