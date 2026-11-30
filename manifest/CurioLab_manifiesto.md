@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-11-30T08:02-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-11-30T17:55-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 264
-- **PRODUCED**: 6
-- **PUBLISHED**: 90
+- **PRODUCED**: 4
+- **PUBLISHED**: 92
 
 ## Vídeos con actividad
 
@@ -102,8 +102,8 @@ Actualizado: 2026-11-30T08:02-05:00 (America/New_York) · Costo real: US$0
 | 088 | 2026-11-18 | ¿Cómo funciona una tecla de teclado mecánico? | PUBLISHED | — | — | PASS 29.0 s -15.7 LUFS |
 | 089 | 2026-11-18 | ¿Cómo se ajusta una llave inglesa? | PUBLISHED | — | — | PASS 27.9 s -15.7 LUFS |
 | 090 | 2026-11-18 | ¿Cómo trepa un gecko por el cristal? | PUBLISHED | — | — | PASS 28.667 s -15.7 LUFS |
-| 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PRODUCED | — | — | PASS 28.067 s -15.8 LUFS |
-| 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PRODUCED | — | — | PASS 29.033 s -15.6 LUFS |
+| 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PUBLISHED | https://www.youtube.com/shorts/te8JtGDSVw0 | https://tiktok.com/@curiolabstudio30/video/7713964636776828173 | PASS 28.067 s -15.8 LUFS |
+| 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PUBLISHED | https://www.youtube.com/shorts/jDkciDEUkvs | https://tiktok.com/@curiolabstudio30/video/7714026809519541517 | PASS 29.033 s -15.6 LUFS |
 | 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PRODUCED | — | — | PASS 27.133 s -15.7 LUFS |
 | 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 | 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
@@ -201,8 +201,8 @@ Actualizado: 2026-11-30T08:02-05:00 (America/New_York) · Costo real: US$0
 - 088 · 2026-11-18 · Mecanismo · ¿Cómo funciona una tecla de teclado mecánico? · PUBLISHED
 - 089 · 2026-11-18 · Mecanismo · ¿Cómo se ajusta una llave inglesa? · PUBLISHED
 - 090 · 2026-11-18 · Ciencia · ¿Cómo trepa un gecko por el cristal? · PUBLISHED
-- 091 · 2026-11-30 · Mecanismo · ¿Cómo se cierra el velcro? · PRODUCED
-- 092 · 2026-11-30 · Mecanismo · ¿Cómo sabe el celular que lo giraste? · PRODUCED
+- 091 · 2026-11-30 · Mecanismo · ¿Cómo se cierra el velcro? · PUBLISHED
+- 092 · 2026-11-30 · Mecanismo · ¿Cómo sabe el celular que lo giraste? · PUBLISHED
 - 093 · 2026-11-30 · Ciencia · ¿Por qué el metal se siente más frío que la madera? · PRODUCED
 - 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PRODUCED
 - 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PRODUCED

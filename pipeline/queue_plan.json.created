@@ -1,168 +1,111 @@
 {
- "generated": "2026-11-30T07:59:45-05:00",
+ "generated": "2026-11-30T17:53:28-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 4,
- "free_after_plan": 0,
+ "occupied": 5,
+ "free_after_plan": 1,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 0,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
  ],
  "missing_info": [
-  "límite diario de publicación por canal (dailyPostingLimits): ninguna herramienta MCP de Buffer lo expone; si Buffer rechaza un create_post por ese límite, se registra como failed y el plan se detiene"
+  "límite diario de publicación por canal (dailyPostingLimits): ninguna herramienta MCP de Buffer lo expone; si Buffer rechaza un create_post por ese límite, se registra como failed y se detiene solo esa plataforma; YouTube se planifica con youtube_daily.max (2/día)"
  ],
  "reconciled": [],
  "create": [
   {
-   "id": "093",
+   "id": "096",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-11-30T18:00:00-05:00",
-   "text": "¿Por qué el metal se siente más frío que la madera?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-01T18:00:00-05:00",
+   "text": "¿Por qué sudamos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4",
-    "title": "CurioLab_093.mp4",
-    "thumbnailOffset": 2410
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-096/CurioLab_096.mp4",
+    "title": "CurioLab_096.mp4",
+    "thumbnailOffset": 1301
    },
    "metadata": {
     "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "093",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-01T09:00:00-05:00",
-   "text": "¿Por qué el metal se siente más frío que la madera?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4",
-    "title": "CurioLab_093.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Por qué el metal se siente más frío que la madera?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "094",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-01T09:00:00-05:00",
-   "text": "¿Cómo agranda la imagen un proyector?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
-    "title": "CurioLab_094.mp4",
-    "thumbnailOffset": 1471
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "094",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-01T13:00:00-05:00",
-   "text": "¿Cómo agranda la imagen un proyector?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
-    "title": "CurioLab_094.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo agranda la imagen un proyector?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
      "isAiGenerated": true
     }
    }
   },
   {
    "id": "095",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-01T13:00:00-05:00",
+   "dueAt": "2026-12-02T09:00:00-05:00",
    "text": "¿Cómo sube un barco por una esclusa?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
     "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-095/CurioLab_095.mp4",
-    "title": "CurioLab_095.mp4",
-    "thumbnailOffset": 2773
+    "title": "CurioLab_095.mp4"
    },
    "metadata": {
-    "tiktok": {
+    "youtube": {
+     "title": "¿Cómo sube un barco por una esclusa?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "096",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-02T13:00:00-05:00",
+   "text": "¿Por qué sudamos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-096/CurioLab_096.mp4",
+    "title": "CurioLab_096.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Por qué sudamos?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
      "isAiGenerated": true
     }
    }
   }
  ],
- "waiting": [
-  {
-   "id": "096",
-   "platform": "tiktok",
-   "dueAt": "2026-12-01T18:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
-   "id": "095",
-   "platform": "youtube",
-   "dueAt": "2026-12-02T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
-   "id": "096",
-   "platform": "youtube",
-   "dueAt": "2026-12-02T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  }
- ],
+ "waiting": [],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261130T075945_pre-create_b33f3a501cbd/",
+   "file": "evidence/buffer/20261130T175328_pre-create_894530d50fa0/",
    "files": {
-    "account.json": "ce94692d200f86db21cc7cffad52d846c1e3a93ea637c8e7346217a65a7a2cef",
-    "errors.json": "1d73c2d98ad2f19643a33975b39efb5ff2f65e92af0c2292070abed26737fe78",
-    "open.json": "ad8df86134f975967108cd2d0ab7e7245b7a7c629076d1ec8dd5ec9659b11c5d",
-    "recent.json": "c851a7e78aeb8350e22af87ec936fb467d7786e6ecef81879cc867a17957d1c0"
+    "account.json": "3d42f79a3daf8456ef012e6b634f0c6c2ef5e64a79cb5cde5dbdf29f1d297403",
+    "errors.json": "f967f5be41f53b14002eb041a8d76de4e2ca3d4421a4091339d0510aed580a99",
+    "open.json": "84ddff1e81c2523cf35c665cc3bc1584eaf213b87db87be376663ef914279b7c",
+    "recent.json": "371e1e74b66470492c7edffb3219bbd1a2feaec753804fbb4ca6178714a7aeb5"
    },
-   "nonce": "b33f3a501cbd",
-   "nonce_issued": "2026-11-30T07:59:03-05:00",
-   "buffer_time": "2026-11-30T07:59:11-05:00",
+   "nonce": "894530d50fa0",
+   "nonce_issued": "2026-11-30T17:52:59-05:00",
+   "buffer_time": "2026-11-30T17:53:16-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -172,56 +115,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-11-30T08:09:45-05:00",
+ "valid_until": "2026-11-30T18:03:28-05:00",
  "offered": [
   {
-   "id": "093",
+   "id": "096",
    "platform": "tiktok",
-   "offered": "2026-11-30T07:59:48-05:00",
+   "offered": "2026-11-30T17:53:28-05:00",
    "result": {
-    "post_id": "6b0d734ad64d6216bfd8e853",
+    "post_id": "6b0dfe6cd7825bcd3c62468c",
     "status": "scheduled",
-    "at": "2026-11-30T07:59:57-05:00"
-   }
-  },
-  {
-   "id": "093",
-   "platform": "youtube",
-   "offered": "2026-11-30T07:59:57-05:00",
-   "result": {
-    "post_id": "6b0d735eb4a6658092cf4ef7",
-    "status": "scheduled",
-    "at": "2026-11-30T08:00:19-05:00"
-   }
-  },
-  {
-   "id": "094",
-   "platform": "tiktok",
-   "offered": "2026-11-30T08:00:20-05:00",
-   "result": {
-    "post_id": "6b0d73704560d8c5baac3508",
-    "status": "scheduled",
-    "at": "2026-11-30T08:00:36-05:00"
-   }
-  },
-  {
-   "id": "094",
-   "platform": "youtube",
-   "offered": "2026-11-30T08:00:36-05:00",
-   "result": {
-    "post_id": "6b0d737ed64d6216bfd9447f",
-    "status": "scheduled",
-    "at": "2026-11-30T08:00:50-05:00"
+    "at": "2026-11-30T17:53:35-05:00"
    }
   },
   {
    "id": "095",
-   "platform": "tiktok",
-   "offered": "2026-11-30T08:00:51-05:00",
+   "platform": "youtube",
+   "offered": "2026-11-30T17:53:35-05:00",
    "result": {
-    "post_id": "6b0d738a4560d8c5baac5474",
+    "post_id": "6b0dfe7456eae3eece497d43",
     "status": "scheduled",
-    "at": "2026-11-30T08:01:01-05:00"
+    "at": "2026-11-30T17:53:43-05:00"
+   }
+  },
+  {
+   "id": "096",
+   "platform": "youtube",
+   "offered": "2026-11-30T17:53:43-05:00",
+   "result": {
+    "post_id": "6b0dfe7b28d82d57f698ee64",
+    "status": "scheduled",
+    "at": "2026-11-30T17:53:50-05:00"
    }
   }
  ]
