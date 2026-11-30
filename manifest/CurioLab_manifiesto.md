@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-11-30T17:55-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-11-30T18:42-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -104,7 +104,7 @@ Actualizado: 2026-11-30T17:55-05:00 (America/New_York) · Costo real: US$0
 | 090 | 2026-11-18 | ¿Cómo trepa un gecko por el cristal? | PUBLISHED | — | — | PASS 28.667 s -15.7 LUFS |
 | 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PUBLISHED | https://www.youtube.com/shorts/te8JtGDSVw0 | https://tiktok.com/@curiolabstudio30/video/7713964636776828173 | PASS 28.067 s -15.8 LUFS |
 | 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PUBLISHED | https://www.youtube.com/shorts/jDkciDEUkvs | https://tiktok.com/@curiolabstudio30/video/7714026809519541517 | PASS 29.033 s -15.6 LUFS |
-| 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PRODUCED | — | — | PASS 27.133 s -15.7 LUFS |
+| 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714103415835462925 | PASS 27.133 s -15.7 LUFS |
 | 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 | 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
 | 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | — | PASS 26.933 s -15.5 LUFS |
