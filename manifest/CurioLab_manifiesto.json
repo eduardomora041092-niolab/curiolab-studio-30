@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:51-05:00",
+ "actualizado": "2026-11-30T08:02-05:00",
  "estados": {
   "PUBLISHED": 90,
   "PRODUCED": 6,
@@ -8435,7 +8435,20 @@
    "titulo": "¿Por qué el metal se siente más frío que la madera?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b0d734ad64d6216bfd8e853",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-11-30T07:59:57-05:00"
+    },
+    "youtube": {
+     "post_id": "6b0d735eb4a6658092cf4ef7",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-11-30T08:00:19-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.133,
@@ -8564,14 +8577,28 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-093/CurioLab_093.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27133
   },
   "094": {
    "fecha": "2026-12-01",
    "titulo": "¿Cómo agranda la imagen un proyector?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b0d73704560d8c5baac3508",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-11-30T08:00:36-05:00"
+    },
+    "youtube": {
+     "post_id": "6b0d737ed64d6216bfd9447f",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-11-30T08:00:50-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.3,
@@ -8700,14 +8727,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-094/CurioLab_094.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27300
   },
   "095": {
    "fecha": "2026-12-01",
    "titulo": "¿Cómo sube un barco por una esclusa?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b0d738a4560d8c5baac5474",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-11-30T08:01:01-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.6,
@@ -8836,7 +8871,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-095/CurioLab_095.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28600
   },
   "096": {
    "fecha": "2026-12-01",

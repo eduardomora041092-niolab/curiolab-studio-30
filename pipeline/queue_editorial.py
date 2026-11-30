@@ -45,7 +45,7 @@ SNAP_ROOT = "/tmp/curiolab_snap"
 LIST_FILES = ("open", "errors", "recent")
 NODE_KEYS = ("id", "status", "channelId", "dueAt", "sentAt", "assets")
 MISSING_INFO = ["límite diario de publicación por canal (dailyPostingLimits): ninguna herramienta MCP de Buffer lo expone; "
-                "si Buffer rechaza un create_post por ese límite, se registra como failed y el plan se detiene"]
+                "si Buffer rechaza un create_post por ese límite, se registra como failed y se detiene solo esa plataforma; YouTube se planifica con youtube_daily.max (2/día)"]
 
 def mcp_calls(since):
     org, ch, srt = D.ORG, list(D.CHANNELS.values()), [{"field": "dueAt", "direction": "asc"}]
