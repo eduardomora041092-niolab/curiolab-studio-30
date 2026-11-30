@@ -74,4 +74,29 @@ assert res["8_late_warning"]
 st = prepared(copy.deepcopy(st0), ("013",)); p9 = Q.plan_queue(snap([]), st, cal, dt.datetime(2026, 10, 24, 10, 0, tzinfo=D.TZ))
 res["9_past_slot_sharenow"] = [(c["id"], c["platform"], c["mode"]) for c in p9["create"]]
 assert all(c["mode"] == "shareNow" for c in p9["create"])
+# 10 season 2: YouTube capped at 2/day (09:00, 13:00) in calendar order; TikTok keeps its calendar slot (3/day)
+st = copy.deepcopy(D.state())
+for i in ("093", "094", "095", "096"):
+    st["videos"][i].update({"media_url": f"https://x/CurioLab_{i}.mp4", "qa": {"all_pass": True, "duration_s": 27.0}, "posts": {}})
+for i in ("097", "098", "099"): st["videos"][i].update(media_url=None, qa=None, posts={})
+s2 = [node(st["videos"][v]["posts"][p]["post_id"], ch, v, "scheduled", due) for v, due in (("091", "2026-11-30T14:00:00.000Z"), ("092", "2026-11-30T18:00:00.000Z"))
+      for p, ch in (("youtube", YT), ("tiktok", TT))]
+snap2 = snap(s2); snap2.pop("limits")
+nowS = dt.datetime(2026, 11, 30, 8, 0, tzinfo=D.TZ)
+p10 = Q.plan_queue(snap2, st, cal, nowS)
+got = [(c["id"], c["platform"], c["dueAt"]) for c in p10["create"]]
+res["10_season2_youtube_cap"] = {"create": got, "waiting": [(w["id"], w["platform"], w["dueAt"]) for w in p10["waiting"]]}
+assert got == [("093", "tiktok", "2026-11-30T18:00:00-05:00"), ("093", "youtube", "2026-12-01T09:00:00-05:00"),
+               ("094", "tiktok", "2026-12-01T09:00:00-05:00"), ("094", "youtube", "2026-12-01T13:00:00-05:00"),
+               ("095", "tiktok", "2026-12-01T13:00:00-05:00")], got
+assert [(w["id"], w["platform"]) for w in p10["waiting"]] == [("096", "tiktok"), ("095", "youtube"), ("096", "youtube")]
+# 11 a YouTube day already holding 2 live posts -> that video's YouTube waits with the cap reason (never a 3rd), TikTok goes on
+extra = [node("x1", YT, "091", "scheduled", "2026-12-01T14:00:00.000Z"), node("x2", YT, "092", "scheduled", "2026-12-01T18:00:00.000Z")]
+snap3 = snap(s2 + extra); snap3.pop("limits"); st3 = copy.deepcopy(st)
+p11 = Q.plan_queue(snap3, st3, cal, nowS)
+yt_wait = [w for w in p11["waiting"] if w["platform"] == "youtube" and w["id"] in ("093", "094")]
+res["11_youtube_day_full"] = {"create": [(c["id"], c["platform"]) for c in p11["create"]], "yt_wait": yt_wait}
+assert len(yt_wait) == 2 and all("cupo diario de YouTube" in w["reason"] for w in yt_wait)
+assert not any(c["platform"] == "youtube" and c["dueAt"].startswith("2026-12-01") for c in p11["create"])
+assert ("093", "tiktok") in [(c["id"], c["platform"]) for c in p11["create"]]
 print(json.dumps(res, ensure_ascii=False, indent=1)); print("ALL QUEUE TESTS PASS")

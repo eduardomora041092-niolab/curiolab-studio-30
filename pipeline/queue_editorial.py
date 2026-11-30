@@ -317,22 +317,32 @@ def plan_queue(data, st, cal, now):
             nerr = sum(1 for n in ns if n["status"] == "error")
             if nerr >= 2:
                 blocked.append(f"{vid} {plat}: {nerr} intentos en error; ya se recreó una vez, no se reintenta"); continue
-            cands.append((slot_dt(r), 0 if plat == "youtube" else 1, vid, plat, "recrear tras error" if nerr else "nuevo"))
+            cands.append((D.platform_due(vid, plat), 0 if plat == "youtube" else 1, vid, plat, "recrear tras error" if nerr else "nuevo"))
     cands.sort()
     lim = {l["channelId"]: l for l in data.get("limits") or []}
     create, waiting = [], []
+    # YouTube operating cap (config youtube_daily.max, 2): Buffer refuses a 3rd YouTube Short on the same day. Count live
+    # posts per local day from the snapshot (+ the ones this plan adds) and never plan beyond the cap.
+    yt_max = D.YT_DAILY.get("max"); yt_day = {}
+    for n in posts.values():
+        if n["channelId"] == D.CHANNELS["youtube"] and n["status"] != "error" and n.get("dueAt"):
+            d = utc(n["dueAt"]).astimezone(D.TZ).date(); yt_day[d] = yt_day.get(d, 0) + 1
     for due, _, vid, plat, why in cands:
         if lim.get(D.CHANNELS[plat], {}).get("isAtLimit") and due.date() == now.date():
             waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "límite diario del canal"}); continue
+        if plat == "youtube" and yt_max and vid >= D.YT_DAILY.get("from_id", "999") and yt_day.get(due.date(), 0) >= yt_max:
+            waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(),
+                            "reason": f"cupo diario de YouTube ({yt_max}) ya ocupado el {due.date().isoformat()}"}); continue
         if free <= 0:
             waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "cola de Buffer llena"}); continue
-        c = D.caption(vid, now)
+        c = D.caption(vid, now, plat)
         item = {"id": vid, "platform": plat, "channelId": D.CHANNELS[plat], "reason": why, "mode": c["mode"], "dueAt": c["dueAt"],
                 "text": c["text"], "asset": {"url": st["videos"][vid]["media_url"], "title": c["asset_title"],
                          **({"thumbnailOffset": c["tiktok_cover_offset_ms"]} if plat == "tiktok" and c.get("tiktok_cover_offset_ms") else {})}}
         item["metadata"] = ({"youtube": {"title": c["youtube_title"], "categoryId": "27", "privacy": "public", "madeForKids": False, "isAiGenerated": True}}
                             if plat == "youtube" else {"tiktok": {"isAiGenerated": True}})
         create.append(item); free -= 1
+        if plat == "youtube": yt_day[due.date()] = yt_day.get(due.date(), 0) + 1
     if lim:
         per_ch = [{k: l.get(k) for k in ("channelId", "scheduled", "sent", "limit", "isAtLimit")} for l in lim.values()]
     else:   # MCP snapshot: counts from the posts themselves (local day, America/New_York); the limit itself is unknown
@@ -392,7 +402,15 @@ def cmd_queue(args):
             if not ok: plan["warnings"].append(f"NO VERIFICADO {o['id']} {o['platform']} {r['post_id']}: no aparece en Buffer con el canal/hora del plan")
         plan["verified_created"] = ver
     dup = [w for w in plan["warnings"] if w.startswith("DUPLICADO") or w.startswith("NO VERIFICADO")]
-    bad = dup + plan["blocked"] + ([f"{len(plan['create'])} sin programar tras crear"] if purpose == "confirm" and plan["create"] else [])
+    if purpose == "confirm":   # planned posts still not in Buffer -> pending, with the reason recorded when create_post failed
+        prev = D.load(PLAN + ".created", None) or {}
+        why = {(o["id"], o["platform"]): (o.get("result") or {}).get("msg") or "create_post falló"
+               for o in prev.get("offered", []) if (o.get("result") or {}).get("status") == "failed"}
+        plan["pending"] = [{"id": c["id"], "platform": c["platform"], "dueAt": c["dueAt"],
+                            "reason": why.get((c["id"], c["platform"]), "no se creó en esta ejecución")} for c in plan["create"]]
+        D.save(PLAN, plan)
+    bad = dup + plan["blocked"] + ([f"{len(plan['create'])} sin programar tras crear: " + "; ".join(
+        f"{p['id']} {p['platform']} ({p['reason']})" for p in plan["pending"])] if purpose == "confirm" and plan["create"] else [])
     D.stage(purpose, "FAIL" if bad else "PASS", "; ".join(bad) if bad else
             f"ocupados {plan['occupied']}/{plan['limit']}, crear {len(plan['create'])}, en espera {len(plan['waiting'])}")
     print(json.dumps(plan, ensure_ascii=False, indent=1))
@@ -406,24 +424,32 @@ def cmd_create_next(_):
         print("REFUSED: el plan no autoriza crear; ejecuta snapshot-query pre-create + execute_query + queue --for-create"); sys.exit(5)
     if now > dt.datetime.fromisoformat(plan["valid_until"]):
         print(f"STALE: plan caducado ({plan['valid_until']}); consulta Buffer de nuevo"); sys.exit(5)
-    if plan.get("stop"):
-        print("STOP: una creación falló en este plan (p. ej. LimitReachedError); no se crean más en esta ejecución"); sys.exit(3)
+    stopped = set(plan.get("stop_platforms") or [])
+    if plan.get("stop") and not stopped: stopped = set(D.CHANNELS)   # plan written by the old code: stop everything
     for o in plan.get("offered", []):
         if not o.get("result"):
             print(f"PENDING_RECORD {o['id']} {o['platform']}: registra el resultado con record antes de crear otro"); sys.exit(6)
     done = {(o["id"], o["platform"]) for o in plan.get("offered", [])}
     for c in plan.get("create", []):
         if (c["id"], c["platform"]) in done: continue
+        if c["platform"] in stopped: continue   # a create_post failed on this platform: the other platform carries on
         cur = st["videos"][c["id"]]["posts"].get(c["platform"], {})
         if cur.get("status") in ("scheduled", "sending", "sent") and cur.get("recorded", "") > plan["generated"]:
             print(f"REFUSED: {c['id']} {c['platform']} ya tiene post {cur['post_id']} registrado tras el plan"); sys.exit(5)
         plan.setdefault("offered", []).append({"id": c["id"], "platform": c["platform"], "offered": now.isoformat(timespec="seconds"), "result": None})
         D.save(PLAN, plan); print(json.dumps(c, ensure_ascii=False, indent=1)); return
     ok = [o for o in plan.get("offered", []) if (o.get("result") or {}).get("status") not in (None, "failed")]
+    failed = [o for o in plan.get("offered", []) if (o.get("result") or {}).get("status") == "failed"]
+    skipped = [c for c in plan.get("create", []) if c["platform"] in stopped and (c["id"], c["platform"]) not in done]
+    if failed or skipped:
+        msg = (f"{len(ok)} creados de {len(plan.get('create', []))} autorizados; fallidos: "
+               + "; ".join(f"{o['id']} {o['platform']} ({o['result'].get('msg') or 'failed'})" for o in failed)
+               + ("; sin intentar por fallo previo en su plataforma: " + ", ".join(f"{c['id']} {c['platform']}" for c in skipped) if skipped else ""))
+        D.stage("scheduling", "FAIL", msg); print(f"STOP: {msg}"); sys.exit(3)
     D.stage("scheduling", "PASS", f"{len(ok)} creados y registrados de {len(plan.get('create', []))} autorizados")
     print("NONE"); sys.exit(3)
 
-def record_result(vid, platform, post_id, status):
+def record_result(vid, platform, post_id, status, msg=""):
     """Called by `daily.py record`: closes the offered item of the current plan. Returns a warning or None."""
     plan = D.load(PLAN, None)
     if not plan: return None
@@ -431,7 +457,9 @@ def record_result(vid, platform, post_id, status):
     if o is None:
         return None if not plan.get("for_create") else f"record {vid} {platform} sin create-next previo en el plan vigente"
     o["result"] = {"post_id": post_id, "status": status, "at": D.now_local().isoformat(timespec="seconds")}
-    if status == "failed": plan["stop"] = True     # e.g. LimitReachedError: no more creates in this run
+    if status == "failed":   # e.g. LimitReached: no more creates on THIS platform in this run; the other one continues
+        o["result"]["msg"] = msg
+        plan["stop_platforms"] = sorted(set(plan.get("stop_platforms") or []) | {platform})
     D.save(PLAN, plan); return None
 
 # ---------------------------------------------------------------- editorial feedback

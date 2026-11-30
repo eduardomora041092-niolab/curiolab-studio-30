@@ -169,7 +169,25 @@ def cmd_host(args):
 
 CTA_LINE = "¿Qué objeto o fenómeno quieres que expliquemos? Te leemos en comentarios."
 
-def caption(vid, now=None):
+YT_DAILY = ((json.load(open(CONFIG_PATH)).get("youtube_daily") or {}) if os.path.exists(CONFIG_PATH) else {})
+
+def calendar_due(r):
+    return dt.datetime.combine(dt.date.fromisoformat(r["fecha"]), dt.time.fromisoformat(SLOT_TIMES[r["slot"]]), TZ)
+
+def platform_due(vid, platform=None):
+    """Publish time of a video on a platform. TikTok (and season 1) = calendar slot. YouTube from youtube_daily.from_id:
+    Buffer only accepts youtube_daily.max Shorts per day, so YouTube follows its own sequence in calendar order: the k-th
+    YouTube video since from_id goes to day START + k // max, slot youtube_daily.slots[k % max] (09:00, 13:00)."""
+    cal = load(CAL); r = {x["id"]: x for x in cal}[vid]
+    mx, frm = YT_DAILY.get("max"), YT_DAILY.get("from_id")
+    if platform != "youtube" or not mx or not frm or vid < frm or not in_season(vid):
+        return calendar_due(r)
+    seq = sorted(x["id"] for x in cal if frm <= x["id"] <= LAST_ID)
+    first_day = min(dt.date.fromisoformat(x["fecha"]) for x in cal if x["id"] == frm)
+    k = seq.index(vid); slots = YT_DAILY.get("slots") or [1, 2]
+    return dt.datetime.combine(first_day + dt.timedelta(days=k // mx), dt.time.fromisoformat(SLOT_TIMES[slots[k % mx]]), TZ)
+
+def caption(vid, now=None, platform=None):
     r = {x["id"]: x for x in load(CAL)}[vid]
     tags = "#CurioLab #ComoFunciona #Curiosidades #Ciencia" if r["categoria"] == "Mecanismo" else "#CurioLab #Ciencia #Curiosidades #Naturaleza"
     ed = load(f"{REPO}/pipeline/editorial.json", {}) or {}
@@ -179,7 +197,7 @@ def caption(vid, now=None):
     cta = bool(rules.get("caption_cta"))          # editorial rule R2 (metrics-driven)
     lead = "" if in_season(vid) and FIRST_ID >= "091" else f"{r['gancho']} "   # season 2: caption identical for both hook arms
     text = f"{lead}{r['titulo']}\n\nExplicado en menos de 35 segundos." + (f"\n\n{CTA_LINE}" if cta else "") + f"\n\n{tags} #Shorts"
-    due = dt.datetime.combine(dt.date.fromisoformat(r["fecha"]), dt.time.fromisoformat(SLOT_TIMES[r["slot"]]), TZ)
+    due = platform_due(vid, platform)
     # Calendar slot in the future -> scheduled for that slot (normal design). Slot already passed -> shareNow.
     # If a safety check denies an action, it is recorded and reported; it is never worked around.
     mode = "customScheduled" if due > (now or now_local()) + dt.timedelta(minutes=5) else "shareNow"
@@ -191,17 +209,17 @@ def caption(vid, now=None):
             "channels": CHANNELS, "organizationId": ORG, "editorial_cta": cta, "tiktok_cover_offset_ms": cover_ms}
 
 def cmd_caption(args):
-    print(json.dumps(caption(args[0]), ensure_ascii=False, indent=1))
+    print(json.dumps(caption(args[0], platform=args[1] if len(args) > 1 else None), ensure_ascii=False, indent=1))
 
 def cmd_record(args):
     """record ID PLATFORM POST_ID STATUS [URL]; after a failed create_post: record ID PLATFORM - failed "MESSAGE"."""
     import queue_editorial as QE
     vid, platform, post_id, status = args[:4]; url = args[4] if len(args) > 4 else ""
-    warn = QE.record_result(vid, platform, post_id, status)
+    warn = QE.record_result(vid, platform, post_id, status, url if status == "failed" else "")
     if warn: log("WARN", warn); print(f"WARN {warn}")
     if status == "failed":
         log("ERROR", f"create_post {vid} {platform} falló: {url}"); stage("scheduling", "FAIL", f"create_post {vid} {platform}: {url}")
-        print("OK (fallo registrado; no se crean más en este plan)"); return
+        print(f"OK (fallo registrado; no se crean más posts de {platform} en este plan; la otra plataforma sigue)"); return
     st = state(); v = st["videos"][vid]
     v["posts"][platform] = {"post_id": post_id, "status": status, "url": url, "recorded": now_local().isoformat(timespec="seconds")}
     if all(v["posts"].get(p, {}).get("status") == "sent" for p in CHANNELS): v["estado"] = "PUBLISHED"

@@ -131,9 +131,17 @@ def test_gate(A):
     rc, out = daily(A, "create-next")
     if rc == 0:
         it = json.loads(out); daily(A, "record", it["id"], it["platform"], "-", "failed", "LimitReachedError")
-        rc, out = daily(A, "create-next"); results["2h_after_failure"] = out.split(":")[0]; assert rc == 3 and out.startswith("STOP")
+        # the failed platform stops; the other platform carries on until STOP (never NONE/PASS after a failure)
+        offered = []
+        for _ in range(10):
+            rc, out = daily(A, "create-next")
+            if rc != 0: break
+            nx = json.loads(out); offered.append(nx["platform"]); daily(A, "record", nx["id"], nx["platform"], f"np{len(offered)}", "scheduled")
+        results["2h_after_failure"] = {"failed_platform": it["platform"], "then_offered": offered, "end": out.split(":")[0]}
+        assert it["platform"] not in offered and rc == 3 and out.startswith("STOP")
+        assert json.load(open(f"{A}/pipeline/run_status.json"))["stages"]["scheduling"]["status"] == "FAIL"
     # expired plan
-    plan3 = json.load(open(f"{A}/pipeline/queue_plan.json")); plan3["valid_until"] = "2000-01-01T00:00:00-05:00"; plan3.pop("stop", None)
+    plan3 = json.load(open(f"{A}/pipeline/queue_plan.json")); plan3["valid_until"] = "2000-01-01T00:00:00-05:00"; plan3.pop("stop", None); plan3.pop("stop_platforms", None)
     json.dump(plan3, open(f"{A}/pipeline/queue_plan.json", "w"))
     rc, out = daily(A, "create-next"); results["2i_expired_plan"] = out.split(":")[0]; assert rc == 5 and out.startswith("STALE")
 

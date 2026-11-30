@@ -36,10 +36,18 @@ ejecución nunca debe crear publicaciones duplicadas.
   con su ficha (dato que lo respalda o HIPÓTESIS + métrica) en editorial_log.md; nunca dos a la vez.
 - **Métricas de YouTube que faltan:** Buffer no da «decidió ver» ni «porcentaje medio visto»; anótalo así en cada
   informe. No uses TikTok como sustituto de esas métricas de YouTube.
-- **Límite diario de YouTube en Buffer:** el 2026-11-29 Buffer rechazó un tercer Short de YouTube para el 2026-11-30 con
-  «Limit reached: … maximum number of posts YouTube allows in a day (2)». Si vuelve a ocurrir: `record … failed`, el
-  plan se detiene; NO cambies la fecha, la hora ni el modo para esquivarlo; repórtalo con ❌ y el texto exacto.
-  El post de TikTok del mismo vídeo se crea igualmente en la siguiente ejecución.
+- **Máximo operativo de YouTube: 2 Shorts/día (decisión del dueño, 2026-11-30).** Buffer rechaza el 3.º Short de YouTube
+  del día («Limit reached: … maximum number of posts YouTube allows in a day (2)»). Desde 091 (`config.json` →
+  `youtube_daily`): **TikTok** mantiene 3/día en su hora de calendario (09:00, 13:00, 18:00); **YouTube** sigue su propia
+  secuencia en orden de calendario, 2/día a las 09:00 y 13:00 (091–092 el 30-nov, 093–094 el 1-dic, 095–096 el 2-dic…),
+  calculada por `daily.platform_due()`. El plan nunca propone un 3.º YouTube en un día que ya tenga 2 vivos en Buffer
+  (queda en `waiting` con «cupo diario de YouTube (2) ya ocupado el …»). Consecuencia: YouTube se va retrasando frente a
+  TikTok y no termina dentro de la temporada (360 caería el 2027-04-13).
+- **Cada plataforma se procesa por separado.** Si un `create_post` falla (p. ej. ese límite), `record … - failed "<mensaje>"`
+  detiene SOLO esa plataforma en este plan; `create-next` sigue ofreciendo la otra. Al final `create-next` responde `STOP`
+  con los fallidos y su motivo (etapa scheduling FAIL), y en la confirmación cada publicación prevista que no esté en
+  Buffer queda en `pending` con su motivo (confirm FAIL) → la ejecución es PARCIAL (❌). Nunca cambies fecha, hora ni
+  modo para esquivar un rechazo.
 
 ## 0. Preparación
 1. `git clone --depth 1 --single-branch -b main https://github.com/eduardomora041092-niolab/curiolab-studio-30 curiolab && cd curiolab`.
@@ -181,7 +189,8 @@ reglas editoriales aplicaste.
    y canal con lo que hay realmente en Buffer: un (vídeo, canal) que ya tiene un post vivo no entra en `create`,
    aunque `state.json` no lo tenga registrado (p. ej. una ejecución anterior se cortó entre `create_post` y `record`).
    `create` solo incluye lo que cabe: límite de la organización (`limits.scheduledPosts`, hoy 10) − 1 de margen −
-   posts `scheduled`/`sending`, en orden de hora de calendario (YouTube y luego TikTok). Lo demás queda en `waiting`
+   posts `scheduled`/`sending`, en orden de hora de publicación de cada plataforma (`platform_due`; a igual hora,
+   YouTube y luego TikTok). Lo demás queda en `waiting`
    con su motivo: no es un error, el vídeo queda producido y alojado y la siguiente ejecución lo programa. Un post en
    `error` se recrea una sola vez. El plan autoriza crear durante 10 min (`valid_until`).
    **Horarios vencidos (política vigente, `caption()` en daily.py):** si la hora de calendario ya pasó (o faltan ≤ 5 min),
@@ -195,9 +204,9 @@ reglas editoriales aplicaste.
      vienen. Si `asset.thumbnailOffset` existe (solo TikTok), añádelo en `metadata.thumbnailOffset` del vídeo: es el
      fotograma de portada donde ya se lee la pregunta completa del gancho. No cambies el modo ni la hora para esquivar
      un control de seguridad. Inmediatamente después, `python3 pipeline/daily.py record NNN <youtube|tiktok> <post_id> <status>`.
-     Si `create_post` falla (p. ej. `LimitReachedError`), `record NNN <plataforma> - failed "<mensaje>"`: el plan se
-     detiene y no se crea nada más en esta ejecución (los restantes quedan en espera).
-   - `NONE` o `STOP` (código 3): no hay más que crear; sigue al punto 3.
+     Si `create_post` falla (p. ej. `LimitReachedError`), `record NNN <plataforma> - failed "<mensaje>"`: esa plataforma
+     se detiene en este plan; la otra sigue (vuelve a pedir `create-next`).
+   - `NONE` (código 3): todo creado. `STOP` (código 3): hubo fallos; imprime cuáles y su motivo. En ambos casos sigue al punto 3.
    - `PENDING_RECORD` (código 6): falta el `record` del elemento anterior; regístralo (no lo vuelvas a crear).
    - `STALE`/`REFUSED` (código 5): el plan caducó o no autoriza crear; vuelve al punto 1 con una consulta nueva.
      Si no sabes si un `create_post` llegó a hacerse, NO lo repitas: la nueva instantánea lo mostrará y lo conciliará.
