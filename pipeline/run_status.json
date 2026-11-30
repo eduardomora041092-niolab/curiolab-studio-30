@@ -1,31 +1,5 @@
 {
- "run_id": "daa62e",
- "started": "2026-11-29T18:55:35-05:00",
- "stages": {
-  "pre-create": {
-   "status": "PASS",
-   "msg": "plan 6 posts, capacidad 9",
-   "at": "2026-11-29T18:59:19-05:00"
-  },
-  "scheduling": {
-   "status": "FAIL",
-   "msg": "create_post 093 youtube: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-   "at": "2026-11-29T18:56:58-05:00"
-  },
-  "confirm": {
-   "status": "PASS",
-   "msg": "confirm_1541402f6d85: 4 creados verificados (091, 092 YT+TT), sin duplicados",
-   "at": "2026-11-29T18:59:19-05:00"
-  },
-  "reconcile": {
-   "status": "PASS",
-   "msg": "pre-create_8171d0de986d: cola vacía, límite 10",
-   "at": "2026-11-29T18:59:19-05:00"
-  },
-  "metrics": {
-   "status": "SKIP",
-   "msg": "temporada 2 sin publicaciones aún",
-   "at": "2026-11-29T18:59:19-05:00"
-  }
- }
+ "run_id": "2b1d9b",
+ "started": "2026-11-29T19:07:12-05:00",
+ "stages": {}
 }
