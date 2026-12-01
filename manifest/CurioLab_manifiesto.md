@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-01T13:48-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-01T18:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -113,7 +113,7 @@ Actualizado: 2026-12-01T13:48-05:00 (America/New_York) · Costo real: US$0
 | 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PUBLISHED | https://www.youtube.com/shorts/TwfB48P9lW8 | https://tiktok.com/@curiolabstudio30/video/7714103415835462925 | PASS 27.133 s -15.7 LUFS |
 | 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PUBLISHED | https://www.youtube.com/shorts/GaK0AhdGmdM | https://tiktok.com/@curiolabstudio30/video/7714335911290653965 | PASS 27.3 s -15.8 LUFS |
 | 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714398215692487967 | PASS 28.6 s -15.6 LUFS |
-| 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | — | PASS 26.933 s -15.5 LUFS |
+| 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714474738847894798 | PASS 26.933 s -15.5 LUFS |
 | 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | — | PASS 28.933 s -15.8 LUFS |
 | 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | — | PASS 27.833 s -15.7 LUFS |
 | 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | — | PASS 28.033 s -15.7 LUFS |
