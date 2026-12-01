@@ -1,12 +1,18 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-11-30T18:42-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-11-30T19:55-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 264
 - **PRODUCED**: 4
 - **PUBLISHED**: 92
+
+## Cierre de la temporada 2 por plataforma (America/New_York)
+
+- Producción: hasta 2027-02-27 (calendario 091–360)
+- TikTok (3/día): 2026-11-30T09:00 → 2027-02-27T18:00 (270 vídeos)
+- YouTube (2/día, extensión 2026-12-01): 2026-11-30T09:00 → 2027-04-13T13:00 (270 vídeos)
 
 ## Vídeos con actividad
 
