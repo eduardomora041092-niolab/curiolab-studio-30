@@ -4,7 +4,9 @@ The scheduled Claude session follows RUNBOOK.md and calls these sub-commands; th
 need MCP connectors (Buffer, Drive) or judgement (writing scripts, checking visuals) are done by
 Claude itself, and their results are written back here with `record` / `log`.
 
-  python3 daily.py guard                       -> ACTIVE | ENDED (experiment window, America/New_York)
+  python3 daily.py guard [--detail]            -> ACTIVE | ENDED | WAITING (active until the LAST platform publishes the season)
+  python3 daily.py season-end                  -> JSON: close date per platform (TikTok 3/day, YouTube 2/day) from the catalogue
+  python3 daily.py weekly [MONDAY] [--check]   -> weekly report: views, subs gained, avg % viewed, % decided to watch (FALTANTE if no source)
   python3 daily.py status [--date YYYY-MM-DD]  -> JSON work list: due videos and what each still needs
   python3 daily.py render ID                   -> build + QA (template/build.py); marks PRODUCED if QA passes
   python3 daily.py host ID                     -> copies MP4 into media/, commits+pushes, verifies the public URL
@@ -78,12 +80,37 @@ def stage(name, status, msg=""):
 def cmd_stage(args):
     stage(args[0], args[1], " ".join(args[2:]))
 
-def cmd_guard(_):
+def season_end():
+    """Last publish time per platform for the season catalogue (091..360), from platform_due: TikTok = calendar slots
+    (3/day, ends with production on season.end); YouTube = its own 2/day sequence (extension authorised 2026-12-01)."""
+    ids = sorted(r["id"] for r in load(CAL) if in_season(r["id"]))
+    out = {}
+    for plat in CHANNELS:
+        dues = [platform_due(i, plat) for i in ids]
+        last = max(dues)
+        out[plat] = {"videos": len(ids), "first": min(dues).isoformat(), "last": last.isoformat(),
+                     "last_id": ids[dues.index(last)], "per_day": (YT_DAILY.get("max") if plat == "youtube" else 3)}
+    out["production_end"] = END.isoformat()
+    out["season_end"] = max(dt.datetime.fromisoformat(out[p]["last"]) for p in CHANNELS).date().isoformat()
+    return out
+
+def cmd_season_end(_):
+    print(json.dumps(season_end(), ensure_ascii=False, indent=1))
+
+def cmd_guard(args):
+    """ACTIVE until the LAST platform has published the whole season: production stops on season.end (no calendar date
+    is later), TikTok ends with it, YouTube keeps publishing the produced backlog at 2/day until its own close date."""
     today = now_local().date()
     st = state()
     ids = [k for k in st["videos"] if in_season(k)]
     done = bool(ids) and all(st["videos"][k]["estado"] == "PUBLISHED" for k in ids)
-    print("ENDED" if today > END or done else ("WAITING" if today < START else "ACTIVE"))
+    last = dt.date.fromisoformat(season_end()["season_end"])
+    verdict = "ENDED" if today > last or done else ("WAITING" if today < START else "ACTIVE")
+    if args and args[0] == "--detail":
+        phase = "production" if today <= END else "youtube-only"
+        print(json.dumps({"verdict": verdict, "phase": phase if verdict == "ACTIVE" else None, "today": today.isoformat(),
+                          "production_end": END.isoformat(), "season_end": last.isoformat()}, ensure_ascii=False)); return
+    print(verdict)
 
 def published_platforms(v):
     return sorted(p for p, x in v["posts"].items() if x.get("status") in ("sent", "scheduled", "sending"))
@@ -412,6 +439,98 @@ def cmd_lock(args):
     if action == "release" and os.path.exists(tokfile): os.remove(tokfile)
     print("OK")
 
+WEEKLY = (load(CONFIG_PATH, {}) or {}).get("weekly_metrics") or {}
+YT_FIELDS = (("subscribersGained", "suscriptores ganados"), ("averageViewPercentage", "porcentaje medio visto"),
+             ("stayedToWatchPct", "porcentaje que decidió ver"))
+
+def week_bounds(monday=None):
+    """Monday 00:00 .. next Monday 00:00 (America/New_York). Default: the last COMPLETE week."""
+    if monday:
+        d = dt.date.fromisoformat(monday)
+    else:
+        today = now_local().date(); d = today - dt.timedelta(days=today.weekday() + 7)
+    assert d.weekday() == 0, f"{d} no es lunes"
+    a = dt.datetime.combine(d, dt.time(0, 0), TZ); return a, a + dt.timedelta(days=7)
+
+def cmd_weekly(args):
+    """weekly [MONDAY] [--check] -> weekly YouTube/TikTok report for the season-2 videos.
+    Views (both platforms) come from Buffer captures in logs/metrics.csv: per post, last cumulative value captured by the
+    end of the week minus the last one before it starts. TikTok 'proporción media vista' is reported as TikTok only.
+    YouTube subscribers gained, average % viewed and % that decided to watch (stayed-to-watch) are read ONLY from
+    metrics/youtube_studio/<monday>.json (YouTube Studio / Analytics via vidIQ, or a Studio export); never estimated.
+    Without that file each one is FALTANTE with the reason. Writes logs/weekly/<monday>.md and logs/weekly_metrics.csv.
+    --check: prints DUE <monday> if the last complete week has no report yet, else DONE <monday> (writes nothing)."""
+    check = "--check" in args; args = [a for a in args if a != "--check"]
+    a, b = week_bounds(args[0] if args else None); monday = a.date().isoformat()
+    out_md = f"{REPO}/logs/weekly/{monday}.md"
+    if check:
+        first = dt.date.fromisoformat(WEEKLY.get("first_week", START.isoformat()))
+        print(("DONE " if os.path.exists(out_md) or a.date() < first else "DUE ") + monday); return
+    st = state(); rows = []
+    p = f"{REPO}/logs/metrics.csv"
+    if os.path.exists(p):
+        rows = [r for r in csv.DictReader(open(p, encoding="utf-8")) if in_season(r["video_id"])]
+    last = {}   # (vid, plat, post, metric) -> [(ts, value)]
+    for r in rows:
+        ts = dt.datetime.fromisoformat(r["captured_local"]); k = (r["video_id"], r["platform"], r["post_id"], r["metric"])
+        try: last.setdefault(k, []).append((ts, float(r["value"])))
+        except ValueError: pass
+    def val_at(series, t):
+        xs = [v for ts, v in sorted(series) if ts < t]; return xs[-1] if xs else None
+    views = {pl: 0.0 for pl in CHANNELS}; per_video = {}
+    for (vid, pl, post, m), s in last.items():
+        if m != "views": continue
+        end, start = val_at(s, b), val_at(s, a)
+        if end is None: continue
+        views[pl] += end - (start or 0)
+        per_video.setdefault(vid, {})[pl] = end
+    prop = []   # TikTok proportion watched = averageTimeWatched / duration (latest capture in week)
+    for (vid, pl, post, m), s in last.items():
+        if pl != "tiktok" or m != "averageTimeWatched": continue
+        v = val_at(s, b); dur = ((st["videos"].get(vid) or {}).get("qa") or {}).get("duration_s")
+        if v is not None and dur: prop.append(v / dur)   # seconds / seconds, same as compare-arms
+    prop.sort(); med = prop[len(prop) // 2] if prop else None
+    studio_path = f"{REPO}/{WEEKLY.get('studio_dir', 'metrics/youtube_studio')}/{monday}.json"
+    studio = load(studio_path)
+    yt = {}
+    for key, label in YT_FIELDS:
+        v = ((studio or {}).get("channel") or {}).get(key) if studio else None
+        if v is None:
+            why = ("sin export de YouTube Studio para esta semana" if not studio else f"el export no trae '{key}'")
+            yt[label] = {"value": None, "status": "FALTANTE", "reason": f"{why} ({os.path.relpath(studio_path, REPO)}); Buffer no da esta métrica"}
+        else:
+            yt[label] = {"value": v, "status": "OK", "source": studio.get("source", "YouTube Studio")}
+    pub = sorted(k for k, v in st["videos"].items() if in_season(k) and any(
+        (x.get("status") == "sent") for x in v["posts"].values()))
+    res = {"week": monday, "from": a.isoformat(), "to": b.isoformat(), "published_videos_total": len(pub),
+           "youtube": {"vistas (Buffer)": round(views["youtube"]), **yt},
+           "tiktok": {"vistas (Buffer)": round(views["tiktok"]),
+                      "proporción media vista, mediana (solo TikTok; NO sustituye a YouTube)": round(med, 3) if med is not None else None,
+                      "n_videos_proporcion": len(prop)},
+           "per_video_views_latest": per_video}
+    os.makedirs(os.path.dirname(out_md), exist_ok=True)
+    L = [f"# CurioLab — seguimiento semanal {monday} → {(b - dt.timedelta(days=1)).date().isoformat()} (America/New_York)", "",
+         "| Plataforma | Métrica | Valor | Estado / fuente |", "|---|---|---|---|",
+         f"| YouTube | vistas en la semana | {res['youtube']['vistas (Buffer)']} | Buffer (capturas de metrics.csv) |"]
+    for label in (l for _, l in YT_FIELDS):
+        x = yt[label]; L.append(f"| YouTube | {label} | {x['value'] if x['value'] is not None else '—'} | "
+                                + (x['status'] + ': ' + x['reason'] if x['status'] == 'FALTANTE' else 'OK: ' + x['source']) + " |")
+    L += [f"| TikTok | vistas en la semana | {res['tiktok']['vistas (Buffer)']} | Buffer |",
+          f"| TikTok | proporción media vista (mediana, n={len(prop)}) | {'—' if med is None else f'{med:.0%}'} | Buffer; solo TikTok (no sustituye a YouTube) |", "",
+          "## Uso para mejoras", "Las propuestas (guion, tema, primeros segundos) se escriben debajo con su ficha: dato que la respalda o",
+          "HIPÓTESIS + métrica, un cambio a la vez y sin interferir con el experimento vigente (`pipeline/editorial.json`).", ""]
+    open(out_md, "w").write("\n".join(L) + "\n")
+    wp = f"{REPO}/logs/weekly_metrics.csv"; new = not os.path.exists(wp)
+    with open(wp, "a", newline="") as fh:
+        w = csv.writer(fh)
+        if new: w.writerow(["week", "platform", "metric", "value", "status", "source"])
+        w.writerow([monday, "youtube", "vistas", res["youtube"]["vistas (Buffer)"], "OK", "Buffer"])
+        for label in (l for _, l in YT_FIELDS):
+            x = yt[label]; w.writerow([monday, "youtube", label, x["value"] if x["value"] is not None else "", x["status"], x.get("source") or x.get("reason")])
+        w.writerow([monday, "tiktok", "vistas", res["tiktok"]["vistas (Buffer)"], "OK", "Buffer"])
+        w.writerow([monday, "tiktok", "proporcion_media_vista_mediana", "" if med is None else round(med, 3), "OK" if med is not None else "SIN DATOS", "Buffer"])
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+
 def cmd_log(args):
     log(args[0], " ".join(args[1:]))
 
@@ -428,6 +547,9 @@ def cmd_export(_):
         fields = list(dict.fromkeys(k for r in cal for k in r))   # season-2 rows carry extra ficha fields
         w = csv.DictWriter(fh, fieldnames=fields, restval=""); w.writeheader(); w.writerows(cal)
     t2 = [r for r in cal if r.get("temporada") == 2]
+    for r in t2:   # per-platform publish time (America/New_York): TikTok 3/day on the calendar slot, YouTube 2/day sequence
+        for plat, col in (("tiktok", "tiktok_publica_NY"), ("youtube", "youtube_publica_NY")):
+            r[col] = platform_due(r["id"], plat).strftime("%Y-%m-%d %H:%M")
     if t2:
         with open(f"{REPO}/calendar/CurioLab_T2_calendario_270.csv", "w", newline="", encoding="utf-8-sig") as fh:
             w = csv.DictWriter(fh, fieldnames=list(t2[0].keys()), restval=""); w.writeheader(); w.writerows(t2)
@@ -435,6 +557,11 @@ def cmd_export(_):
     for r in cal: counts[r["estado"]] = counts.get(r["estado"], 0) + 1
     L = ["# CurioLab Studio 30 — Manifiesto maestro", "", f"Actualizado: {now_local().isoformat(timespec='minutes')} (America/New_York) · Costo real: US$0", "",
          "## Estado", ""] + [f"- **{k}**: {v}" for k, v in sorted(counts.items())]
+    se = season_end()
+    L += ["", "## Cierre de la temporada 2 por plataforma (America/New_York)", "",
+          f"- Producción: hasta {se['production_end']} (calendario 091–360)",
+          f"- TikTok (3/día): {se['tiktok']['first'][:16]} → {se['tiktok']['last'][:16]} ({se['tiktok']['videos']} vídeos)",
+          f"- YouTube (2/día, extensión 2026-12-01): {se['youtube']['first'][:16]} → {se['youtube']['last'][:16]} ({se['youtube']['videos']} vídeos)"]
     L += ["", "## Vídeos con actividad", "", "| ID | Fecha | Título | Estado | YouTube | TikTok | QA |", "|---|---|---|---|---|---|---|"]
     for r in cal:
         v = st["videos"][r["id"]]
@@ -451,6 +578,6 @@ def cmd_export(_):
 
 if __name__ == "__main__":
     {"guard": cmd_guard, "status": cmd_status, "render": cmd_render, "host": cmd_host, "caption": cmd_caption,
-     "record": cmd_record, "lock": cmd_lock, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "compare-arms": cmd_compare_arms, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage,
+     "record": cmd_record, "lock": cmd_lock, "season-end": cmd_season_end, "weekly": cmd_weekly, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "compare-arms": cmd_compare_arms, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage,
      **{k: (lambda a, k=k: getattr(__import__("queue_editorial"), "cmd_" + k.replace("-", "_"))(a))
         for k in ("snapshot-query", "snapshot-links", "queue", "create-next", "editorial", "cycle")}}[sys.argv[1]](sys.argv[2:])

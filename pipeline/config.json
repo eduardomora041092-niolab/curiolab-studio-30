@@ -21,7 +21,9 @@
   "last_id": "360",
   "max_videos": 270,
   "authorized": "2026-11-29 (Eduardo, ver DEPENDENCIAS.md)",
-  "tts_lang": "es-419"
+  "tts_lang": "es-419",
+  "production_end": "2027-02-27",
+  "note_end": "'end' = fin de la PRODUCCIÓN y de TikTok (calendario 091–360, 3/día). La temporada sigue activa hasta la última publicación por plataforma: YouTube publica los 270 a 2/día (extensión autorizada por Eduardo el 2026-12-01). Fechas de cierre: `daily.py season-end` (se calculan con platform_due, no se fijan a mano)."
  },
  "season1": {
   "start": "2026-10-20",
@@ -36,5 +38,19 @@
    2
   ],
   "note": "Decisión del dueño 2026-11-30: máximo operativo de 2 Shorts/día en YouTube vía Buffer (Buffer rechaza el 3.º: 'Limit reached … YouTube allows in a day (2)'); TikTok mantiene 3/día. Desde 091, el YouTube de cada vídeo va al siguiente cupo libre (09:00 y 13:00 de Nueva York) conservando el orden de calendario; TikTok sigue en su hora de calendario."
+ },
+ "youtube_extension": {
+  "authorized": "2026-12-01 00:43 UTC (Eduardo)",
+  "text": "Eduardo acepta tu recomendación. Implementa la extensión de la temporada de CurioLab en YouTube para publicar los 270 Shorts del plan, con un máximo de 2 al día en YouTube y 3 en TikTok.",
+  "tiktok_daily": 3,
+  "youtube_daily": 2
+ },
+ "weekly_metrics": {
+  "week_starts": "monday",
+  "timezone": "America/New_York",
+  "first_week": "2026-11-30",
+  "studio_dir": "metrics/youtube_studio",
+  "vidiq_credits_authorized": false,
+  "note": "Vistas de YouTube y TikTok salen de Buffer (metrics.csv). Suscriptores ganados, porcentaje medio visto y 'decidió ver' (stayed-to-watch) de YouTube SOLO salen de YouTube Studio/Analytics: vía vidIQ (canal de CurioLab autorizado en vidIQ + 5 créditos por llamada, requiere vidiq_credits_authorized=true) o un export de Studio guardado en studio_dir/<lunes>.json. Sin eso se marcan FALTANTE con el motivo."
  }
 }

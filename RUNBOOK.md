@@ -11,8 +11,12 @@ ejecución nunca debe crear publicaciones duplicadas.
 - PROHIBIDO: usar Metricool; tocar NIO LAB u otras marcas; editar o borrar publicaciones existentes;
   activar planes o funciones de pago; usar créditos de vidIQ para generar audio o vídeo; publicar fuera
   del calendario; publicar dos veces el mismo vídeo en un mismo canal.
-- Ventana activa: **Temporada 2, del 2026-11-30 al 2027-02-27** (America/New_York), vídeos 091–360, tope duro de 270
-  (`pipeline/config.json` → `season`). La temporada 1 (001–090, 2026-10-20 a 2026-11-18) está cerrada: no se toca.
+- Ventana activa: **Temporada 2** (America/New_York), vídeos 091–360, tope duro de 270 (`pipeline/config.json` → `season`).
+  **Producción y TikTok: 2026-11-30 → 2027-02-27 18:00** (3/día). **YouTube: 2026-11-30 → 2027-04-13 13:00** (2/día;
+  extensión autorizada por Eduardo el 2026-12-01 para publicar los 270, `config.json` → `youtube_extension`).
+  Las fechas salen de `python3 pipeline/daily.py season-end` (catálogo + cupos), no se escriben a mano.
+  Del 2027-02-28 al 2027-04-13 no se produce nada: solo se concilia, se mide y se programa YouTube.
+  La temporada 1 (001–090, 2026-10-20 a 2026-11-18) está cerrada: no se toca.
 
 ## Temporada 2 — reglas adicionales (autorización del dueño del 2026-11-29, ver DEPENDENCIAS.md)
 - **Voz latino neutra:** cada `template/videos/vNNN.py` desde 091 declara `LANG = "es-419"` (Kokoro con fonética
@@ -41,8 +45,10 @@ ejecución nunca debe crear publicaciones duplicadas.
   `youtube_daily`): **TikTok** mantiene 3/día en su hora de calendario (09:00, 13:00, 18:00); **YouTube** sigue su propia
   secuencia en orden de calendario, 2/día a las 09:00 y 13:00 (091–092 el 30-nov, 093–094 el 1-dic, 095–096 el 2-dic…),
   calculada por `daily.platform_due()`. El plan nunca propone un 3.º YouTube en un día que ya tenga 2 vivos en Buffer
-  (queda en `waiting` con «cupo diario de YouTube (2) ya ocupado el …»). Consecuencia: YouTube se va retrasando frente a
-  TikTok y no termina dentro de la temporada (360 caería el 2027-04-13).
+  (queda en `waiting` con «cupo diario de YouTube (2) ya ocupado el …»). YouTube va por detrás de TikTok y termina el
+  **2027-04-13 13:00** (vídeo 360): la temporada sigue activa hasta entonces (extensión del 2026-12-01). Las publicaciones
+  ya confirmadas en Buffer conservan su `dueAt` (coinciden con `platform_due`; lo comprueba `test_season_ext.py`).
+  La columna `youtube_publica_NY`/`tiktok_publica_NY` del calendario T2 (export) muestra la hora de cada plataforma.
 - **Cada plataforma se procesa por separado.** Si un `create_post` falla (p. ej. ese límite), `record … - failed "<mensaje>"`
   detiene SOLO esa plataforma en este plan; `create-next` sigue ofreciendo la otra. Al final `create-next` responde `STOP`
   con los fallidos y su motivo (etapa scheduling FAIL), y en la confirmación cada publicación prevista que no esté en
@@ -71,7 +77,10 @@ paso 7 (después del push y de comprobar la copia en Drive), también si la ejec
 
 ## 1. Guarda de fechas
 `python3 pipeline/daily.py guard`
-- `ENDED` (después del 2027-02-27 o con los 270 vídeos de T2 publicados): haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
+`guard --detail` da además `phase`: `production` (hasta el 2027-02-27) o `youtube-only` (2027-02-28 → 2027-04-13: no hay
+nada que producir; `status` solo lista vídeos ya producidos a los que les falta YouTube).
+- `ENDED` (después del cierre de la ÚLTIMA plataforma, hoy 2027-04-13 según `season-end`, o con los 270 vídeos de T2
+  publicados en ambos canales): haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
   "CurioLab — producción diaria" con `update_trigger` (enabled=false), registra `daily.py log INFO "experimento finalizado"`, exporta, haz push, ejecuta `lock release` y termina con
   el mensaje "✅ CurioLab: experimento finalizado".
 - `WAITING`: no hagas nada más que `lock release` y termina.
@@ -123,6 +132,38 @@ paso 7 (después del push y de comprobar la copia en Drive), también si la ejec
    aplican desde el siguiente vídeo sin guion (`applies_from`), nunca retroactivamente. Tras 6 vídeos con la regla R1
    se compara la retención antes/después y, si no mejora al menos 3 puntos, se revierte sola.
 
+## 3b. Skills de YouTube del proyecto (obligatorio)
+Están en `.claude/skills/` de este repositorio (yt-audit, yt-retention, yt-script; commit d51c86a, solo SKILL.md y
+hooks.json de youtube-agent-skill@a2feb21). Una sesión programada que clona el repositorio en una subcarpeta puede no
+cargarlos sola: **léelos con la herramienta Read** en los pasos indicados, siempre primero su `CURIOLAB.md` (prevalece) y
+`.claude/youtube/voice.md`. Nunca descargues ni ejecutes hookscore.py, retention.py ni title.py, ni uses umbrales de vídeo largo.
+- **yt-script** → en el paso 5b, antes de escribir cada guion nuevo.
+- **yt-retention** y **yt-audit** → en el seguimiento semanal (3c).
+Deja constancia: en `evidence/NNN/visual_review.md` la línea `Skills: yt-script (CURIOLAB.md) — <qué aplicaste>`; en el
+informe semanal, qué dijo cada skill. Sin esa línea, la vigilancia lo marca como FALLO.
+
+## 3c. Seguimiento semanal (lunes, primera ejecución que lo encuentre pendiente)
+1. `python3 pipeline/daily.py weekly --check` → `DUE <lunes>` o `DONE <lunes>`. Si es `DONE`, salta a 4.
+2. Fuentes de YouTube (solo con accesos existentes; nunca métricas de TikTok como sustituto):
+   - Vistas: Buffer (`metrics.csv`, ya capturado en el paso 3).
+   - Suscriptores ganados, porcentaje medio visto y porcentaje que decidió ver: SOLO YouTube Studio/Analytics.
+     `vidiq_user_channels` (0 créditos). Si el canal de CurioLab aparece y `config.json` → `weekly_metrics.vidiq_credits_authorized`
+     es `true`: `vidiq_channel_analytics` (channelId del canal, startDate = lunes, endDate = domingo, metrics `views`,
+     `subscribersGained`, `averageViewPercentage`, `filters` `creatorContentType==shorts`) y `vidiq_channel_analytics_extended`
+     report `shorts_stayed_to_watch` (startDate = lunes, endDate = lunes siguiente). Guarda las respuestas COMPLETAS en
+     `metrics/youtube_studio/<lunes>.raw.json` y los totales en `metrics/youtube_studio/<lunes>.json` con
+     `{"source": "...", "retrieved_at": "...", "channel": {"subscribersGained": n, "averageViewPercentage": n, "stayedToWatchPct": n}}`
+     copiando los valores tal cual (null si no vienen; nunca calcules «decidió ver» a partir de otros campos).
+     Si el canal no aparece, o los créditos no están autorizados, o el informe pide la extensión del navegador, NO
+     lo intentes de otra forma: esas métricas quedan FALTANTE con el motivo exacto.
+3. `python3 pipeline/daily.py weekly` → escribe `logs/weekly/<lunes>.md` y `logs/weekly_metrics.csv`.
+4. Lee yt-retention y yt-audit (3b) y añade a `logs/weekly/<lunes>.md` como máximo UNA propuesta para cada eje —
+   guion, tema, primeros segundos — con su ficha (DATO que la respalda o HIPÓTESIS + métrica de éxito + vídeos donde se
+   probaría). Mientras haya un experimento abierto en `editorial.json` (hoy `pregunta_situada`, decisión prevista ~2026-12-13),
+   las propuestas quedan **en cola** y no se aplican. Después, se aplica solo la primera de la cola, de una en una, con
+   su entrada en `logs/editorial_log.md` y `applies_from`, como cualquier cambio editorial.
+5. Copia el resumen semanal al `CurioLab_run_…txt` de Drive de esa ejecución.
+
 ## 4. Lista de trabajo
 `python3 pipeline/daily.py status` → vídeos con fecha ≤ MAÑANA a los que les falta alguna plataforma, más
 `editorial_rules` y `editorial_reasons`, que son obligatorias para los guiones nuevos.
@@ -155,6 +196,9 @@ Crea `template/videos/vNNN.py` siguiendo el formato de `v002.py`–`v012.py`:
   debe mostrar exactamente lo que dice su frase. Etiquetas que no tapen el mecanismo. Nada de logotipos,
   marcas, personajes conocidos ni personas reales. Poppins no tiene "→" ni "✓": no los uses.
 - `KEYWORDS`: palabras clave en minúscula que se resaltan en los subtítulos.
+- **Skill yt-script (3b):** antes de escribir, lee `.claude/skills/yt-script/CURIOLAB.md`, `SKILL.md` y `voice.md`. Úsalo
+  para el gancho y los tiempos de los primeros 0–3 s y 3–5 s, siempre dentro de las reglas de este RUNBOOK (brazo del
+  experimento, ≤ 12 palabras, ¿…?, acción desde 0 s). Si hay una propuesta semanal ya APLICADA (3c.4), respétala.
 
 ### 5c. Previsualización y revisión visual
 `python3 template/build.py template/videos/vNNN.py --preview` y **mira** `work/NNN/preview_sheet.png`
