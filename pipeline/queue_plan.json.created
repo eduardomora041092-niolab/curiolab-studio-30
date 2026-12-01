@@ -1,23 +1,23 @@
 {
- "generated": "2026-11-30T17:53:28-05:00",
+ "generated": "2026-12-01T07:02:21-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
- "free_after_plan": 1,
+ "occupied": 7,
+ "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
-   "sent": 2,
+   "scheduled": 2,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 3,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "096",
+   "id": "097",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-01T18:00:00-05:00",
-   "text": "¿Por qué sudamos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-02T09:00:00-05:00",
+   "text": "¿Cómo funciona una calculadora solar?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-096/CurioLab_096.mp4",
-    "title": "CurioLab_096.mp4",
-    "thumbnailOffset": 1301
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-097/CurioLab_097.mp4",
+    "title": "CurioLab_097.mp4",
+    "thumbnailOffset": 3455
    },
    "metadata": {
     "tiktok": {
@@ -47,65 +47,65 @@
    }
   },
   {
-   "id": "095",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-02T09:00:00-05:00",
-   "text": "¿Cómo sube un barco por una esclusa?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-095/CurioLab_095.mp4",
-    "title": "CurioLab_095.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo sube un barco por una esclusa?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "096",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
+   "id": "098",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
    "dueAt": "2026-12-02T13:00:00-05:00",
-   "text": "¿Por qué sudamos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "text": "¿Cómo atrapa estaciones una radio FM?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-096/CurioLab_096.mp4",
-    "title": "CurioLab_096.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-098/CurioLab_098.mp4",
+    "title": "CurioLab_098.mp4",
+    "thumbnailOffset": 1791
    },
    "metadata": {
-    "youtube": {
-     "title": "¿Por qué sudamos?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
+    "tiktok": {
      "isAiGenerated": true
     }
    }
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "id": "099",
+   "platform": "tiktok",
+   "dueAt": "2026-12-02T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "097",
+   "platform": "youtube",
+   "dueAt": "2026-12-03T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "098",
+   "platform": "youtube",
+   "dueAt": "2026-12-03T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "099",
+   "platform": "youtube",
+   "dueAt": "2026-12-04T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  }
+ ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261130T175328_pre-create_894530d50fa0/",
+   "file": "evidence/buffer/20261201T070221_pre-create_53fdcef2d8f9/",
    "files": {
-    "account.json": "3d42f79a3daf8456ef012e6b634f0c6c2ef5e64a79cb5cde5dbdf29f1d297403",
-    "errors.json": "f967f5be41f53b14002eb041a8d76de4e2ca3d4421a4091339d0510aed580a99",
-    "open.json": "84ddff1e81c2523cf35c665cc3bc1584eaf213b87db87be376663ef914279b7c",
-    "recent.json": "371e1e74b66470492c7edffb3219bbd1a2feaec753804fbb4ca6178714a7aeb5"
+    "account.json": "15f3766d17d5df35bbf50ec82d143304f6b6cfdb097867685f0b64684c409af4",
+    "errors.json": "c1e2533e591e0390ba4624a6518a2108d6c75d34afef867cd07c000563caf381",
+    "open.json": "644409515dee2b9b2fcb5b9097bd843abcb9c6db4258ecfae88d0aafeb1b264f",
+    "recent.json": "b8b1031ee2bf9e6cf9362e685191b1d6d036fd5a72cf70903c1591d9806eb6a2"
    },
-   "nonce": "894530d50fa0",
-   "nonce_issued": "2026-11-30T17:52:59-05:00",
-   "buffer_time": "2026-11-30T17:53:16-05:00",
+   "nonce": "53fdcef2d8f9",
+   "nonce_issued": "2026-12-01T07:00:53-05:00",
+   "buffer_time": "2026-12-01T07:01:01-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -115,36 +115,26 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-11-30T18:03:28-05:00",
+ "valid_until": "2026-12-01T07:12:21-05:00",
  "offered": [
   {
-   "id": "096",
+   "id": "097",
    "platform": "tiktok",
-   "offered": "2026-11-30T17:53:28-05:00",
+   "offered": "2026-12-01T07:02:28-05:00",
    "result": {
-    "post_id": "6b0dfe6cd7825bcd3c62468c",
+    "post_id": "6b0eb75802f4dec4ec3fb5b2",
     "status": "scheduled",
-    "at": "2026-11-30T17:53:35-05:00"
+    "at": "2026-12-01T07:02:34-05:00"
    }
   },
   {
-   "id": "095",
-   "platform": "youtube",
-   "offered": "2026-11-30T17:53:35-05:00",
+   "id": "098",
+   "platform": "tiktok",
+   "offered": "2026-12-01T07:02:35-05:00",
    "result": {
-    "post_id": "6b0dfe7456eae3eece497d43",
+    "post_id": "6b0eb75fcc8653a46696d2ea",
     "status": "scheduled",
-    "at": "2026-11-30T17:53:43-05:00"
-   }
-  },
-  {
-   "id": "096",
-   "platform": "youtube",
-   "offered": "2026-11-30T17:53:43-05:00",
-   "result": {
-    "post_id": "6b0dfe7b28d82d57f698ee64",
-    "status": "scheduled",
-    "at": "2026-11-30T17:53:50-05:00"
+    "at": "2026-12-01T07:02:41-05:00"
    }
   }
  ]

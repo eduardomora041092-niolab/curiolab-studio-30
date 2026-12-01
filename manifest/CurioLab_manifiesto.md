@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-11-30T19:55-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-01T07:03-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 264
-- **PRODUCED**: 4
+- **PLANNED**: 261
+- **PRODUCED**: 7
 - **PUBLISHED**: 92
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -114,6 +114,9 @@ Actualizado: 2026-11-30T19:55-05:00 (America/New_York) · Costo real: US$0
 | 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 | 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
 | 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | — | PASS 26.933 s -15.5 LUFS |
+| 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | — | PASS 28.933 s -15.8 LUFS |
+| 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | — | PASS 27.833 s -15.7 LUFS |
+| 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | — | PASS 28.033 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -213,9 +216,9 @@ Actualizado: 2026-11-30T19:55-05:00 (America/New_York) · Costo real: US$0
 - 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PRODUCED
 - 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PRODUCED
 - 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PRODUCED
-- 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PLANNED
-- 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PLANNED
-- 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PLANNED
+- 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PRODUCED
+- 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PRODUCED
+- 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PRODUCED
 - 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PLANNED
 - 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PLANNED
 - 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PLANNED

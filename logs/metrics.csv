@@ -5243,3 +5243,15 @@ captured_local,video_id,platform,post_id,metric,value
 2026-11-19T06:49:08-05:00,088,youtube,6afc40b0b9fb95e12d030e29,comments,0
 2026-11-19T06:49:08-05:00,088,youtube,6afc40b0b9fb95e12d030e29,engagementRate,0
 2026-11-19T06:49:08-05:00,088,youtube,6afc40b0b9fb95e12d030e29,views,27
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,reactions,1
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,comments,0
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,engagementRate,0.9
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,views,111
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,shares,0
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,reach,0
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,totalTimeWatched,18
+2026-12-01T06:40:42-05:00,091,tiktok,6b0cbba93e3c740122fa2e9e,averageTimeWatched,9.56
+2026-12-01T06:40:42-05:00,091,youtube,6b0cbba3fdca5b489414ebd6,reactions,5
+2026-12-01T06:40:42-05:00,091,youtube,6b0cbba3fdca5b489414ebd6,comments,0
+2026-12-01T06:40:42-05:00,091,youtube,6b0cbba3fdca5b489414ebd6,engagementRate,2.34
+2026-12-01T06:40:42-05:00,091,youtube,6b0cbba3fdca5b489414ebd6,views,214
