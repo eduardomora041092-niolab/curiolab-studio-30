@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T07:03-05:00",
+ "actualizado": "2026-12-01T13:48-05:00",
  "estados": {
-  "PUBLISHED": 92,
-  "PRODUCED": 7,
+  "PUBLISHED": 94,
+  "PRODUCED": 5,
   "PLANNED": 261
  },
  "costo_real_usd": 0,
@@ -8434,7 +8434,7 @@
    "fecha": "2026-11-30",
    "titulo": "¿Por qué el metal se siente más frío que la madera?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b0d734ad64d6216bfd8e853",
@@ -8444,9 +8444,9 @@
     },
     "youtube": {
      "post_id": "6b0d735eb4a6658092cf4ef7",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-11-30T08:00:19-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/TwfB48P9lW8",
+     "recorded": "2026-12-01T13:42:00-05:00"
     }
    },
    "qa": {
@@ -8584,19 +8584,19 @@
    "fecha": "2026-12-01",
    "titulo": "¿Cómo agranda la imagen un proyector?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b0d73704560d8c5baac3508",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-11-30T08:00:36-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7714335911290653965",
+     "recorded": "2026-12-01T13:42:00-05:00"
     },
     "youtube": {
      "post_id": "6b0d737ed64d6216bfd9447f",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-11-30T08:00:50-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/GaK0AhdGmdM",
+     "recorded": "2026-12-01T13:42:00-05:00"
     }
    },
    "qa": {
@@ -8738,9 +8738,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b0d738a4560d8c5baac5474",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-11-30T08:01:01-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7714398215692487967",
+     "recorded": "2026-12-01T13:42:00-05:00"
     },
     "youtube": {
      "post_id": "6b0dfe7456eae3eece497d43",
@@ -9041,6 +9041,12 @@
      "status": "scheduled",
      "url": "",
      "recorded": "2026-12-01T07:02:34-05:00"
+    },
+    "youtube": {
+     "post_id": "6b0f15a79c02625c8857d3b6",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-01T13:44:58-05:00"
     }
    },
    "qa": {
@@ -9186,6 +9192,12 @@
      "status": "scheduled",
      "url": "",
      "recorded": "2026-12-01T07:02:41-05:00"
+    },
+    "youtube": {
+     "post_id": "6b0f15b0beceb189cf85914c",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-01T13:45:07-05:00"
     }
    },
    "qa": {
@@ -9325,7 +9337,20 @@
    "titulo": "¿Qué es un año luz?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b0f1596beceb189cf858218",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-01T13:44:41-05:00"
+    },
+    "youtube": {
+     "post_id": "6b0f15b832ecba1ae6790312",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-01T13:45:17-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.033,
@@ -9455,7 +9480,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-099/CurioLab_099.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28033
   },
   "100": {
    "fecha": "2026-12-03",

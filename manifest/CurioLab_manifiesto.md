@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-01T07:03-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-01T13:48-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 261
-- **PRODUCED**: 7
-- **PUBLISHED**: 92
+- **PRODUCED**: 5
+- **PUBLISHED**: 94
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -110,9 +110,9 @@ Actualizado: 2026-12-01T07:03-05:00 (America/New_York) · Costo real: US$0
 | 090 | 2026-11-18 | ¿Cómo trepa un gecko por el cristal? | PUBLISHED | — | — | PASS 28.667 s -15.7 LUFS |
 | 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PUBLISHED | https://www.youtube.com/shorts/te8JtGDSVw0 | https://tiktok.com/@curiolabstudio30/video/7713964636776828173 | PASS 28.067 s -15.8 LUFS |
 | 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PUBLISHED | https://www.youtube.com/shorts/jDkciDEUkvs | https://tiktok.com/@curiolabstudio30/video/7714026809519541517 | PASS 29.033 s -15.6 LUFS |
-| 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714103415835462925 | PASS 27.133 s -15.7 LUFS |
-| 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
-| 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
+| 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PUBLISHED | https://www.youtube.com/shorts/TwfB48P9lW8 | https://tiktok.com/@curiolabstudio30/video/7714103415835462925 | PASS 27.133 s -15.7 LUFS |
+| 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PUBLISHED | https://www.youtube.com/shorts/GaK0AhdGmdM | https://tiktok.com/@curiolabstudio30/video/7714335911290653965 | PASS 27.3 s -15.8 LUFS |
+| 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714398215692487967 | PASS 28.6 s -15.6 LUFS |
 | 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | — | PASS 26.933 s -15.5 LUFS |
 | 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | — | PASS 28.933 s -15.8 LUFS |
 | 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | — | PASS 27.833 s -15.7 LUFS |
@@ -212,8 +212,8 @@ Actualizado: 2026-12-01T07:03-05:00 (America/New_York) · Costo real: US$0
 - 090 · 2026-11-18 · Ciencia · ¿Cómo trepa un gecko por el cristal? · PUBLISHED
 - 091 · 2026-11-30 · Mecanismo · ¿Cómo se cierra el velcro? · PUBLISHED
 - 092 · 2026-11-30 · Mecanismo · ¿Cómo sabe el celular que lo giraste? · PUBLISHED
-- 093 · 2026-11-30 · Ciencia · ¿Por qué el metal se siente más frío que la madera? · PRODUCED
-- 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PRODUCED
+- 093 · 2026-11-30 · Ciencia · ¿Por qué el metal se siente más frío que la madera? · PUBLISHED
+- 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PUBLISHED
 - 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PRODUCED
 - 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PRODUCED
 - 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PRODUCED

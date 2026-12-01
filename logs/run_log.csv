@@ -1316,3 +1316,19 @@ timestamp_local,level,message
 2026-12-01T07:02:41-05:00,INFO,etapa scheduling: PASS 2 creados y registrados de 2 autorizados
 2026-12-01T07:03:05-05:00,INFO,"en espera por capacidad: 099 tiktok (cola de Buffer llena), 097 youtube (cola de Buffer llena), 098 youtube (cola de Buffer llena), 099 youtube (cola de Buffer llena)"
 2026-12-01T07:03:05-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 4"
+2026-12-01T13:42:00-05:00,INFO,conciliado 093 youtube 6b0d735eb4a6658092cf4ef7 sent https://www.youtube.com/shorts/TwfB48P9lW8
+2026-12-01T13:42:00-05:00,INFO,conciliado 094 tiktok 6b0d73704560d8c5baac3508 sent https://tiktok.com/@curiolabstudio30/video/7714335911290653965
+2026-12-01T13:42:00-05:00,INFO,conciliado 094 youtube 6b0d737ed64d6216bfd9447f sent https://www.youtube.com/shorts/GaK0AhdGmdM
+2026-12-01T13:42:00-05:00,INFO,conciliado 095 tiktok 6b0d738a4560d8c5baac5474 sent https://tiktok.com/@curiolabstudio30/video/7714398215692487967
+2026-12-01T13:42:00-05:00,INFO,"etapa reconcile: PASS ocupados 5/10, crear 4, en espera 0"
+2026-12-01T13:42:04-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-01T13:42:11-05:00,INFO,metrics appended for 2 posts
+2026-12-01T13:42:11-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-01T13:44:34-05:00,INFO,"etapa pre-create: PASS ocupados 5/10, crear 4, en espera 0"
+2026-12-01T13:44:41-05:00,INFO,099 tiktok 6b0f1596beceb189cf858218 scheduled 
+2026-12-01T13:44:58-05:00,INFO,097 youtube 6b0f15a79c02625c8857d3b6 scheduled 
+2026-12-01T13:45:07-05:00,INFO,098 youtube 6b0f15b0beceb189cf85914c scheduled 
+2026-12-01T13:45:17-05:00,INFO,099 youtube 6b0f15b832ecba1ae6790312 scheduled 
+2026-12-01T13:45:17-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
+2026-12-01T13:47:59-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 0"
+2026-12-01T13:48:04-05:00,INFO,"create_post YouTube: el esquema MCP exige metadata.youtube.type; se añadió type=short (igual que los YT ya publicados); modo, hora y texto sin cambios"

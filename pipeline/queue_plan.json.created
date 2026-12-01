@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-01T07:02:21-05:00",
+ "generated": "2026-12-01T13:44:34-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 7,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 0,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 3,
-   "sent": 0,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,84 +28,106 @@
  "reconciled": [],
  "create": [
   {
-   "id": "097",
+   "id": "099",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-02T09:00:00-05:00",
+   "dueAt": "2026-12-02T18:00:00-05:00",
+   "text": "¿Qué es un año luz?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-099/CurioLab_099.mp4",
+    "title": "CurioLab_099.mp4",
+    "thumbnailOffset": 2879
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "097",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-03T09:00:00-05:00",
    "text": "¿Cómo funciona una calculadora solar?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
     "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-097/CurioLab_097.mp4",
-    "title": "CurioLab_097.mp4",
-    "thumbnailOffset": 3455
+    "title": "CurioLab_097.mp4"
    },
    "metadata": {
-    "tiktok": {
+    "youtube": {
+     "title": "¿Cómo funciona una calculadora solar?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
      "isAiGenerated": true
     }
    }
   },
   {
    "id": "098",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-02T13:00:00-05:00",
+   "dueAt": "2026-12-03T13:00:00-05:00",
    "text": "¿Cómo atrapa estaciones una radio FM?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
     "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-098/CurioLab_098.mp4",
-    "title": "CurioLab_098.mp4",
-    "thumbnailOffset": 1791
+    "title": "CurioLab_098.mp4"
    },
    "metadata": {
-    "tiktok": {
+    "youtube": {
+     "title": "¿Cómo atrapa estaciones una radio FM?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "099",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-04T09:00:00-05:00",
+   "text": "¿Qué es un año luz?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-099/CurioLab_099.mp4",
+    "title": "CurioLab_099.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Qué es un año luz?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
      "isAiGenerated": true
     }
    }
   }
  ],
- "waiting": [
-  {
-   "id": "099",
-   "platform": "tiktok",
-   "dueAt": "2026-12-02T18:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
-   "id": "097",
-   "platform": "youtube",
-   "dueAt": "2026-12-03T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
-   "id": "098",
-   "platform": "youtube",
-   "dueAt": "2026-12-03T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
-   "id": "099",
-   "platform": "youtube",
-   "dueAt": "2026-12-04T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  }
- ],
+ "waiting": [],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261201T070221_pre-create_53fdcef2d8f9/",
+   "file": "evidence/buffer/20261201T134434_pre-create_5d8f27f21a8c/",
    "files": {
-    "account.json": "15f3766d17d5df35bbf50ec82d143304f6b6cfdb097867685f0b64684c409af4",
-    "errors.json": "c1e2533e591e0390ba4624a6518a2108d6c75d34afef867cd07c000563caf381",
-    "open.json": "644409515dee2b9b2fcb5b9097bd843abcb9c6db4258ecfae88d0aafeb1b264f",
-    "recent.json": "b8b1031ee2bf9e6cf9362e685191b1d6d036fd5a72cf70903c1591d9806eb6a2"
+    "account.json": "eb97cc97dd9fb36553eecde10649d0b3ac25732c9e310dffdf649885e9d3a5ef",
+    "errors.json": "08b8f53ba1087a410c2b53c39f20d6a7acea28e6159b8bceadb4fe6d751cf3df",
+    "open.json": "ba2ccd7fe11afa5ff4799ca3390673cea0ec12e4ec7f3b2045030d78b818da08",
+    "recent.json": "d947f3965369dddfc33f556cd4f114d67464283d577a468049be8694b4ad4c77"
    },
-   "nonce": "53fdcef2d8f9",
-   "nonce_issued": "2026-12-01T07:00:53-05:00",
-   "buffer_time": "2026-12-01T07:01:01-05:00",
+   "nonce": "5d8f27f21a8c",
+   "nonce_issued": "2026-12-01T13:42:28-05:00",
+   "buffer_time": "2026-12-01T13:42:34-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -115,26 +137,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-01T07:12:21-05:00",
+ "valid_until": "2026-12-01T13:54:34-05:00",
  "offered": [
   {
-   "id": "097",
+   "id": "099",
    "platform": "tiktok",
-   "offered": "2026-12-01T07:02:28-05:00",
+   "offered": "2026-12-01T13:44:34-05:00",
    "result": {
-    "post_id": "6b0eb75802f4dec4ec3fb5b2",
+    "post_id": "6b0f1596beceb189cf858218",
     "status": "scheduled",
-    "at": "2026-12-01T07:02:34-05:00"
+    "at": "2026-12-01T13:44:41-05:00"
+   }
+  },
+  {
+   "id": "097",
+   "platform": "youtube",
+   "offered": "2026-12-01T13:44:41-05:00",
+   "result": {
+    "post_id": "6b0f15a79c02625c8857d3b6",
+    "status": "scheduled",
+    "at": "2026-12-01T13:44:58-05:00"
    }
   },
   {
    "id": "098",
-   "platform": "tiktok",
-   "offered": "2026-12-01T07:02:35-05:00",
+   "platform": "youtube",
+   "offered": "2026-12-01T13:44:58-05:00",
    "result": {
-    "post_id": "6b0eb75fcc8653a46696d2ea",
+    "post_id": "6b0f15b0beceb189cf85914c",
     "status": "scheduled",
-    "at": "2026-12-01T07:02:41-05:00"
+    "at": "2026-12-01T13:45:07-05:00"
+   }
+  },
+  {
+   "id": "099",
+   "platform": "youtube",
+   "offered": "2026-12-01T13:45:07-05:00",
+   "result": {
+    "post_id": "6b0f15b832ecba1ae6790312",
+    "status": "scheduled",
+    "at": "2026-12-01T13:45:17-05:00"
    }
   }
  ]
