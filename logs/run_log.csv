@@ -1381,3 +1381,12 @@ timestamp_local,level,message
 2026-12-02T13:48:37-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 1"
 2026-12-02T13:48:40-05:00,INFO,etapa production: SKIP 101-102 ya producidos y alojados por la ejecución de 06:37; sin vídeos nuevos con fecha ≤ mañana
 2026-12-02T13:48:40-05:00,INFO,etapa weekly: SKIP weekly --check: DONE 2026-11-23
+2026-12-02T18:42:04-05:00,INFO,conciliado 099 tiktok 6b0f1596beceb189cf858218 sent https://tiktok.com/@curiolabstudio30/video/7714845854984588557
+2026-12-02T18:42:04-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 0"
+2026-12-02T18:42:06-05:00,WARN,etapa metrics: PENDING 1 capturas pendientes
+2026-12-02T18:42:11-05:00,INFO,metrics appended for 1 posts
+2026-12-02T18:42:11-05:00,INFO,etapa metrics: PASS 1 posts capturados
+2026-12-02T18:43:06-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 0"
+2026-12-02T18:43:24-05:00,INFO,102 youtube 6b10ad195a3ee983ae282afa scheduled 
+2026-12-02T18:43:24-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-02T18:43:54-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 0"

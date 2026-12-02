@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-02T13:48-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-02T18:43-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -116,7 +116,7 @@ Actualizado: 2026-12-02T13:48-05:00 (America/New_York) · Costo real: US$0
 | 096 | 2026-12-01 | ¿Por qué sudamos? | PUBLISHED | https://www.youtube.com/watch?v=f11H9xA2Jw4 | https://tiktok.com/@curiolabstudio30/video/7714474738847894798 | PASS 26.933 s -15.5 LUFS |
 | 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714707049304673550 | PASS 28.933 s -15.8 LUFS |
 | 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714768989565537550 | PASS 27.833 s -15.7 LUFS |
-| 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | — | PASS 28.033 s -15.7 LUFS |
+| 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714845854984588557 | PASS 28.033 s -15.7 LUFS |
 | 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PRODUCED | — | — | PASS 25.667 s -15.7 LUFS |
 | 101 | 2026-12-03 | ¿Cómo enfoca la cámara del celular? | PRODUCED | — | — | PASS 26.067 s -15.6 LUFS |
 | 102 | 2026-12-03 | ¿Por qué hace más frío en la montaña? | PRODUCED | — | — | PASS 26.267 s -15.8 LUFS |
