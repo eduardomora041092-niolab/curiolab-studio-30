@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:42:26-05:00",
+ "updated": "2026-12-02T13:42:27-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -1117,9 +1117,21 @@
    "slot": 1,
    "duration_s": 27.3,
    "tt_views": 91.0,
-   "yt_views": null,
+   "yt_views": 2.0,
    "tt_avg_watch_s": 7.98,
    "tt_retention": 0.292,
+   "comments": 0.0,
+   "comment_metrics": 2
+  },
+  {
+   "id": "095",
+   "categoria": "Mecanismo",
+   "slot": 2,
+   "duration_s": 28.6,
+   "tt_views": 258.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 10.11,
+   "tt_retention": 0.353,
    "comments": 0.0,
    "comment_metrics": 1
   }
@@ -1216,7 +1228,8 @@
   "091",
   "092",
   "093",
-  "094"
+  "094",
+  "095"
  ],
  "experiment": {
   "name": "pregunta_situada",

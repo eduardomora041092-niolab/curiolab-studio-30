@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-02T07:15-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-02T13:48-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 258
-- **PRODUCED**: 8
-- **PUBLISHED**: 94
+- **PRODUCED**: 6
+- **PUBLISHED**: 96
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -112,10 +112,10 @@ Actualizado: 2026-12-02T07:15-05:00 (America/New_York) · Costo real: US$0
 | 092 | 2026-11-30 | ¿Cómo sabe el celular que lo giraste? | PUBLISHED | https://www.youtube.com/shorts/jDkciDEUkvs | https://tiktok.com/@curiolabstudio30/video/7714026809519541517 | PASS 29.033 s -15.6 LUFS |
 | 093 | 2026-11-30 | ¿Por qué el metal se siente más frío que la madera? | PUBLISHED | https://www.youtube.com/shorts/TwfB48P9lW8 | https://tiktok.com/@curiolabstudio30/video/7714103415835462925 | PASS 27.133 s -15.7 LUFS |
 | 094 | 2026-12-01 | ¿Cómo agranda la imagen un proyector? | PUBLISHED | https://www.youtube.com/shorts/GaK0AhdGmdM | https://tiktok.com/@curiolabstudio30/video/7714335911290653965 | PASS 27.3 s -15.8 LUFS |
-| 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714398215692487967 | PASS 28.6 s -15.6 LUFS |
-| 096 | 2026-12-01 | ¿Por qué sudamos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714474738847894798 | PASS 26.933 s -15.5 LUFS |
-| 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | — | PASS 28.933 s -15.8 LUFS |
-| 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | — | PASS 27.833 s -15.7 LUFS |
+| 095 | 2026-12-01 | ¿Cómo sube un barco por una esclusa? | PUBLISHED | https://www.youtube.com/watch?v=j-sxFuDtbsY | https://tiktok.com/@curiolabstudio30/video/7714398215692487967 | PASS 28.6 s -15.6 LUFS |
+| 096 | 2026-12-01 | ¿Por qué sudamos? | PUBLISHED | https://www.youtube.com/watch?v=f11H9xA2Jw4 | https://tiktok.com/@curiolabstudio30/video/7714474738847894798 | PASS 26.933 s -15.5 LUFS |
+| 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714707049304673550 | PASS 28.933 s -15.8 LUFS |
+| 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714768989565537550 | PASS 27.833 s -15.7 LUFS |
 | 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | — | PASS 28.033 s -15.7 LUFS |
 | 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PRODUCED | — | — | PASS 25.667 s -15.7 LUFS |
 | 101 | 2026-12-03 | ¿Cómo enfoca la cámara del celular? | PRODUCED | — | — | PASS 26.067 s -15.6 LUFS |
@@ -217,8 +217,8 @@ Actualizado: 2026-12-02T07:15-05:00 (America/New_York) · Costo real: US$0
 - 092 · 2026-11-30 · Mecanismo · ¿Cómo sabe el celular que lo giraste? · PUBLISHED
 - 093 · 2026-11-30 · Ciencia · ¿Por qué el metal se siente más frío que la madera? · PUBLISHED
 - 094 · 2026-12-01 · Mecanismo · ¿Cómo agranda la imagen un proyector? · PUBLISHED
-- 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PRODUCED
-- 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PRODUCED
+- 095 · 2026-12-01 · Mecanismo · ¿Cómo sube un barco por una esclusa? · PUBLISHED
+- 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PUBLISHED
 - 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PRODUCED
 - 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PRODUCED
 - 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PRODUCED

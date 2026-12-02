@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-02T07:11:48-05:00",
+ "generated": "2026-12-02T13:45:03-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 0,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 3,
-   "sent": 0,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,50 +28,89 @@
  "reconciled": [],
  "create": [
   {
-   "id": "100",
+   "id": "101",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-03T09:00:00-05:00",
-   "text": "¿Cómo corta el papel una guillotina de oficina?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-03T13:00:00-05:00",
+   "text": "¿Cómo enfoca la cámara del celular?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-100/CurioLab_100.mp4",
-    "title": "CurioLab_100.mp4",
-    "thumbnailOffset": 2133
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-101/CurioLab_101.mp4",
+    "title": "CurioLab_101.mp4",
+    "thumbnailOffset": 2986
    },
    "metadata": {
     "tiktok": {
      "isAiGenerated": true
     }
    }
-  }
- ],
- "waiting": [
-  {
-   "id": "101",
-   "platform": "tiktok",
-   "dueAt": "2026-12-03T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
   },
   {
    "id": "102",
    "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-03T18:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "text": "¿Por qué hace más frío en la montaña?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-102/CurioLab_102.mp4",
+    "title": "CurioLab_102.mp4",
+    "thumbnailOffset": 1919
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
   },
   {
    "id": "100",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-04T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "text": "¿Cómo corta el papel una guillotina de oficina?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-100/CurioLab_100.mp4",
+    "title": "CurioLab_100.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo corta el papel una guillotina de oficina?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
   },
   {
    "id": "101",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-05T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
+   "text": "¿Cómo enfoca la cámara del celular?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-101/CurioLab_101.mp4",
+    "title": "CurioLab_101.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo enfoca la cámara del celular?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  }
+ ],
+ "waiting": [
   {
    "id": "102",
    "platform": "youtube",
@@ -83,16 +122,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261202T071148_pre-create_7820f5047bd6/",
+   "file": "evidence/buffer/20261202T134503_pre-create_2f7f3dbae5bb/",
    "files": {
-    "account.json": "303aebc833efd4cd5bb2a6dec71a796a0c981fb8d8dc0a064756c2a0a6bebf58",
-    "errors.json": "a8902a3fd064d75b90f69af2e3364067ab4489df82bf6fe729a3f96c0d44d4f6",
-    "open.json": "3fcf957cafba519a1b01bd4d16e5439fbadb1695d53f190aa96ed6290466c30b",
-    "recent.json": "03f2ed2a8d1a801e0fac8ac0eca14361616871ea00969b7d509e41c70745662c"
+    "account.json": "d78794c83900d97dadce2e69b8ebfec42975fdad225e7500a1417b004a08d0c0",
+    "errors.json": "51344d87de2d96c631ffceccf4b4c301d13984daabb24f756440ec300284aad3",
+    "open.json": "e21210674910cd633addbd9f8023809707036135639ad4ec7f54feaf62878517",
+    "recent.json": "75df7ff43e7a653547df2b5715c586a2ebcf302ab641a64de7ed1afccdd03ff8"
    },
-   "nonce": "7820f5047bd6",
-   "nonce_issued": "2026-12-02T07:09:00-05:00",
-   "buffer_time": "2026-12-02T07:09:08-05:00",
+   "nonce": "2f7f3dbae5bb",
+   "nonce_issued": "2026-12-02T13:42:42-05:00",
+   "buffer_time": "2026-12-02T13:44:56-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -102,16 +141,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-02T07:21:48-05:00",
+ "valid_until": "2026-12-02T13:55:03-05:00",
  "offered": [
   {
-   "id": "100",
+   "id": "101",
    "platform": "tiktok",
-   "offered": "2026-12-02T07:11:51-05:00",
+   "offered": "2026-12-02T13:45:05-05:00",
    "result": {
-    "post_id": "6b100b0c2aec3e7dab99cf4c",
+    "post_id": "6b10673640120854607f7bbe",
     "status": "scheduled",
-    "at": "2026-12-02T07:11:58-05:00"
+    "at": "2026-12-02T13:45:12-05:00"
+   }
+  },
+  {
+   "id": "102",
+   "platform": "tiktok",
+   "offered": "2026-12-02T13:45:12-05:00",
+   "result": {
+    "post_id": "6b10673c152e779eae8e6c2e",
+    "status": "scheduled",
+    "at": "2026-12-02T13:45:19-05:00"
+   }
+  },
+  {
+   "id": "100",
+   "platform": "youtube",
+   "offered": "2026-12-02T13:45:19-05:00",
+   "result": {
+    "post_id": "6b10674d6627bb50d5540fb3",
+    "status": "scheduled",
+    "at": "2026-12-02T13:45:36-05:00"
+   }
+  },
+  {
+   "id": "101",
+   "platform": "youtube",
+   "offered": "2026-12-02T13:45:36-05:00",
+   "result": {
+    "post_id": "6b1067548291506652dc0f4e",
+    "status": "scheduled",
+    "at": "2026-12-02T13:45:43-05:00"
    }
   }
  ]

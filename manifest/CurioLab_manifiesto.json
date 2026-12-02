@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-02T07:15-05:00",
+ "actualizado": "2026-12-02T13:48-05:00",
  "estados": {
-  "PUBLISHED": 94,
-  "PRODUCED": 8,
+  "PUBLISHED": 96,
+  "PRODUCED": 6,
   "PLANNED": 258
  },
  "costo_real_usd": 0,
@@ -8734,7 +8734,7 @@
    "fecha": "2026-12-01",
    "titulo": "¿Cómo sube un barco por una esclusa?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b0d738a4560d8c5baac5474",
@@ -8744,9 +8744,9 @@
     },
     "youtube": {
      "post_id": "6b0dfe7456eae3eece497d43",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-11-30T17:53:43-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=j-sxFuDtbsY",
+     "recorded": "2026-12-02T13:42:17-05:00"
     }
    },
    "qa": {
@@ -8884,7 +8884,7 @@
    "fecha": "2026-12-01",
    "titulo": "¿Por qué sudamos?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b0dfe6cd7825bcd3c62468c",
@@ -8894,9 +8894,9 @@
     },
     "youtube": {
      "post_id": "6b0dfe7b28d82d57f698ee64",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-11-30T17:53:50-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=f11H9xA2Jw4",
+     "recorded": "2026-12-02T13:42:17-05:00"
     }
    },
    "qa": {
@@ -9038,9 +9038,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b0eb75802f4dec4ec3fb5b2",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-01T07:02:34-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7714707049304673550",
+     "recorded": "2026-12-02T13:42:17-05:00"
     },
     "youtube": {
      "post_id": "6b0f15a79c02625c8857d3b6",
@@ -9189,9 +9189,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b0eb75fcc8653a46696d2ea",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-01T07:02:41-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7714768989565537550",
+     "recorded": "2026-12-02T13:42:17-05:00"
     },
     "youtube": {
      "post_id": "6b0f15b0beceb189cf85914c",
@@ -9494,6 +9494,12 @@
      "status": "scheduled",
      "url": "",
      "recorded": "2026-12-02T07:11:58-05:00"
+    },
+    "youtube": {
+     "post_id": "6b10674d6627bb50d5540fb3",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-02T13:45:36-05:00"
     }
    },
    "qa": {
@@ -9636,7 +9642,20 @@
    "titulo": "¿Cómo enfoca la cámara del celular?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b10673640120854607f7bbe",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-02T13:45:12-05:00"
+    },
+    "youtube": {
+     "post_id": "6b1067548291506652dc0f4e",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-02T13:45:43-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 26.067,
@@ -9769,14 +9788,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-101/CurioLab_101.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 26067
   },
   "102": {
    "fecha": "2026-12-03",
    "titulo": "¿Por qué hace más frío en la montaña?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b10673c152e779eae8e6c2e",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-02T13:45:19-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 26.267,
@@ -9909,7 +9936,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-102/CurioLab_102.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 26267
   },
   "103": {
    "fecha": "2026-12-04",

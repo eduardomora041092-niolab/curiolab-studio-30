@@ -1361,3 +1361,23 @@ timestamp_local,level,message
 2026-12-02T07:11:58-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-02T07:14:54-05:00,INFO,"en espera por capacidad: 101 tiktok (cola de Buffer llena), 102 tiktok (cola de Buffer llena), 100 youtube (cola de Buffer llena), 101 youtube (cola de Buffer llena), 102 youtube (cola de Buffer llena)"
 2026-12-02T07:14:54-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 5"
+2026-12-02T13:42:17-05:00,INFO,conciliado 095 youtube 6b0dfe7456eae3eece497d43 sent https://www.youtube.com/watch?v=j-sxFuDtbsY
+2026-12-02T13:42:17-05:00,INFO,conciliado 096 youtube 6b0dfe7b28d82d57f698ee64 sent https://www.youtube.com/watch?v=f11H9xA2Jw4
+2026-12-02T13:42:17-05:00,INFO,conciliado 097 tiktok 6b0eb75802f4dec4ec3fb5b2 sent https://tiktok.com/@curiolabstudio30/video/7714707049304673550
+2026-12-02T13:42:17-05:00,INFO,conciliado 098 tiktok 6b0eb75fcc8653a46696d2ea sent https://tiktok.com/@curiolabstudio30/video/7714768989565537550
+2026-12-02T13:42:17-05:00,INFO,en espera por capacidad: 102 youtube (cola de Buffer llena)
+2026-12-02T13:42:17-05:00,INFO,"etapa reconcile: PASS ocupados 5/10, crear 4, en espera 1"
+2026-12-02T13:42:20-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-02T13:42:26-05:00,INFO,metrics appended for 2 posts
+2026-12-02T13:42:26-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-02T13:45:03-05:00,INFO,en espera por capacidad: 102 youtube (cola de Buffer llena)
+2026-12-02T13:45:03-05:00,INFO,"etapa pre-create: PASS ocupados 5/10, crear 4, en espera 1"
+2026-12-02T13:45:12-05:00,INFO,101 tiktok 6b10673640120854607f7bbe scheduled 
+2026-12-02T13:45:19-05:00,INFO,102 tiktok 6b10673c152e779eae8e6c2e scheduled 
+2026-12-02T13:45:36-05:00,INFO,100 youtube 6b10674d6627bb50d5540fb3 scheduled 
+2026-12-02T13:45:43-05:00,INFO,101 youtube 6b1067548291506652dc0f4e scheduled 
+2026-12-02T13:45:43-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
+2026-12-02T13:48:37-05:00,INFO,en espera por capacidad: 102 youtube (cola de Buffer llena)
+2026-12-02T13:48:37-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 1"
+2026-12-02T13:48:40-05:00,INFO,etapa production: SKIP 101-102 ya producidos y alojados por la ejecución de 06:37; sin vídeos nuevos con fecha ≤ mañana
+2026-12-02T13:48:40-05:00,INFO,etapa weekly: SKIP weekly --check: DONE 2026-11-23
