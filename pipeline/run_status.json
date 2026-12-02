@@ -1,41 +1,5 @@
 {
- "run_id": "cd0a7e",
- "started": "2026-12-02T13:39:09-05:00",
- "stages": {
-  "reconcile": {
-   "status": "PASS",
-   "msg": "ocupados 5/10, crear 4, en espera 1",
-   "at": "2026-12-02T13:42:17-05:00"
-  },
-  "metrics": {
-   "status": "PASS",
-   "msg": "2 posts capturados",
-   "at": "2026-12-02T13:42:26-05:00"
-  },
-  "pre-create": {
-   "status": "PASS",
-   "msg": "ocupados 5/10, crear 4, en espera 1",
-   "at": "2026-12-02T13:45:03-05:00"
-  },
-  "scheduling": {
-   "status": "PASS",
-   "msg": "4 creados y registrados de 4 autorizados",
-   "at": "2026-12-02T13:45:43-05:00"
-  },
-  "confirm": {
-   "status": "PASS",
-   "msg": "ocupados 9/10, crear 0, en espera 1",
-   "at": "2026-12-02T13:48:37-05:00"
-  },
-  "production": {
-   "status": "SKIP",
-   "msg": "101-102 ya producidos y alojados por la ejecución de 06:37; sin vídeos nuevos con fecha ≤ mañana",
-   "at": "2026-12-02T13:48:40-05:00"
-  },
-  "weekly": {
-   "status": "SKIP",
-   "msg": "weekly --check: DONE 2026-11-23",
-   "at": "2026-12-02T13:48:40-05:00"
-  }
- }
+ "run_id": "83d0fe",
+ "started": "2026-12-02T18:38:45-05:00",
+ "stages": {}
 }
