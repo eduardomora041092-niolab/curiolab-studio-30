@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-01T18:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-02T07:15-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 261
-- **PRODUCED**: 5
+- **PLANNED**: 258
+- **PRODUCED**: 8
 - **PUBLISHED**: 94
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -117,6 +117,9 @@ Actualizado: 2026-12-01T18:47-05:00 (America/New_York) · Costo real: US$0
 | 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PRODUCED | — | — | PASS 28.933 s -15.8 LUFS |
 | 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PRODUCED | — | — | PASS 27.833 s -15.7 LUFS |
 | 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | — | PASS 28.033 s -15.7 LUFS |
+| 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PRODUCED | — | — | PASS 25.667 s -15.7 LUFS |
+| 101 | 2026-12-03 | ¿Cómo enfoca la cámara del celular? | PRODUCED | — | — | PASS 26.067 s -15.6 LUFS |
+| 102 | 2026-12-03 | ¿Por qué hace más frío en la montaña? | PRODUCED | — | — | PASS 26.267 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -219,9 +222,9 @@ Actualizado: 2026-12-01T18:47-05:00 (America/New_York) · Costo real: US$0
 - 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PRODUCED
 - 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PRODUCED
 - 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PRODUCED
-- 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PLANNED
-- 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PLANNED
-- 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PLANNED
+- 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PRODUCED
+- 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PRODUCED
+- 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PRODUCED
 - 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PLANNED
 - 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PLANNED
 - 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PLANNED
