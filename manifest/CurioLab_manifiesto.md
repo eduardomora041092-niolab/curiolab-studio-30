@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-02T18:43-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-03T07:05-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 258
-- **PRODUCED**: 6
+- **PLANNED**: 255
+- **PRODUCED**: 9
 - **PUBLISHED**: 96
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -120,6 +120,9 @@ Actualizado: 2026-12-02T18:43-05:00 (America/New_York) · Costo real: US$0
 | 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PRODUCED | — | — | PASS 25.667 s -15.7 LUFS |
 | 101 | 2026-12-03 | ¿Cómo enfoca la cámara del celular? | PRODUCED | — | — | PASS 26.067 s -15.6 LUFS |
 | 102 | 2026-12-03 | ¿Por qué hace más frío en la montaña? | PRODUCED | — | — | PASS 26.267 s -15.8 LUFS |
+| 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PRODUCED | — | — | PASS 27.433 s -15.6 LUFS |
+| 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PRODUCED | — | — | PASS 28.9 s -15.5 LUFS |
+| 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
 
 ## Calendario completo
 
@@ -225,9 +228,9 @@ Actualizado: 2026-12-02T18:43-05:00 (America/New_York) · Costo real: US$0
 - 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PRODUCED
 - 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PRODUCED
 - 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PRODUCED
-- 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PLANNED
-- 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PLANNED
-- 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PLANNED
+- 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PRODUCED
+- 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PRODUCED
+- 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PRODUCED
 - 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PLANNED
 - 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PLANNED
 - 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PLANNED

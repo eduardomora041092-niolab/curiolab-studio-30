@@ -1390,3 +1390,21 @@ timestamp_local,level,message
 2026-12-02T18:43:24-05:00,INFO,102 youtube 6b10ad195a3ee983ae282afa scheduled 
 2026-12-02T18:43:24-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-02T18:43:54-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 0"
+2026-12-03T06:41:38-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 0"
+2026-12-03T06:41:40-05:00,WARN,etapa metrics: PENDING 12 capturas pendientes
+2026-12-03T06:41:58-05:00,INFO,metrics appended for 12 posts
+2026-12-03T06:41:58-05:00,INFO,etapa metrics: PASS 12 posts capturados
+2026-12-03T06:48:50-05:00,INFO,103 QA all_pass=True
+2026-12-03T06:48:50-05:00,INFO,etapa production_103: PASS 27.433 s
+2026-12-03T06:54:53-05:00,INFO,104 QA all_pass=True
+2026-12-03T06:54:53-05:00,INFO,etapa production_104: PASS 28.9 s
+2026-12-03T06:54:53-05:00,INFO,105 QA all_pass=True
+2026-12-03T06:54:53-05:00,INFO,etapa production_105: PASS 28.6 s
+2026-12-03T06:56:44-05:00,INFO,103 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-103/CurioLab_103.mp4
+2026-12-03T06:57:45-05:00,INFO,104 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-104/CurioLab_104.mp4
+2026-12-03T06:58:51-05:00,INFO,105 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-105/CurioLab_105.mp4
+2026-12-03T07:02:32-05:00,INFO,"en espera por capacidad: 103 tiktok (cola de Buffer llena), 104 tiktok (cola de Buffer llena), 105 tiktok (cola de Buffer llena), 103 youtube (cola de Buffer llena), 104 youtube (cola de Buffer llena), 105 youtube (cola de Buffer llena)"
+2026-12-03T07:02:32-05:00,INFO,"etapa pre-create: PASS ocupados 9/10, crear 0, en espera 6"
+2026-12-03T07:02:35-05:00,INFO,etapa scheduling: PASS 0 creados y registrados de 0 autorizados
+2026-12-03T07:05:39-05:00,INFO,"en espera por capacidad: 103 tiktok (cola de Buffer llena), 104 tiktok (cola de Buffer llena), 105 tiktok (cola de Buffer llena), 103 youtube (cola de Buffer llena), 104 youtube (cola de Buffer llena), 105 youtube (cola de Buffer llena)"
+2026-12-03T07:05:39-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 6"

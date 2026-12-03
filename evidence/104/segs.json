@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Cómo funciona una picadora manual de cuerda?",
+  "start": 0.0,
+  "end": 2.539
+ },
+ {
+  "i": 1,
+  "text": "Al tirar de la cuerda, esta se desenrolla de un carrete dentro de la tapa.",
+  "start": 2.789,
+  "end": 6.757
+ },
+ {
+  "i": 2,
+  "text": "El carrete gira y mueve un engranaje grande.",
+  "start": 7.007,
+  "end": 9.652
+ },
+ {
+  "i": 3,
+  "text": "Ese engranaje hace girar uno pequeño, mucho más rápido.",
+  "start": 9.902,
+  "end": 13.059
+ },
+ {
+  "i": 4,
+  "text": "El engranaje pequeño mueve las cuchillas dentro del recipiente.",
+  "start": 13.309,
+  "end": 16.787
+ },
+ {
+  "i": 5,
+  "text": "Las cuchillas giran rápido y cortan la comida en trozos pequeños.",
+  "start": 17.037,
+  "end": 20.834
+ },
+ {
+  "i": 6,
+  "text": "Al soltarla, un resorte enrolla la cuerda de nuevo para el siguiente tirón.",
+  "start": 21.084,
+  "end": 25.009
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 25.259,
+  "end": 27.926
+ }
+]

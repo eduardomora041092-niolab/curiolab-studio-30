@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:42:11-05:00",
+ "updated": "2026-12-03T06:42:00-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -1081,7 +1081,7 @@
    "slot": 1,
    "duration_s": 28.067,
    "tt_views": 258.0,
-   "yt_views": 1110.0,
+   "yt_views": 1191.0,
    "tt_avg_watch_s": 10.94,
    "tt_retention": 0.39,
    "comments": 0.0,
@@ -1092,10 +1092,10 @@
    "categoria": "Mecanismo",
    "slot": 2,
    "duration_s": 29.033,
-   "tt_views": 275.0,
-   "yt_views": 1066.0,
-   "tt_avg_watch_s": 8.79,
-   "tt_retention": 0.303,
+   "tt_views": 276.0,
+   "yt_views": 1163.0,
+   "tt_avg_watch_s": 8.82,
+   "tt_retention": 0.304,
    "comments": 0.0,
    "comment_metrics": 2
   },
@@ -1104,10 +1104,10 @@
    "categoria": "Ciencia",
    "slot": 3,
    "duration_s": 27.133,
-   "tt_views": 284.0,
-   "yt_views": 437.0,
-   "tt_avg_watch_s": 13.24,
-   "tt_retention": 0.488,
+   "tt_views": 288.0,
+   "yt_views": 1175.0,
+   "tt_avg_watch_s": 13.13,
+   "tt_retention": 0.484,
    "comments": 0.0,
    "comment_metrics": 2
   },
@@ -1116,11 +1116,11 @@
    "categoria": "Mecanismo",
    "slot": 1,
    "duration_s": 27.3,
-   "tt_views": 91.0,
-   "yt_views": 2.0,
-   "tt_avg_watch_s": 7.98,
-   "tt_retention": 0.292,
-   "comments": 0.0,
+   "tt_views": 243.0,
+   "yt_views": 1006.0,
+   "tt_avg_watch_s": 7.89,
+   "tt_retention": 0.289,
+   "comments": 2.0,
    "comment_metrics": 2
   },
   {
@@ -1129,11 +1129,11 @@
    "slot": 2,
    "duration_s": 28.6,
    "tt_views": 258.0,
-   "yt_views": null,
+   "yt_views": 524.0,
    "tt_avg_watch_s": 10.11,
    "tt_retention": 0.353,
    "comments": 0.0,
-   "comment_metrics": 1
+   "comment_metrics": 2
   },
   {
    "id": "096",
@@ -1144,6 +1144,18 @@
    "yt_views": null,
    "tt_avg_watch_s": 8.33,
    "tt_retention": 0.309,
+   "comments": 0.0,
+   "comment_metrics": 1
+  },
+  {
+   "id": "097",
+   "categoria": "Mecanismo",
+   "slot": 1,
+   "duration_s": 28.933,
+   "tt_views": 0.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 0.0,
+   "tt_retention": null,
    "comments": 0.0,
    "comment_metrics": 1
   }
@@ -1242,7 +1254,8 @@
   "093",
   "094",
   "095",
-  "096"
+  "096",
+  "097"
  ],
  "experiment": {
   "name": "pregunta_situada",
