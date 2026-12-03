@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T18:43:06-05:00",
+ "generated": "2026-12-03T13:45:39-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,7 +16,7 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
+   "scheduled": 1,
    "sent": 3,
    "limit": null,
    "isAtLimit": null
@@ -28,20 +28,77 @@
  "reconciled": [],
  "create": [
   {
-   "id": "102",
+   "id": "103",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-04T09:00:00-05:00",
+   "text": "¿Para qué sirve el embrague?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-103/CurioLab_103.mp4",
+    "title": "CurioLab_103.mp4",
+    "thumbnailOffset": 2730
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "104",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-04T13:00:00-05:00",
+   "text": "¿Cómo pica una picadora manual de cuerda?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-104/CurioLab_104.mp4",
+    "title": "CurioLab_104.mp4",
+    "thumbnailOffset": 2389
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "105",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-04T18:00:00-05:00",
+   "text": "¿Cómo se forma un tornado?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-105/CurioLab_105.mp4",
+    "title": "CurioLab_105.mp4",
+    "thumbnailOffset": 3114
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "103",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-05T13:00:00-05:00",
-   "text": "¿Por qué hace más frío en la montaña?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-06T09:00:00-05:00",
+   "text": "¿Para qué sirve el embrague?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-102/CurioLab_102.mp4",
-    "title": "CurioLab_102.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-103/CurioLab_103.mp4",
+    "title": "CurioLab_103.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Por qué hace más frío en la montaña?",
+     "title": "¿Para qué sirve el embrague?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -50,21 +107,34 @@
    }
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "id": "104",
+   "platform": "youtube",
+   "dueAt": "2026-12-06T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "105",
+   "platform": "youtube",
+   "dueAt": "2026-12-07T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  }
+ ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261202T184306_pre-create_3506560cc26f/",
+   "file": "evidence/buffer/20261203T134539_pre-create_f17465e277cc/",
    "files": {
-    "account.json": "9a9d99f6340af11b99d0f5b746ec002c25cd778b46fcee1ed93279fd112cabf0",
-    "errors.json": "b3464ca2f96f5036b42f74881385a91b34312d66dddb4f6e0951a8ad003ee6a8",
-    "open.json": "1a7d763eff567d13cadefb3033ba962aedb5cee02b8905a494a8620c1d056ba1",
-    "recent.json": "5b0743427faf927552685f7e5ccbc2bb66129aae4f77119e4f95e12df0b531b3"
+    "account.json": "94c7e64010e76c1ba9db75bf7cf7dbaae5560745e395266e49d30894589fbb86",
+    "errors.json": "c46d3e9fbabe99ee7934efab886103a525e9e2df7fae61f08a51405eda5452c0",
+    "open.json": "74ef9132ae03e6da5ba0a17925a119dde74cae92c52dfc70394e790d9a0f72f8",
+    "recent.json": "640f8721516c69b1920b308d26da6692107548b9662ce1fd6e277ad7a106e275"
    },
-   "nonce": "3506560cc26f",
-   "nonce_issued": "2026-12-02T18:42:19-05:00",
-   "buffer_time": "2026-12-02T18:42:25-05:00",
+   "nonce": "f17465e277cc",
+   "nonce_issued": "2026-12-03T13:43:39-05:00",
+   "buffer_time": "2026-12-03T13:43:46-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -74,16 +144,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-02T18:53:06-05:00",
+ "valid_until": "2026-12-03T13:55:39-05:00",
  "offered": [
   {
-   "id": "102",
-   "platform": "youtube",
-   "offered": "2026-12-02T18:43:17-05:00",
+   "id": "103",
+   "platform": "tiktok",
+   "offered": "2026-12-03T13:45:39-05:00",
    "result": {
-    "post_id": "6b10ad195a3ee983ae282afa",
+    "post_id": "6b11b8d8146db81b641cd7d3",
     "status": "scheduled",
-    "at": "2026-12-02T18:43:24-05:00"
+    "at": "2026-12-03T13:45:46-05:00"
+   }
+  },
+  {
+   "id": "104",
+   "platform": "tiktok",
+   "offered": "2026-12-03T13:45:46-05:00",
+   "result": {
+    "post_id": "6b11b8de146db81b641cdb5e",
+    "status": "scheduled",
+    "at": "2026-12-03T13:45:52-05:00"
+   }
+  },
+  {
+   "id": "105",
+   "platform": "tiktok",
+   "offered": "2026-12-03T13:45:53-05:00",
+   "result": {
+    "post_id": "6b11b8e5f0936f6ae694742b",
+    "status": "scheduled",
+    "at": "2026-12-03T13:45:58-05:00"
+   }
+  },
+  {
+   "id": "103",
+   "platform": "youtube",
+   "offered": "2026-12-03T13:45:58-05:00",
+   "result": {
+    "post_id": "6b11b8f29500881264b230cb",
+    "status": "scheduled",
+    "at": "2026-12-03T13:46:13-05:00"
    }
   }
  ]
