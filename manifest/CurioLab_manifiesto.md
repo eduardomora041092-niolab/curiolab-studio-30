@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-04T13:48-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-04T18:44-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -122,7 +122,7 @@ Actualizado: 2026-12-04T13:48-05:00 (America/New_York) · Costo real: US$0
 | 102 | 2026-12-03 | ¿Por qué hace más frío en la montaña? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715217098770779406 | PASS 26.267 s -15.8 LUFS |
 | 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715448991051255054 | PASS 27.433 s -15.6 LUFS |
 | 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715511122303946014 | PASS 28.9 s -15.5 LUFS |
-| 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
+| 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715588030576266510 | PASS 28.6 s -15.6 LUFS |
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PRODUCED | — | — | PASS 27.367 s -15.5 LUFS |
 | 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | — | PASS 28.1 s -15.5 LUFS |
 | 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | — | PASS 27.633 s -15.8 LUFS |

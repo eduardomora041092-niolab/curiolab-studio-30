@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T13:45:16-05:00",
+ "generated": "2026-12-04T18:43:56-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
+ "occupied": 8,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -29,76 +29,19 @@
  "create": [
   {
    "id": "106",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-05T09:00:00-05:00",
-   "text": "¿Cómo seca un secador de manos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-106/CurioLab_106.mp4",
-    "title": "CurioLab_106.mp4",
-    "thumbnailOffset": 1898
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "107",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-05T13:00:00-05:00",
-   "text": "¿Cómo levanta tierra una excavadora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-107/CurioLab_107.mp4",
-    "title": "CurioLab_107.mp4",
-    "thumbnailOffset": 2815
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "108",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-05T18:00:00-05:00",
-   "text": "¿Por qué se corta la leche con limón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-108/CurioLab_108.mp4",
-    "title": "CurioLab_108.mp4",
-    "thumbnailOffset": 2047
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "105",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-07T09:00:00-05:00",
-   "text": "¿Cómo se forma un tornado?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-07T13:00:00-05:00",
+   "text": "¿Cómo seca un secador de manos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-105/CurioLab_105.mp4",
-    "title": "CurioLab_105.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-106/CurioLab_106.mp4",
+    "title": "CurioLab_106.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo se forma un tornado?",
+     "title": "¿Cómo seca un secador de manos?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -108,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "106",
-   "platform": "youtube",
-   "dueAt": "2026-12-07T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "107",
    "platform": "youtube",
@@ -131,16 +68,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261204T134516_pre-create_8ade4912dea2/",
+   "file": "evidence/buffer/20261204T184356_pre-create_d68c6b2a8456/",
    "files": {
-    "account.json": "ee48b36834e2c8c338c0645c61d75461734648ef5384f06adab2b49c4d3a20c3",
-    "errors.json": "17c0017fde77ee004220e4715d19d619e59445483c63e357a2fd7520e3cc58cd",
-    "open.json": "c2376d02ef5c52d00a35228d26b4f5c8a970be65edc856f04f086940f3b85ab0",
-    "recent.json": "64e7fd59e3d67476ca4aef3e1e9421e0d1360796c435109c0f48973f819b03b6"
+    "account.json": "39d0bf07956fa6b86efc56106b0c3ec937243dd427695936e8a6beb191d2ff8b",
+    "errors.json": "50f4a7c35b121aca9708d0498d706cb9e5de83bce6dc69a13aa4047f59bc9513",
+    "open.json": "b276b5f033153b89221096f1c8b88a835fcea3d59828bf44eceab681f837b18c",
+    "recent.json": "2102ffb7fa03a1567e25876c10988ec8dff65e200675319124a46f152d9e78e0"
    },
-   "nonce": "8ade4912dea2",
-   "nonce_issued": "2026-12-04T13:43:14-05:00",
-   "buffer_time": "2026-12-04T13:43:19-05:00",
+   "nonce": "d68c6b2a8456",
+   "nonce_issued": "2026-12-04T18:43:10-05:00",
+   "buffer_time": "2026-12-04T18:43:15-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -150,46 +87,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-04T13:55:16-05:00",
+ "valid_until": "2026-12-04T18:53:56-05:00",
  "offered": [
   {
    "id": "106",
-   "platform": "tiktok",
-   "offered": "2026-12-04T13:45:16-05:00",
-   "result": {
-    "post_id": "6b130a406a4ff8487fa65c2b",
-    "status": "scheduled",
-    "at": "2026-12-04T13:45:22-05:00"
-   }
-  },
-  {
-   "id": "107",
-   "platform": "tiktok",
-   "offered": "2026-12-04T13:45:22-05:00",
-   "result": {
-    "post_id": "6b130a466a4ff8487fa6602d",
-    "status": "scheduled",
-    "at": "2026-12-04T13:45:27-05:00"
-   }
-  },
-  {
-   "id": "108",
-   "platform": "tiktok",
-   "offered": "2026-12-04T13:45:28-05:00",
-   "result": {
-    "post_id": "6b130a4b1925655da3b45db7",
-    "status": "scheduled",
-    "at": "2026-12-04T13:45:33-05:00"
-   }
-  },
-  {
-   "id": "105",
    "platform": "youtube",
-   "offered": "2026-12-04T13:45:33-05:00",
+   "offered": "2026-12-04T18:43:58-05:00",
    "result": {
-    "post_id": "6b130a53d295acd3382c86bb",
+    "post_id": "6b13504ea9e9f3efc0e2bfe0",
     "status": "scheduled",
-    "at": "2026-12-04T13:45:41-05:00"
+    "at": "2026-12-04T18:44:16-05:00"
    }
   }
  ]

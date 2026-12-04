@@ -1478,3 +1478,16 @@ timestamp_local,level,message
 2026-12-04T13:45:41-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
 2026-12-04T13:48:16-05:00,INFO,"en espera por capacidad: 106 youtube (cola de Buffer llena), 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
 2026-12-04T13:48:16-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 3"
+2026-12-04T18:42:52-05:00,INFO,conciliado 105 tiktok 6b11b8e5f0936f6ae694742b sent https://tiktok.com/@curiolabstudio30/video/7715588030576266510
+2026-12-04T18:42:52-05:00,INFO,"en espera por capacidad: 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
+2026-12-04T18:42:52-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 2"
+2026-12-04T18:42:55-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-04T18:43:01-05:00,INFO,metrics appended for 2 posts
+2026-12-04T18:43:01-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-04T18:43:56-05:00,INFO,"en espera por capacidad: 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
+2026-12-04T18:43:56-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 2"
+2026-12-04T18:44:16-05:00,INFO,106 youtube 6b13504ea9e9f3efc0e2bfe0 scheduled 
+2026-12-04T18:44:16-05:00,WARN,"create-next no incluye metadata.youtube.type; el esquema de create_post lo exige (validación local, nada se creó). Se añadió type=short (igual que los Shorts previos) a 106 YouTube; fecha, hora y modo sin cambios."
+2026-12-04T18:44:16-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-04T18:44:35-05:00,INFO,"en espera por capacidad: 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
+2026-12-04T18:44:35-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 2"

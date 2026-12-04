@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:43:05-05:00",
+ "updated": "2026-12-04T18:43:02-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -1206,6 +1206,18 @@
    "tt_retention": 0.223,
    "comments": 0.0,
    "comment_metrics": 1
+  },
+  {
+   "id": "102",
+   "categoria": "Ciencia",
+   "slot": 3,
+   "duration_s": 26.267,
+   "tt_views": 193.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 10.98,
+   "tt_retention": 0.418,
+   "comments": 0.0,
+   "comment_metrics": 1
   }
  ],
  "videos_measured": [
@@ -1307,7 +1319,8 @@
   "098",
   "099",
   "100",
-  "101"
+  "101",
+  "102"
  ],
  "experiment": {
   "name": "pregunta_situada",
