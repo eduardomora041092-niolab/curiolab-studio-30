@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Cómo funciona un secador de manos?",
+  "start": 0.0,
+  "end": 2.048
+ },
+ {
+  "i": 1,
+  "text": "Al acercar las manos, un sensor infrarrojo nota que están ahí.",
+  "start": 2.298,
+  "end": 5.711
+ },
+ {
+  "i": 2,
+  "text": "El sensor enciende un motor que hace girar un ventilador.",
+  "start": 5.961,
+  "end": 9.033
+ },
+ {
+  "i": 3,
+  "text": "El ventilador aspira aire de la habitación por una rejilla.",
+  "start": 9.283,
+  "end": 12.569
+ },
+ {
+  "i": 4,
+  "text": "Ese aire pasa por una resistencia eléctrica que se calienta.",
+  "start": 12.819,
+  "end": 16.211
+ },
+ {
+  "i": 5,
+  "text": "Sale por la boquilla como un chorro de aire tibio.",
+  "start": 16.461,
+  "end": 19.149
+ },
+ {
+  "i": 6,
+  "text": "El aire caliente y en movimiento evapora el agua de tus manos más rápido.",
+  "start": 19.399,
+  "end": 23.452
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 23.702,
+  "end": 26.369
+ }
+]

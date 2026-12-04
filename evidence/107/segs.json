@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué el brazo de una excavadora levanta tanta tierra?",
+  "start": 0.0,
+  "end": 2.965
+ },
+ {
+  "i": 1,
+  "text": "Su motor mueve una bomba que empuja aceite a presión.",
+  "start": 3.215,
+  "end": 6.117
+ },
+ {
+  "i": 2,
+  "text": "El aceite viaja por mangueras hasta unos cilindros hidráulicos.",
+  "start": 6.367,
+  "end": 9.993
+ },
+ {
+  "i": 3,
+  "text": "Dentro, el aceite empuja un pistón y el cilindro se alarga.",
+  "start": 10.243,
+  "end": 13.571
+ },
+ {
+  "i": 4,
+  "text": "Con un pistón ancho, esa presión da una fuerza enorme.",
+  "start": 13.821,
+  "end": 16.979
+ },
+ {
+  "i": 5,
+  "text": "Un cilindro sube la pluma, otro el brazo y otro el cucharón.",
+  "start": 17.229,
+  "end": 20.663
+ },
+ {
+  "i": 6,
+  "text": "Con palancas, el operador decide hacia dónde va el aceite.",
+  "start": 20.913,
+  "end": 24.199
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 24.449,
+  "end": 27.115
+ }
+]

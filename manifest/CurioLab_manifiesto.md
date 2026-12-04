@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-03T18:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-04T07:06-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 255
-- **PRODUCED**: 7
+- **PLANNED**: 252
+- **PRODUCED**: 10
 - **PUBLISHED**: 98
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -123,6 +123,9 @@ Actualizado: 2026-12-03T18:47-05:00 (America/New_York) · Costo real: US$0
 | 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PRODUCED | — | — | PASS 27.433 s -15.6 LUFS |
 | 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PRODUCED | — | — | PASS 28.9 s -15.5 LUFS |
 | 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
+| 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PRODUCED | — | — | PASS 27.367 s -15.5 LUFS |
+| 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | — | PASS 28.1 s -15.5 LUFS |
+| 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | — | PASS 27.633 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -231,9 +234,9 @@ Actualizado: 2026-12-03T18:47-05:00 (America/New_York) · Costo real: US$0
 - 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PRODUCED
 - 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PRODUCED
 - 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PRODUCED
-- 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PLANNED
-- 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PLANNED
-- 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PLANNED
+- 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PRODUCED
+- 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PRODUCED
+- 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PRODUCED
 - 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PLANNED
 - 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PLANNED
 - 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PLANNED
