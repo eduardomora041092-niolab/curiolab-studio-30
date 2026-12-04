@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-04T07:06-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-04T13:48-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 252
-- **PRODUCED**: 10
-- **PUBLISHED**: 98
+- **PRODUCED**: 8
+- **PUBLISHED**: 100
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -116,12 +116,12 @@ Actualizado: 2026-12-04T07:06-05:00 (America/New_York) · Costo real: US$0
 | 096 | 2026-12-01 | ¿Por qué sudamos? | PUBLISHED | https://www.youtube.com/watch?v=f11H9xA2Jw4 | https://tiktok.com/@curiolabstudio30/video/7714474738847894798 | PASS 26.933 s -15.5 LUFS |
 | 097 | 2026-12-02 | ¿Cómo funciona una calculadora solar? | PUBLISHED | https://www.youtube.com/shorts/jULHVV5LIW0 | https://tiktok.com/@curiolabstudio30/video/7714707049304673550 | PASS 28.933 s -15.8 LUFS |
 | 098 | 2026-12-02 | ¿Cómo atrapa estaciones una radio FM? | PUBLISHED | https://www.youtube.com/shorts/JBg0CJ-hZ_c | https://tiktok.com/@curiolabstudio30/video/7714768989565537550 | PASS 27.833 s -15.7 LUFS |
-| 099 | 2026-12-02 | ¿Qué es un año luz? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7714845854984588557 | PASS 28.033 s -15.7 LUFS |
-| 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715078560272207117 | PASS 25.667 s -15.7 LUFS |
+| 099 | 2026-12-02 | ¿Qué es un año luz? | PUBLISHED | https://www.youtube.com/shorts/ZoipiuDBXKE | https://tiktok.com/@curiolabstudio30/video/7714845854984588557 | PASS 28.033 s -15.7 LUFS |
+| 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PUBLISHED | https://www.youtube.com/shorts/XcYoJp7bno0 | https://tiktok.com/@curiolabstudio30/video/7715078560272207117 | PASS 25.667 s -15.7 LUFS |
 | 101 | 2026-12-03 | ¿Cómo enfoca la cámara del celular? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715140098320387342 | PASS 26.067 s -15.6 LUFS |
 | 102 | 2026-12-03 | ¿Por qué hace más frío en la montaña? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715217098770779406 | PASS 26.267 s -15.8 LUFS |
-| 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PRODUCED | — | — | PASS 27.433 s -15.6 LUFS |
-| 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PRODUCED | — | — | PASS 28.9 s -15.5 LUFS |
+| 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715448991051255054 | PASS 27.433 s -15.6 LUFS |
+| 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715511122303946014 | PASS 28.9 s -15.5 LUFS |
 | 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | — | PASS 28.6 s -15.6 LUFS |
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PRODUCED | — | — | PASS 27.367 s -15.5 LUFS |
 | 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | — | PASS 28.1 s -15.5 LUFS |
@@ -227,8 +227,8 @@ Actualizado: 2026-12-04T07:06-05:00 (America/New_York) · Costo real: US$0
 - 096 · 2026-12-01 · Ciencia · ¿Por qué sudamos? · PUBLISHED
 - 097 · 2026-12-02 · Mecanismo · ¿Cómo funciona una calculadora solar? · PUBLISHED
 - 098 · 2026-12-02 · Mecanismo · ¿Cómo atrapa estaciones una radio FM? · PUBLISHED
-- 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PRODUCED
-- 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PRODUCED
+- 099 · 2026-12-02 · Ciencia · ¿Qué es un año luz? · PUBLISHED
+- 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PUBLISHED
 - 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PRODUCED
 - 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PRODUCED
 - 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PRODUCED

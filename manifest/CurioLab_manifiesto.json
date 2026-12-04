@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T07:06-05:00",
+ "actualizado": "2026-12-04T13:48-05:00",
  "estados": {
-  "PUBLISHED": 98,
-  "PRODUCED": 10,
+  "PUBLISHED": 100,
+  "PRODUCED": 8,
   "PLANNED": 252
  },
  "costo_real_usd": 0,
@@ -9336,7 +9336,7 @@
    "fecha": "2026-12-02",
    "titulo": "¿Qué es un año luz?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b0f1596beceb189cf858218",
@@ -9346,9 +9346,9 @@
     },
     "youtube": {
      "post_id": "6b0f15b832ecba1ae6790312",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-01T13:45:17-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/ZoipiuDBXKE",
+     "recorded": "2026-12-04T13:42:54-05:00"
     }
    },
    "qa": {
@@ -9487,7 +9487,7 @@
    "fecha": "2026-12-03",
    "titulo": "¿Cómo corta el papel una guillotina de oficina?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b100b0c2aec3e7dab99cf4c",
@@ -9497,9 +9497,9 @@
     },
     "youtube": {
      "post_id": "6b10674d6627bb50d5540fb3",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-02T13:45:36-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/XcYoJp7bno0",
+     "recorded": "2026-12-04T13:42:54-05:00"
     }
    },
    "qa": {
@@ -9953,9 +9953,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b11b8d8146db81b641cd7d3",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-03T13:45:46-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7715448991051255054",
+     "recorded": "2026-12-04T13:42:54-05:00"
     },
     "youtube": {
      "post_id": "6b11b8f29500881264b230cb",
@@ -10110,9 +10110,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b11b8de146db81b641cdb5e",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-03T13:45:52-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7715511122303946014",
+     "recorded": "2026-12-04T13:42:54-05:00"
     },
     "youtube": {
      "post_id": "6b11ff045d26d3b54ce5f36a",
@@ -10270,6 +10270,12 @@
      "status": "scheduled",
      "url": "",
      "recorded": "2026-12-03T13:45:58-05:00"
+    },
+    "youtube": {
+     "post_id": "6b130a53d295acd3382c86bb",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-04T13:45:41-05:00"
     }
    },
    "qa": {
@@ -10415,7 +10421,14 @@
    "titulo": "¿Cómo seca un secador de manos?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b130a406a4ff8487fa65c2b",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-04T13:45:22-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.367,
@@ -10554,14 +10567,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-106/CurioLab_106.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27367
   },
   "107": {
    "fecha": "2026-12-05",
    "titulo": "¿Cómo levanta tierra una excavadora?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b130a466a4ff8487fa6602d",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-04T13:45:27-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.1,
@@ -10700,14 +10721,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-107/CurioLab_107.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28100
   },
   "108": {
    "fecha": "2026-12-05",
    "titulo": "¿Por qué se corta la leche con limón?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b130a4b1925655da3b45db7",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-04T13:45:33-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.633,
@@ -10846,7 +10875,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-108/CurioLab_108.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27633
   },
   "109": {
    "fecha": "2026-12-06",
