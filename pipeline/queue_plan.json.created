@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T13:44:33-05:00",
+ "generated": "2026-12-05T18:45:19-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
+ "occupied": 8,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,77 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "109",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-06T09:00:00-05:00",
-   "text": "¿Cómo se cierra un seguro de gancho?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-109/CurioLab_109.mp4",
-    "title": "CurioLab_109.mp4",
-    "thumbnailOffset": 3050
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "110",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-06T13:00:00-05:00",
-   "text": "¿Cómo se activa solo un rociador contra incendios?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-110/CurioLab_110.mp4",
-    "title": "CurioLab_110.mp4",
-    "thumbnailOffset": 2410
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "111",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-06T18:00:00-05:00",
-   "text": "¿Por qué se cierra la mimosa al tocarla?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-111/CurioLab_111.mp4",
-    "title": "CurioLab_111.mp4",
-    "thumbnailOffset": 2602
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "107",
+   "id": "108",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-08T09:00:00-05:00",
-   "text": "¿Cómo levanta tierra una excavadora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-08T13:00:00-05:00",
+   "text": "¿Por qué se corta la leche con limón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-107/CurioLab_107.mp4",
-    "title": "CurioLab_107.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-108/CurioLab_108.mp4",
+    "title": "CurioLab_108.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo levanta tierra una excavadora?",
+     "title": "¿Por qué se corta la leche con limón?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -108,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "108",
-   "platform": "youtube",
-   "dueAt": "2026-12-08T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "109",
    "platform": "youtube",
@@ -137,16 +74,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261205T134433_pre-create_a5b917601af7/",
+   "file": "evidence/buffer/20261205T184519_pre-create_c678c18930c2/",
    "files": {
-    "account.json": "5ea8858677041184d77c24c61cc4cd2fac3ceb1ded8437fd9cdf13b02b5d4380",
-    "errors.json": "26f1c6fa2cd576826ff0d9cdbe001cac11bb715227cad8c8974815c5e18ebad1",
-    "open.json": "c6a3660b4a0ff0e151c97238deec8b8c859de8c29f8de1505ed792fe16a43cee",
-    "recent.json": "d338cd186cb2281b8209f769953fb608f28d1b622efccf1fea6e0b3d3b29dc92"
+    "account.json": "c7684d41dbb7d4e959e9d442aaff76911ba6c50d20f50d5b2fca7f4ad1a5b9a0",
+    "errors.json": "3f42db9edff6e0e47ee299047b5dba65472259c6306139560ebf8ecc801fe673",
+    "open.json": "ca695ad8029362701c5b1f2a6004801f3a6c54ad4c0d2c1ff331097056581a96",
+    "recent.json": "04896ed08de03c27dd9121e334a47928f08b0793c33766b43ca44f872f43090f"
    },
-   "nonce": "a5b917601af7",
-   "nonce_issued": "2026-12-05T13:42:38-05:00",
-   "buffer_time": "2026-12-05T13:42:47-05:00",
+   "nonce": "c678c18930c2",
+   "nonce_issued": "2026-12-05T18:42:52-05:00",
+   "buffer_time": "2026-12-05T18:43:01-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -156,46 +93,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-05T13:54:33-05:00",
+ "valid_until": "2026-12-05T18:55:19-05:00",
  "offered": [
   {
-   "id": "109",
-   "platform": "tiktok",
-   "offered": "2026-12-05T13:44:33-05:00",
-   "result": {
-    "post_id": "6b145b95917a597feb49930c",
-    "status": "scheduled",
-    "at": "2026-12-05T13:44:39-05:00"
-   }
-  },
-  {
-   "id": "110",
-   "platform": "tiktok",
-   "offered": "2026-12-05T13:44:39-05:00",
-   "result": {
-    "post_id": "6b145b9b6f7991d6c5d0f295",
-    "status": "scheduled",
-    "at": "2026-12-05T13:44:45-05:00"
-   }
-  },
-  {
-   "id": "111",
-   "platform": "tiktok",
-   "offered": "2026-12-05T13:44:45-05:00",
-   "result": {
-    "post_id": "6b145ba1b4760ec00e0630e9",
-    "status": "scheduled",
-    "at": "2026-12-05T13:44:50-05:00"
-   }
-  },
-  {
-   "id": "107",
+   "id": "108",
    "platform": "youtube",
-   "offered": "2026-12-05T13:44:50-05:00",
+   "offered": "2026-12-05T18:45:20-05:00",
    "result": {
-    "post_id": "6b145baf8f3fff7d727a53ab",
+    "post_id": "6b14a21c1c202fc1dc35a494",
     "status": "scheduled",
-    "at": "2026-12-05T13:45:06-05:00"
+    "at": "2026-12-05T18:45:35-05:00"
    }
   }
  ]

@@ -10413,9 +10413,15 @@
    "posts": {
     "tiktok": {
      "post_id": "6b130a4b1925655da3b45db7",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7715958930312121614",
+     "recorded": "2026-12-05T18:42:35-05:00"
+    },
+    "youtube": {
+     "post_id": "6b14a21c1c202fc1dc35a494",
      "status": "scheduled",
      "url": "",
-     "recorded": "2026-12-04T13:45:33-05:00"
+     "recorded": "2026-12-05T18:45:35-05:00"
     }
    },
    "qa": {

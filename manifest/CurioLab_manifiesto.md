@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-05T13:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-05T18:48-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -125,7 +125,7 @@ Actualizado: 2026-12-05T13:47-05:00 (America/New_York) · Costo real: US$0
 | 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715588030576266510 | PASS 28.6 s -15.6 LUFS |
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715819697094151438 | PASS 27.367 s -15.5 LUFS |
 | 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715881949960604959 | PASS 28.1 s -15.5 LUFS |
-| 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | — | PASS 27.633 s -15.8 LUFS |
+| 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
 | 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | — | PASS 25.6 s -15.6 LUFS |
 | 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | — | PASS 26.3 s -15.6 LUFS |
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | — | PASS 25.333 s -15.9 LUFS |
