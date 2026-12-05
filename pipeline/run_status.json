@@ -1,36 +1,5 @@
 {
- "run_id": "8536f3",
- "started": "2026-12-05T13:38:20-05:00",
- "stages": {
-  "reconcile": {
-   "status": "PASS",
-   "msg": "ocupados 5/10, crear 4, en espera 4",
-   "at": "2026-12-05T13:42:19-05:00"
-  },
-  "metrics": {
-   "status": "PASS",
-   "msg": "4 posts capturados",
-   "at": "2026-12-05T13:42:29-05:00"
-  },
-  "production": {
-   "status": "SKIP",
-   "msg": "107-111 ya producidos y alojados (media-NNN); status solo pide render por falta de work/ en el clon; sin vídeos nuevos hasta mañana",
-   "at": "2026-12-05T13:42:38-05:00"
-  },
-  "pre-create": {
-   "status": "PASS",
-   "msg": "ocupados 5/10, crear 4, en espera 4",
-   "at": "2026-12-05T13:44:33-05:00"
-  },
-  "scheduling": {
-   "status": "PASS",
-   "msg": "4 creados y registrados de 4 autorizados",
-   "at": "2026-12-05T13:45:06-05:00"
-  },
-  "confirm": {
-   "status": "PASS",
-   "msg": "ocupados 9/10, crear 0, en espera 4",
-   "at": "2026-12-05T13:47:36-05:00"
-  }
- }
+ "run_id": "729696",
+ "started": "2026-12-05T18:38:39-05:00",
+ "stages": {}
 }
