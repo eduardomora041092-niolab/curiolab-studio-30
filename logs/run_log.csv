@@ -1491,3 +1491,29 @@ timestamp_local,level,message
 2026-12-04T18:44:16-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-04T18:44:35-05:00,INFO,"en espera por capacidad: 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
 2026-12-04T18:44:35-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 2"
+2026-12-05T06:38:35-05:00,INFO,"en espera por capacidad: 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
+2026-12-05T06:38:35-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 2"
+2026-12-05T06:38:38-05:00,INFO,"en espera por capacidad: 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena)"
+2026-12-05T06:38:38-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 2"
+2026-12-05T06:38:38-05:00,WARN,etapa metrics: PENDING 22 capturas pendientes
+2026-12-05T06:38:59-05:00,WARN,etapa metrics: PENDING 22 capturas pendientes
+2026-12-05T06:38:59-05:00,INFO,metrics appended for 22 posts
+2026-12-05T06:38:59-05:00,INFO,etapa metrics: PASS 22 posts capturados
+2026-12-05T06:39:02-05:00,INFO,metrics appended for 22 posts
+2026-12-05T06:39:02-05:00,INFO,etapa metrics: PASS 22 posts capturados
+2026-12-05T06:45:03-05:00,INFO,109 QA all_pass=True
+2026-12-05T06:45:03-05:00,INFO,etapa production_109: PASS 25.6 s
+2026-12-05T06:48:40-05:00,INFO,111 QA all_pass=True
+2026-12-05T06:48:40-05:00,INFO,etapa production_111: PASS 25.333 s
+2026-12-05T06:48:48-05:00,INFO,110 QA all_pass=True
+2026-12-05T06:48:48-05:00,INFO,etapa production_110: PASS 26.3 s
+2026-12-05T06:51:38-05:00,INFO,109 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-109/CurioLab_109.mp4
+2026-12-05T06:52:43-05:00,INFO,110 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-110/CurioLab_110.mp4
+2026-12-05T06:53:48-05:00,INFO,111 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-111/CurioLab_111.mp4
+2026-12-05T06:53:59-05:00,ERROR,queue: instantánea incompleta: account.json no contiene la organización 6ad737f3bb7377f2534a518d
+2026-12-05T06:53:59-05:00,ERROR,etapa pre-create: BLOCKED instantánea incompleta: account.json no contiene la organización 6ad737f3bb7377f2534a518d
+2026-12-05T06:54:05-05:00,INFO,"en espera por capacidad: 109 tiktok (cola de Buffer llena), 110 tiktok (cola de Buffer llena), 111 tiktok (cola de Buffer llena), 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena), 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena)"
+2026-12-05T06:54:05-05:00,INFO,"etapa pre-create: PASS ocupados 9/10, crear 0, en espera 8"
+2026-12-05T06:54:11-05:00,INFO,etapa scheduling: PASS 0 creados y registrados de 0 autorizados
+2026-12-05T06:54:21-05:00,INFO,"en espera por capacidad: 109 tiktok (cola de Buffer llena), 110 tiktok (cola de Buffer llena), 111 tiktok (cola de Buffer llena), 107 youtube (cola de Buffer llena), 108 youtube (cola de Buffer llena), 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena)"
+2026-12-05T06:54:21-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 8"

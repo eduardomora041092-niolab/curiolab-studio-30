@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-04T18:44-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-05T06:54-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 252
-- **PRODUCED**: 8
+- **PLANNED**: 249
+- **PRODUCED**: 11
 - **PUBLISHED**: 100
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -126,6 +126,9 @@ Actualizado: 2026-12-04T18:44-05:00 (America/New_York) · Costo real: US$0
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PRODUCED | — | — | PASS 27.367 s -15.5 LUFS |
 | 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | — | PASS 28.1 s -15.5 LUFS |
 | 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | — | PASS 27.633 s -15.8 LUFS |
+| 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | — | PASS 25.6 s -15.6 LUFS |
+| 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | — | PASS 26.3 s -15.6 LUFS |
+| 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | — | PASS 25.333 s -15.9 LUFS |
 
 ## Calendario completo
 
@@ -237,9 +240,9 @@ Actualizado: 2026-12-04T18:44-05:00 (America/New_York) · Costo real: US$0
 - 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PRODUCED
 - 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PRODUCED
 - 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PRODUCED
-- 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PLANNED
-- 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PLANNED
-- 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PLANNED
+- 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PRODUCED
+- 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PRODUCED
+- 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PRODUCED
 - 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PLANNED
 - 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PLANNED
 - 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PLANNED
