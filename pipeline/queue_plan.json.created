@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T18:43:56-05:00",
+ "generated": "2026-12-05T13:44:33-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,20 +28,77 @@
  "reconciled": [],
  "create": [
   {
-   "id": "106",
+   "id": "109",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-06T09:00:00-05:00",
+   "text": "¿Cómo se cierra un seguro de gancho?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-109/CurioLab_109.mp4",
+    "title": "CurioLab_109.mp4",
+    "thumbnailOffset": 3050
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "110",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-06T13:00:00-05:00",
+   "text": "¿Cómo se activa solo un rociador contra incendios?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-110/CurioLab_110.mp4",
+    "title": "CurioLab_110.mp4",
+    "thumbnailOffset": 2410
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "111",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-06T18:00:00-05:00",
+   "text": "¿Por qué se cierra la mimosa al tocarla?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-111/CurioLab_111.mp4",
+    "title": "CurioLab_111.mp4",
+    "thumbnailOffset": 2602
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "107",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-07T13:00:00-05:00",
-   "text": "¿Cómo seca un secador de manos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-08T09:00:00-05:00",
+   "text": "¿Cómo levanta tierra una excavadora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-106/CurioLab_106.mp4",
-    "title": "CurioLab_106.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-107/CurioLab_107.mp4",
+    "title": "CurioLab_107.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo seca un secador de manos?",
+     "title": "¿Cómo levanta tierra una excavadora?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -52,15 +109,27 @@
  ],
  "waiting": [
   {
-   "id": "107",
-   "platform": "youtube",
-   "dueAt": "2026-12-08T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
    "id": "108",
    "platform": "youtube",
    "dueAt": "2026-12-08T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "109",
+   "platform": "youtube",
+   "dueAt": "2026-12-09T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "110",
+   "platform": "youtube",
+   "dueAt": "2026-12-09T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "111",
+   "platform": "youtube",
+   "dueAt": "2026-12-10T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   }
  ],
@@ -68,16 +137,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261204T184356_pre-create_d68c6b2a8456/",
+   "file": "evidence/buffer/20261205T134433_pre-create_a5b917601af7/",
    "files": {
-    "account.json": "39d0bf07956fa6b86efc56106b0c3ec937243dd427695936e8a6beb191d2ff8b",
-    "errors.json": "50f4a7c35b121aca9708d0498d706cb9e5de83bce6dc69a13aa4047f59bc9513",
-    "open.json": "b276b5f033153b89221096f1c8b88a835fcea3d59828bf44eceab681f837b18c",
-    "recent.json": "2102ffb7fa03a1567e25876c10988ec8dff65e200675319124a46f152d9e78e0"
+    "account.json": "5ea8858677041184d77c24c61cc4cd2fac3ceb1ded8437fd9cdf13b02b5d4380",
+    "errors.json": "26f1c6fa2cd576826ff0d9cdbe001cac11bb715227cad8c8974815c5e18ebad1",
+    "open.json": "c6a3660b4a0ff0e151c97238deec8b8c859de8c29f8de1505ed792fe16a43cee",
+    "recent.json": "d338cd186cb2281b8209f769953fb608f28d1b622efccf1fea6e0b3d3b29dc92"
    },
-   "nonce": "d68c6b2a8456",
-   "nonce_issued": "2026-12-04T18:43:10-05:00",
-   "buffer_time": "2026-12-04T18:43:15-05:00",
+   "nonce": "a5b917601af7",
+   "nonce_issued": "2026-12-05T13:42:38-05:00",
+   "buffer_time": "2026-12-05T13:42:47-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -87,16 +156,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-04T18:53:56-05:00",
+ "valid_until": "2026-12-05T13:54:33-05:00",
  "offered": [
   {
-   "id": "106",
-   "platform": "youtube",
-   "offered": "2026-12-04T18:43:58-05:00",
+   "id": "109",
+   "platform": "tiktok",
+   "offered": "2026-12-05T13:44:33-05:00",
    "result": {
-    "post_id": "6b13504ea9e9f3efc0e2bfe0",
+    "post_id": "6b145b95917a597feb49930c",
     "status": "scheduled",
-    "at": "2026-12-04T18:44:16-05:00"
+    "at": "2026-12-05T13:44:39-05:00"
+   }
+  },
+  {
+   "id": "110",
+   "platform": "tiktok",
+   "offered": "2026-12-05T13:44:39-05:00",
+   "result": {
+    "post_id": "6b145b9b6f7991d6c5d0f295",
+    "status": "scheduled",
+    "at": "2026-12-05T13:44:45-05:00"
+   }
+  },
+  {
+   "id": "111",
+   "platform": "tiktok",
+   "offered": "2026-12-05T13:44:45-05:00",
+   "result": {
+    "post_id": "6b145ba1b4760ec00e0630e9",
+    "status": "scheduled",
+    "at": "2026-12-05T13:44:50-05:00"
+   }
+  },
+  {
+   "id": "107",
+   "platform": "youtube",
+   "offered": "2026-12-05T13:44:50-05:00",
+   "result": {
+    "post_id": "6b145baf8f3fff7d727a53ab",
+    "status": "scheduled",
+    "at": "2026-12-05T13:45:06-05:00"
    }
   }
  ]

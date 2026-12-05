@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T06:54-05:00",
+ "actualizado": "2026-12-05T13:47-05:00",
  "estados": {
-  "PUBLISHED": 100,
-  "PRODUCED": 11,
+  "PUBLISHED": 102,
+  "PRODUCED": 9,
   "PLANNED": 249
  },
  "costo_real_usd": 0,
@@ -9641,7 +9641,7 @@
    "fecha": "2026-12-03",
    "titulo": "¿Cómo enfoca la cámara del celular?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b10673640120854607f7bbe",
@@ -9651,9 +9651,9 @@
     },
     "youtube": {
      "post_id": "6b1067548291506652dc0f4e",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-02T13:45:43-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/m7S6hYI-USI",
+     "recorded": "2026-12-05T13:42:19-05:00"
     }
    },
    "qa": {
@@ -9795,7 +9795,7 @@
    "fecha": "2026-12-03",
    "titulo": "¿Por qué hace más frío en la montaña?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b10673c152e779eae8e6c2e",
@@ -9805,9 +9805,9 @@
     },
     "youtube": {
      "post_id": "6b10ad195a3ee983ae282afa",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-02T18:43:24-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/c0QsX_dmBJA",
+     "recorded": "2026-12-05T13:42:19-05:00"
     }
    },
    "qa": {
@@ -10424,9 +10424,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b130a406a4ff8487fa65c2b",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-04T13:45:22-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7715819697094151438",
+     "recorded": "2026-12-05T13:42:19-05:00"
     },
     "youtube": {
      "post_id": "6b13504ea9e9f3efc0e2bfe0",
@@ -10584,9 +10584,15 @@
    "posts": {
     "tiktok": {
      "post_id": "6b130a466a4ff8487fa6602d",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7715881949960604959",
+     "recorded": "2026-12-05T13:42:19-05:00"
+    },
+    "youtube": {
+     "post_id": "6b145baf8f3fff7d727a53ab",
      "status": "scheduled",
      "url": "",
-     "recorded": "2026-12-04T13:45:27-05:00"
+     "recorded": "2026-12-05T13:45:06-05:00"
     }
    },
    "qa": {
@@ -10889,7 +10895,14 @@
    "titulo": "¿Cómo se cierra un seguro de gancho?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b145b95917a597feb49930c",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-05T13:44:39-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 25.6,
@@ -11031,14 +11044,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-109/CurioLab_109.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 25600
   },
   "110": {
    "fecha": "2026-12-06",
    "titulo": "¿Cómo se activa solo un rociador contra incendios?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b145b9b6f7991d6c5d0f295",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-05T13:44:45-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 26.3,
@@ -11180,14 +11201,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-110/CurioLab_110.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 26300
   },
   "111": {
    "fecha": "2026-12-06",
    "titulo": "¿Por qué se cierra la mimosa al tocarla?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b145ba1b4760ec00e0630e9",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-05T13:44:50-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 25.333,
@@ -11329,7 +11358,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-111/CurioLab_111.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 25333
   },
   "112": {
    "fecha": "2026-12-07",
