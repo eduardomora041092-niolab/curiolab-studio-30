@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T13:43:24-05:00",
+ "generated": "2026-12-06T18:45:07-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
+ "occupied": 8,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,83 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "112",
+   "id": "114",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-07T09:00:00-05:00",
-   "text": "¿Cómo genera electricidad un aerogenerador?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-07T18:00:00-05:00",
+   "text": "¿Por qué un globo frotado se pega al pelo?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-112/CurioLab_112.mp4",
-    "title": "CurioLab_112.mp4",
-    "thumbnailOffset": 1834
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-114/CurioLab_114.mp4",
+    "title": "CurioLab_114.mp4",
+    "thumbnailOffset": 2730
    },
    "metadata": {
     "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "113",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-07T13:00:00-05:00",
-   "text": "¿Cómo imprime una impresora 3D?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-113/CurioLab_113.mp4",
-    "title": "CurioLab_113.mp4",
-    "thumbnailOffset": 2645
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "109",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-09T09:00:00-05:00",
-   "text": "¿Cómo se cierra un seguro de gancho?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-109/CurioLab_109.mp4",
-    "title": "CurioLab_109.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo se cierra un seguro de gancho?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "110",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-09T13:00:00-05:00",
-   "text": "¿Cómo se activa solo un rociador contra incendios?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-110/CurioLab_110.mp4",
-    "title": "CurioLab_110.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo se activa solo un rociador contra incendios?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
      "isAiGenerated": true
     }
    }
@@ -128,22 +65,28 @@
    "platform": "youtube",
    "dueAt": "2026-12-11T09:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "114",
+   "platform": "youtube",
+   "dueAt": "2026-12-11T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261206T134324_pre-create_4cae7db5070d/",
+   "file": "evidence/buffer/20261206T184507_pre-create_2408f9000b87/",
    "files": {
-    "account.json": "9c8536dc3638bf1195f46c34b8409993273270f38ddcc1ec6300fe71e8909464",
-    "errors.json": "636889073afec663d9cf20b59e90142fa53aa25121d502526a59d511c15a9959",
-    "open.json": "53d6db3ff6e1f2518643e8893ccfcbef5131d490386ca47477c310aa1eff284b",
-    "recent.json": "48dc0d3747382279ec3024babd4070d40d013a12122486fdd09af0875f355ef6"
+    "account.json": "3b3e9503a9145091214a0fec5d8a87ce429a53adfbcea9e85830034e9f9e28f0",
+    "errors.json": "539deb8878cdf49eef5b08419db6f1a6fa82f7f96a4cc4edd8e5ce575f88dfd7",
+    "open.json": "137c703a2ec7a608385fba56e79cf6a4efb584b9d50a8494f2be8924eb47aad8",
+    "recent.json": "860236ebd00154533476009370de3d61063c1e9e0f05b257bff7f1ea5d8ece93"
    },
-   "nonce": "4cae7db5070d",
-   "nonce_issued": "2026-12-06T13:43:00-05:00",
-   "buffer_time": "2026-12-06T13:43:05-05:00",
+   "nonce": "2408f9000b87",
+   "nonce_issued": "2026-12-06T18:42:44-05:00",
+   "buffer_time": "2026-12-06T18:42:49-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -153,46 +96,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-06T13:53:24-05:00",
+ "valid_until": "2026-12-06T18:55:07-05:00",
  "offered": [
   {
-   "id": "112",
+   "id": "114",
    "platform": "tiktok",
-   "offered": "2026-12-06T13:43:26-05:00",
+   "offered": "2026-12-06T18:45:08-05:00",
    "result": {
-    "post_id": "6b15acd2584d9bf481eae468",
+    "post_id": "6b15f38968318216fab915d8",
     "status": "scheduled",
-    "at": "2026-12-06T13:43:32-05:00"
-   }
-  },
-  {
-   "id": "113",
-   "platform": "tiktok",
-   "offered": "2026-12-06T13:43:32-05:00",
-   "result": {
-    "post_id": "6b15acd8d2f760b733953b00",
-    "status": "scheduled",
-    "at": "2026-12-06T13:43:37-05:00"
-   }
-  },
-  {
-   "id": "109",
-   "platform": "youtube",
-   "offered": "2026-12-06T13:43:38-05:00",
-   "result": {
-    "post_id": "6b15ace7584d9bf481eaed5b",
-    "status": "scheduled",
-    "at": "2026-12-06T13:43:53-05:00"
-   }
-  },
-  {
-   "id": "110",
-   "platform": "youtube",
-   "offered": "2026-12-06T13:43:53-05:00",
-   "result": {
-    "post_id": "6b15acee0b3f568c37ce0918",
-    "status": "scheduled",
-    "at": "2026-12-06T13:44:00-05:00"
+    "at": "2026-12-06T18:45:15-05:00"
    }
   }
  ]

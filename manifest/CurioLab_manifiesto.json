@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:52-05:00",
+ "actualizado": "2026-12-06T18:47-05:00",
  "estados": {
   "PUBLISHED": 104,
   "PRODUCED": 10,
@@ -11230,9 +11230,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b145ba1b4760ec00e0630e9",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-05T13:44:50-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7716329968745155854",
+     "recorded": "2026-12-06T18:42:27-05:00"
     }
    },
    "qa": {
@@ -11704,7 +11704,14 @@
    "titulo": "¿Por qué un globo frotado se pega al pelo?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b15f38968318216fab915d8",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-06T18:45:15-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.3,
@@ -11850,7 +11857,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-114/CurioLab_114.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27300
   },
   "115": {
    "fecha": "2026-12-08",

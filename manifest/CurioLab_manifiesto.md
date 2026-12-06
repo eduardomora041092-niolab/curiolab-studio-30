@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-06T13:52-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-06T18:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -128,7 +128,7 @@ Actualizado: 2026-12-06T13:52-05:00 (America/New_York) · Costo real: US$0
 | 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
 | 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716190698986376462 | PASS 25.6 s -15.6 LUFS |
 | 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
-| 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | — | PASS 25.333 s -15.9 LUFS |
+| 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | — | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 | 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
