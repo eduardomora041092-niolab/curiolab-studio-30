@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-05T18:48-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-06T07:05-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 249
-- **PRODUCED**: 9
+- **PLANNED**: 247
+- **PRODUCED**: 11
 - **PUBLISHED**: 102
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -129,6 +129,8 @@ Actualizado: 2026-12-05T18:48-05:00 (America/New_York) · Costo real: US$0
 | 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | — | PASS 25.6 s -15.6 LUFS |
 | 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | — | PASS 26.3 s -15.6 LUFS |
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | — | PASS 25.333 s -15.9 LUFS |
+| 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | — | PASS 26.6 s -15.7 LUFS |
+| 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -243,8 +245,8 @@ Actualizado: 2026-12-05T18:48-05:00 (America/New_York) · Costo real: US$0
 - 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PRODUCED
 - 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PRODUCED
 - 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PRODUCED
-- 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PLANNED
-- 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PLANNED
+- 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PRODUCED
+- 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PRODUCED
 - 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PLANNED
 - 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PLANNED
 - 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PLANNED

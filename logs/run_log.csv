@@ -1550,3 +1550,25 @@ timestamp_local,level,message
 2026-12-05T18:45:35-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-05T18:48:09-05:00,INFO,"en espera por capacidad: 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena)"
 2026-12-05T18:48:09-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 3"
+2026-12-06T06:42:01-05:00,INFO,"en espera por capacidad: 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena)"
+2026-12-06T06:42:01-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 3"
+2026-12-06T06:42:03-05:00,INFO,"en espera por capacidad: 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena)"
+2026-12-06T06:42:03-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 3"
+2026-12-06T06:42:03-05:00,WARN,etapa metrics: PENDING 22 capturas pendientes
+2026-12-06T06:42:29-05:00,INFO,metrics appended for 22 posts
+2026-12-06T06:42:29-05:00,INFO,etapa metrics: PASS 22 posts capturados
+2026-12-06T06:54:56-05:00,INFO,112 QA all_pass=True
+2026-12-06T06:54:56-05:00,INFO,etapa production_112: PASS 26.6 s
+2026-12-06T06:55:06-05:00,INFO,114 QA all_pass=True
+2026-12-06T06:55:06-05:00,INFO,etapa production_114: PASS 27.3 s
+2026-12-06T06:55:06-05:00,INFO,113 QA all_pass=True
+2026-12-06T06:55:06-05:00,INFO,etapa production_113: PASS 27.3 s
+2026-12-06T06:58:50-05:00,INFO,112 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-112/CurioLab_112.mp4
+2026-12-06T06:58:55-05:00,ERROR,113 public URL not verified https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-113/CurioLab_113.mp4
+2026-12-06T07:00:00-05:00,INFO,114 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-114/CurioLab_114.mp4
+2026-12-06T07:00:22-05:00,INFO,113 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-113/CurioLab_113.mp4
+2026-12-06T07:03:03-05:00,INFO,"en espera por capacidad: 112 tiktok (cola de Buffer llena), 113 tiktok (cola de Buffer llena), 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena), 112 youtube (cola de Buffer llena), 113 youtube (cola de Buffer llena)"
+2026-12-06T07:03:03-05:00,INFO,"etapa pre-create: PASS ocupados 9/10, crear 0, en espera 7"
+2026-12-06T07:03:05-05:00,INFO,etapa scheduling: PASS 0 creados y registrados de 0 autorizados
+2026-12-06T07:05:41-05:00,INFO,"en espera por capacidad: 112 tiktok (cola de Buffer llena), 113 tiktok (cola de Buffer llena), 109 youtube (cola de Buffer llena), 110 youtube (cola de Buffer llena), 111 youtube (cola de Buffer llena), 112 youtube (cola de Buffer llena), 113 youtube (cola de Buffer llena)"
+2026-12-06T07:05:41-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 7"
