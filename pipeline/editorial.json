@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:42:32-05:00",
+ "updated": "2026-12-06T13:42:37-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -1213,11 +1213,11 @@
    "slot": 3,
    "duration_s": 26.267,
    "tt_views": 249.0,
-   "yt_views": null,
+   "yt_views": 1017.0,
    "tt_avg_watch_s": 11.14,
    "tt_retention": 0.424,
    "comments": 0.0,
-   "comment_metrics": 1
+   "comment_metrics": 2
   },
   {
    "id": "103",
@@ -1264,6 +1264,18 @@
    "yt_views": null,
    "tt_avg_watch_s": 9.1,
    "tt_retention": 0.333,
+   "comments": 0.0,
+   "comment_metrics": 1
+  },
+  {
+   "id": "107",
+   "categoria": "Mecanismo",
+   "slot": 2,
+   "duration_s": 28.1,
+   "tt_views": 160.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 8.37,
+   "tt_retention": 0.298,
    "comments": 0.0,
    "comment_metrics": 1
   }
@@ -1372,7 +1384,8 @@
   "103",
   "104",
   "105",
-  "106"
+  "106",
+  "107"
  ],
  "experiment": {
   "name": "pregunta_situada",

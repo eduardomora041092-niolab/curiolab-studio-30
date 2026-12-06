@@ -10,3 +10,6 @@ cabeza genérica dibujada, no es una persona real; signos + y − dibujados con 
 (c) sin correcciones necesarias; nada en y<260 ni y>1190; (d) sin glifos vacíos.
 QA: 27,3 s, gancho 8 palabras, voz es-419, léxico latino, arm_ok (QA PASS, EDITORIAL PASS).
 Reglas: ≤33 s, gancho ≤12 palabras, R1–R3 congeladas por el experimento pregunta_situada.
+
+## Re-render 2026-12-06 13:4x (ejecución 1337)
+`state.json` tenía 114 en PLANNED con qa=null pese a estar renderizado y alojado a las 07:00 (registro de producción perdido). Se re-renderizó con el mismo guion (`daily.py render 114`: QA PASS, EDITORIAL PASS, 27,3 s, brazo A, es-419) y se volvió a alojar en media-114. Revisado `final_sheet.png`: 8 escenas coherentes con su frase, cargas y atracción correctas (globo −, pelo +, opuestas se atraen, cabellos iguales se separan), sin etiquetas sobre cabecera ni subtítulos, sin glifos vacíos.

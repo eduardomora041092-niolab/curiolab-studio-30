@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T18:45:19-05:00",
+ "generated": "2026-12-06T13:43:24-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,20 +28,80 @@
  "reconciled": [],
  "create": [
   {
-   "id": "108",
+   "id": "112",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-07T09:00:00-05:00",
+   "text": "¿Cómo genera electricidad un aerogenerador?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-112/CurioLab_112.mp4",
+    "title": "CurioLab_112.mp4",
+    "thumbnailOffset": 1834
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "113",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-07T13:00:00-05:00",
+   "text": "¿Cómo imprime una impresora 3D?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-113/CurioLab_113.mp4",
+    "title": "CurioLab_113.mp4",
+    "thumbnailOffset": 2645
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "109",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-08T13:00:00-05:00",
-   "text": "¿Por qué se corta la leche con limón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-09T09:00:00-05:00",
+   "text": "¿Cómo se cierra un seguro de gancho?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-108/CurioLab_108.mp4",
-    "title": "CurioLab_108.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-109/CurioLab_109.mp4",
+    "title": "CurioLab_109.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Por qué se corta la leche con limón?",
+     "title": "¿Cómo se cierra un seguro de gancho?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "110",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-09T13:00:00-05:00",
+   "text": "¿Cómo se activa solo un rociador contra incendios?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-110/CurioLab_110.mp4",
+    "title": "CurioLab_110.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo se activa solo un rociador contra incendios?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -52,21 +112,21 @@
  ],
  "waiting": [
   {
-   "id": "109",
-   "platform": "youtube",
-   "dueAt": "2026-12-09T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
-   "id": "110",
-   "platform": "youtube",
-   "dueAt": "2026-12-09T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
-  {
    "id": "111",
    "platform": "youtube",
    "dueAt": "2026-12-10T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "112",
+   "platform": "youtube",
+   "dueAt": "2026-12-10T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "113",
+   "platform": "youtube",
+   "dueAt": "2026-12-11T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   }
  ],
@@ -74,16 +134,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261205T184519_pre-create_c678c18930c2/",
+   "file": "evidence/buffer/20261206T134324_pre-create_4cae7db5070d/",
    "files": {
-    "account.json": "c7684d41dbb7d4e959e9d442aaff76911ba6c50d20f50d5b2fca7f4ad1a5b9a0",
-    "errors.json": "3f42db9edff6e0e47ee299047b5dba65472259c6306139560ebf8ecc801fe673",
-    "open.json": "ca695ad8029362701c5b1f2a6004801f3a6c54ad4c0d2c1ff331097056581a96",
-    "recent.json": "04896ed08de03c27dd9121e334a47928f08b0793c33766b43ca44f872f43090f"
+    "account.json": "9c8536dc3638bf1195f46c34b8409993273270f38ddcc1ec6300fe71e8909464",
+    "errors.json": "636889073afec663d9cf20b59e90142fa53aa25121d502526a59d511c15a9959",
+    "open.json": "53d6db3ff6e1f2518643e8893ccfcbef5131d490386ca47477c310aa1eff284b",
+    "recent.json": "48dc0d3747382279ec3024babd4070d40d013a12122486fdd09af0875f355ef6"
    },
-   "nonce": "c678c18930c2",
-   "nonce_issued": "2026-12-05T18:42:52-05:00",
-   "buffer_time": "2026-12-05T18:43:01-05:00",
+   "nonce": "4cae7db5070d",
+   "nonce_issued": "2026-12-06T13:43:00-05:00",
+   "buffer_time": "2026-12-06T13:43:05-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -93,16 +153,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-05T18:55:19-05:00",
+ "valid_until": "2026-12-06T13:53:24-05:00",
  "offered": [
   {
-   "id": "108",
-   "platform": "youtube",
-   "offered": "2026-12-05T18:45:20-05:00",
+   "id": "112",
+   "platform": "tiktok",
+   "offered": "2026-12-06T13:43:26-05:00",
    "result": {
-    "post_id": "6b14a21c1c202fc1dc35a494",
+    "post_id": "6b15acd2584d9bf481eae468",
     "status": "scheduled",
-    "at": "2026-12-05T18:45:35-05:00"
+    "at": "2026-12-06T13:43:32-05:00"
+   }
+  },
+  {
+   "id": "113",
+   "platform": "tiktok",
+   "offered": "2026-12-06T13:43:32-05:00",
+   "result": {
+    "post_id": "6b15acd8d2f760b733953b00",
+    "status": "scheduled",
+    "at": "2026-12-06T13:43:37-05:00"
+   }
+  },
+  {
+   "id": "109",
+   "platform": "youtube",
+   "offered": "2026-12-06T13:43:38-05:00",
+   "result": {
+    "post_id": "6b15ace7584d9bf481eaed5b",
+    "status": "scheduled",
+    "at": "2026-12-06T13:43:53-05:00"
+   }
+  },
+  {
+   "id": "110",
+   "platform": "youtube",
+   "offered": "2026-12-06T13:43:53-05:00",
+   "result": {
+    "post_id": "6b15acee0b3f568c37ce0918",
+    "status": "scheduled",
+    "at": "2026-12-06T13:44:00-05:00"
    }
   }
  ]

@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-06T07:05-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-06T13:52-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 247
-- **PRODUCED**: 11
-- **PUBLISHED**: 102
+- **PLANNED**: 246
+- **PRODUCED**: 10
+- **PUBLISHED**: 104
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -120,17 +120,18 @@ Actualizado: 2026-12-06T07:05-05:00 (America/New_York) · Costo real: US$0
 | 100 | 2026-12-03 | ¿Cómo corta el papel una guillotina de oficina? | PUBLISHED | https://www.youtube.com/shorts/XcYoJp7bno0 | https://tiktok.com/@curiolabstudio30/video/7715078560272207117 | PASS 25.667 s -15.7 LUFS |
 | 101 | 2026-12-03 | ¿Cómo enfoca la cámara del celular? | PUBLISHED | https://www.youtube.com/shorts/m7S6hYI-USI | https://tiktok.com/@curiolabstudio30/video/7715140098320387342 | PASS 26.067 s -15.6 LUFS |
 | 102 | 2026-12-03 | ¿Por qué hace más frío en la montaña? | PUBLISHED | https://www.youtube.com/shorts/c0QsX_dmBJA | https://tiktok.com/@curiolabstudio30/video/7715217098770779406 | PASS 26.267 s -15.8 LUFS |
-| 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715448991051255054 | PASS 27.433 s -15.6 LUFS |
-| 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715511122303946014 | PASS 28.9 s -15.5 LUFS |
+| 103 | 2026-12-04 | ¿Para qué sirve el embrague? | PUBLISHED | https://www.youtube.com/shorts/0mXxXrh64eo | https://tiktok.com/@curiolabstudio30/video/7715448991051255054 | PASS 27.433 s -15.6 LUFS |
+| 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PUBLISHED | https://www.youtube.com/shorts/5MVYkNfY52A | https://tiktok.com/@curiolabstudio30/video/7715511122303946014 | PASS 28.9 s -15.5 LUFS |
 | 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715588030576266510 | PASS 28.6 s -15.6 LUFS |
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715819697094151438 | PASS 27.367 s -15.5 LUFS |
 | 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715881949960604959 | PASS 28.1 s -15.5 LUFS |
 | 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
-| 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | — | PASS 25.6 s -15.6 LUFS |
-| 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | — | PASS 26.3 s -15.6 LUFS |
+| 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716190698986376462 | PASS 25.6 s -15.6 LUFS |
+| 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | — | PASS 25.333 s -15.9 LUFS |
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | — | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
+| 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -236,8 +237,8 @@ Actualizado: 2026-12-06T07:05-05:00 (America/New_York) · Costo real: US$0
 - 100 · 2026-12-03 · Mecanismo · ¿Cómo corta el papel una guillotina de oficina? · PUBLISHED
 - 101 · 2026-12-03 · Mecanismo · ¿Cómo enfoca la cámara del celular? · PUBLISHED
 - 102 · 2026-12-03 · Ciencia · ¿Por qué hace más frío en la montaña? · PUBLISHED
-- 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PRODUCED
-- 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PRODUCED
+- 103 · 2026-12-04 · Mecanismo · ¿Para qué sirve el embrague? · PUBLISHED
+- 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PUBLISHED
 - 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PRODUCED
 - 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PRODUCED
 - 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PRODUCED
@@ -247,7 +248,7 @@ Actualizado: 2026-12-06T07:05-05:00 (America/New_York) · Costo real: US$0
 - 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PRODUCED
 - 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PRODUCED
 - 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PRODUCED
-- 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PLANNED
+- 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PRODUCED
 - 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PLANNED
 - 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PLANNED
 - 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PLANNED
