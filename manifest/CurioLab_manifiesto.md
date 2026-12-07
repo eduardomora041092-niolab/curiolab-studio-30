@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-06T18:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-07T07:10-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 246
-- **PRODUCED**: 10
+- **PLANNED**: 243
+- **PRODUCED**: 13
 - **PUBLISHED**: 104
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -132,6 +132,9 @@ Actualizado: 2026-12-06T18:47-05:00 (America/New_York) · Costo real: US$0
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | — | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
 | 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
+| 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | — | PASS 25.9 s -15.7 LUFS |
+| 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | — | PASS 25.8 s -15.7 LUFS |
+| 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | — | PASS 26.167 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -249,9 +252,9 @@ Actualizado: 2026-12-06T18:47-05:00 (America/New_York) · Costo real: US$0
 - 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PRODUCED
 - 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PRODUCED
 - 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PRODUCED
-- 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PLANNED
-- 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PLANNED
-- 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PLANNED
+- 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PRODUCED
+- 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PRODUCED
+- 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PRODUCED
 - 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PLANNED
 - 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PLANNED
 - 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PLANNED
