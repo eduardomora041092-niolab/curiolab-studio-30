@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T18:45:07-05:00",
+ "generated": "2026-12-07T13:44:15-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,32 +28,86 @@
  "reconciled": [],
  "create": [
   {
-   "id": "114",
+   "id": "115",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-07T18:00:00-05:00",
-   "text": "¿Por qué un globo frotado se pega al pelo?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-08T09:00:00-05:00",
+   "text": "¿Cómo se recuesta un sillón reclinable?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-114/CurioLab_114.mp4",
-    "title": "CurioLab_114.mp4",
-    "thumbnailOffset": 2730
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-115/CurioLab_115.mp4",
+    "title": "CurioLab_115.mp4",
+    "thumbnailOffset": 3242
    },
    "metadata": {
     "tiktok": {
      "isAiGenerated": true
     }
    }
-  }
- ],
- "waiting": [
+  },
+  {
+   "id": "116",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-08T13:00:00-05:00",
+   "text": "¿Cómo saca el jabón un dispensador de bomba?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-116/CurioLab_116.mp4",
+    "title": "CurioLab_116.mp4",
+    "thumbnailOffset": 2495
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "117",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-08T18:00:00-05:00",
+   "text": "¿Cómo late el corazón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-117/CurioLab_117.mp4",
+    "title": "CurioLab_117.mp4",
+    "thumbnailOffset": 2517
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
   {
    "id": "111",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-10T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
+   "text": "¿Por qué se cierra la mimosa al tocarla?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-111/CurioLab_111.mp4",
+    "title": "CurioLab_111.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Por qué se cierra la mimosa al tocarla?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  }
+ ],
+ "waiting": [
   {
    "id": "112",
    "platform": "youtube",
@@ -71,22 +125,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-11T13:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "115",
+   "platform": "youtube",
+   "dueAt": "2026-12-12T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "116",
+   "platform": "youtube",
+   "dueAt": "2026-12-12T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "117",
+   "platform": "youtube",
+   "dueAt": "2026-12-13T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261206T184507_pre-create_2408f9000b87/",
+   "file": "evidence/buffer/20261207T134415_pre-create_191d697616f3/",
    "files": {
-    "account.json": "3b3e9503a9145091214a0fec5d8a87ce429a53adfbcea9e85830034e9f9e28f0",
-    "errors.json": "539deb8878cdf49eef5b08419db6f1a6fa82f7f96a4cc4edd8e5ce575f88dfd7",
-    "open.json": "137c703a2ec7a608385fba56e79cf6a4efb584b9d50a8494f2be8924eb47aad8",
-    "recent.json": "860236ebd00154533476009370de3d61063c1e9e0f05b257bff7f1ea5d8ece93"
+    "account.json": "6f6b877917b7bbea62a18ca6ee13fe6f0c18638af2d809e035d37bd51445109f",
+    "errors.json": "a88eba267a73724574427464c2a1c350732d52a09f56d11fd86f9bcfd02b0a04",
+    "open.json": "790f020b3a42ebcfea38456c8d515570e241de464b218116d3b0f5d68a4018b9",
+    "recent.json": "8b2acd4e1fc3e2ab5e48a7f9c359eb51e690e3fc91c29794672de45449b61ab1"
    },
-   "nonce": "2408f9000b87",
-   "nonce_issued": "2026-12-06T18:42:44-05:00",
-   "buffer_time": "2026-12-06T18:42:49-05:00",
+   "nonce": "191d697616f3",
+   "nonce_issued": "2026-12-07T13:42:41-05:00",
+   "buffer_time": "2026-12-07T13:42:46-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -96,16 +168,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-06T18:55:07-05:00",
+ "valid_until": "2026-12-07T13:54:15-05:00",
  "offered": [
   {
-   "id": "114",
+   "id": "115",
    "platform": "tiktok",
-   "offered": "2026-12-06T18:45:08-05:00",
+   "offered": "2026-12-07T13:44:15-05:00",
    "result": {
-    "post_id": "6b15f38968318216fab915d8",
+    "post_id": "6b16fe835639425bd57f0693",
     "status": "scheduled",
-    "at": "2026-12-06T18:45:15-05:00"
+    "at": "2026-12-07T13:44:20-05:00"
+   }
+  },
+  {
+   "id": "116",
+   "platform": "tiktok",
+   "offered": "2026-12-07T13:44:20-05:00",
+   "result": {
+    "post_id": "6b16fe885639425bd57f0c21",
+    "status": "scheduled",
+    "at": "2026-12-07T13:44:26-05:00"
+   }
+  },
+  {
+   "id": "117",
+   "platform": "tiktok",
+   "offered": "2026-12-07T13:44:26-05:00",
+   "result": {
+    "post_id": "6b16fe8dd834a62956e62a6d",
+    "status": "scheduled",
+    "at": "2026-12-07T13:44:31-05:00"
+   }
+  },
+  {
+   "id": "111",
+   "platform": "youtube",
+   "offered": "2026-12-07T13:44:31-05:00",
+   "result": {
+    "post_id": "6b16fe9bd834a62956e62ce6",
+    "status": "scheduled",
+    "at": "2026-12-07T13:44:45-05:00"
    }
   }
  ]
