@@ -1645,3 +1645,16 @@ timestamp_local,level,message
 2026-12-07T13:44:46-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
 2026-12-07T13:45:51-05:00,INFO,"en espera por capacidad: 112 youtube (cola de Buffer llena), 113 youtube (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena)"
 2026-12-07T13:45:51-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 6"
+2026-12-07T18:42:20-05:00,INFO,conciliado 114 tiktok 6b15f38968318216fab915d8 sent https://tiktok.com/@curiolabstudio30/video/7716701223612583181
+2026-12-07T18:42:20-05:00,INFO,"en espera por capacidad: 113 youtube (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena)"
+2026-12-07T18:42:20-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 5"
+2026-12-07T18:42:22-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-07T18:42:29-05:00,INFO,metrics appended for 2 posts
+2026-12-07T18:42:29-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-07T18:45:05-05:00,INFO,"en espera por capacidad: 113 youtube (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena)"
+2026-12-07T18:45:05-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 5"
+2026-12-07T18:45:19-05:00,INFO,112 youtube 6b17450d445a8fbaced8c527 scheduled 
+2026-12-07T18:45:19-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-07T18:47:47-05:00,INFO,"en espera por capacidad: 113 youtube (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena)"
+2026-12-07T18:47:47-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 5"
+2026-12-07T18:47:50-05:00,INFO,"create_post 112 YT: el esquema del conector exige metadata.youtube.type; se añadió type=short (vertical 26,6 s), sin cambiar modo ni hora"

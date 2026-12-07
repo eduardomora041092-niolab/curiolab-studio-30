@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-07T13:45-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-07T18:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -131,7 +131,7 @@ Actualizado: 2026-12-07T13:45-05:00 (America/New_York) · Costo real: US$0
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716562145571360031 | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716624344352378126 | PASS 27.3 s -15.8 LUFS |
-| 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | — | PASS 27.3 s -15.8 LUFS |
+| 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | — | PASS 25.9 s -15.7 LUFS |
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | — | PASS 25.8 s -15.7 LUFS |
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | — | PASS 26.167 s -15.7 LUFS |

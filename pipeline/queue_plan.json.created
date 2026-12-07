@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T13:44:15-05:00",
+ "generated": "2026-12-07T18:45:05-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
+ "occupied": 8,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,77 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "115",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-08T09:00:00-05:00",
-   "text": "¿Cómo se recuesta un sillón reclinable?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-115/CurioLab_115.mp4",
-    "title": "CurioLab_115.mp4",
-    "thumbnailOffset": 3242
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "116",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-08T13:00:00-05:00",
-   "text": "¿Cómo saca el jabón un dispensador de bomba?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-116/CurioLab_116.mp4",
-    "title": "CurioLab_116.mp4",
-    "thumbnailOffset": 2495
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "117",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-08T18:00:00-05:00",
-   "text": "¿Cómo late el corazón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-117/CurioLab_117.mp4",
-    "title": "CurioLab_117.mp4",
-    "thumbnailOffset": 2517
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "111",
+   "id": "112",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-10T09:00:00-05:00",
-   "text": "¿Por qué se cierra la mimosa al tocarla?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-10T13:00:00-05:00",
+   "text": "¿Cómo genera electricidad un aerogenerador?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-111/CurioLab_111.mp4",
-    "title": "CurioLab_111.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-112/CurioLab_112.mp4",
+    "title": "CurioLab_112.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Por qué se cierra la mimosa al tocarla?",
+     "title": "¿Cómo genera electricidad un aerogenerador?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -108,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "112",
-   "platform": "youtube",
-   "dueAt": "2026-12-10T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "113",
    "platform": "youtube",
@@ -149,16 +86,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261207T134415_pre-create_191d697616f3/",
+   "file": "evidence/buffer/20261207T184505_pre-create_4721532c18a1/",
    "files": {
-    "account.json": "6f6b877917b7bbea62a18ca6ee13fe6f0c18638af2d809e035d37bd51445109f",
-    "errors.json": "a88eba267a73724574427464c2a1c350732d52a09f56d11fd86f9bcfd02b0a04",
-    "open.json": "790f020b3a42ebcfea38456c8d515570e241de464b218116d3b0f5d68a4018b9",
-    "recent.json": "8b2acd4e1fc3e2ab5e48a7f9c359eb51e690e3fc91c29794672de45449b61ab1"
+    "account.json": "6db757894c1877996c667efd45930bb373012ff4091b1da6671df699dea2203e",
+    "errors.json": "4b985d2077a7db8f0e55c08995de060f3c1c8cb1e6a94ee218562c91b608707a",
+    "open.json": "3a1437f5a733c88ea0131994a5f1eadd19b531c305ee462fc36c513976ba6abb",
+    "recent.json": "817cb3d4cf949b1851bfdd6b8577cb0e3149962c1092e96cf2076d784dc3058c"
    },
-   "nonce": "191d697616f3",
-   "nonce_issued": "2026-12-07T13:42:41-05:00",
-   "buffer_time": "2026-12-07T13:42:46-05:00",
+   "nonce": "4721532c18a1",
+   "nonce_issued": "2026-12-07T18:42:41-05:00",
+   "buffer_time": "2026-12-07T18:42:52-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -168,46 +105,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-07T13:54:15-05:00",
+ "valid_until": "2026-12-07T18:55:05-05:00",
  "offered": [
   {
-   "id": "115",
-   "platform": "tiktok",
-   "offered": "2026-12-07T13:44:15-05:00",
-   "result": {
-    "post_id": "6b16fe835639425bd57f0693",
-    "status": "scheduled",
-    "at": "2026-12-07T13:44:20-05:00"
-   }
-  },
-  {
-   "id": "116",
-   "platform": "tiktok",
-   "offered": "2026-12-07T13:44:20-05:00",
-   "result": {
-    "post_id": "6b16fe885639425bd57f0c21",
-    "status": "scheduled",
-    "at": "2026-12-07T13:44:26-05:00"
-   }
-  },
-  {
-   "id": "117",
-   "platform": "tiktok",
-   "offered": "2026-12-07T13:44:26-05:00",
-   "result": {
-    "post_id": "6b16fe8dd834a62956e62a6d",
-    "status": "scheduled",
-    "at": "2026-12-07T13:44:31-05:00"
-   }
-  },
-  {
-   "id": "111",
+   "id": "112",
    "platform": "youtube",
-   "offered": "2026-12-07T13:44:31-05:00",
+   "offered": "2026-12-07T18:45:05-05:00",
    "result": {
-    "post_id": "6b16fe9bd834a62956e62ce6",
+    "post_id": "6b17450d445a8fbaced8c527",
     "status": "scheduled",
-    "at": "2026-12-07T13:44:45-05:00"
+    "at": "2026-12-07T18:45:19-05:00"
    }
   }
  ]
