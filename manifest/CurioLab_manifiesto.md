@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-07T18:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-08T07:08-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 243
-- **PRODUCED**: 11
+- **PLANNED**: 240
+- **PRODUCED**: 14
 - **PUBLISHED**: 106
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -135,6 +135,9 @@ Actualizado: 2026-12-07T18:47-05:00 (America/New_York) · Costo real: US$0
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | — | PASS 25.9 s -15.7 LUFS |
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | — | PASS 25.8 s -15.7 LUFS |
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | — | PASS 26.167 s -15.7 LUFS |
+| 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | — | PASS 25.867 s -15.8 LUFS |
+| 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | — | PASS 25.167 s -15.7 LUFS |
+| 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | — | PASS 26.233 s -15.9 LUFS |
 
 ## Calendario completo
 
@@ -255,9 +258,9 @@ Actualizado: 2026-12-07T18:47-05:00 (America/New_York) · Costo real: US$0
 - 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PRODUCED
 - 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PRODUCED
 - 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PRODUCED
-- 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PLANNED
-- 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PLANNED
-- 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PLANNED
+- 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PRODUCED
+- 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PRODUCED
+- 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PRODUCED
 - 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PLANNED
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PLANNED
 - 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PLANNED
