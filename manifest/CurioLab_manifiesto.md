@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-08T07:08-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-08T13:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 240
-- **PRODUCED**: 14
-- **PUBLISHED**: 106
+- **PRODUCED**: 12
+- **PUBLISHED**: 108
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -124,16 +124,16 @@ Actualizado: 2026-12-08T07:08-05:00 (America/New_York) · Costo real: US$0
 | 104 | 2026-12-04 | ¿Cómo pica una picadora manual de cuerda? | PUBLISHED | https://www.youtube.com/shorts/5MVYkNfY52A | https://tiktok.com/@curiolabstudio30/video/7715511122303946014 | PASS 28.9 s -15.5 LUFS |
 | 105 | 2026-12-04 | ¿Cómo se forma un tornado? | PUBLISHED | https://www.youtube.com/shorts/yu4CRe5-B34 | https://tiktok.com/@curiolabstudio30/video/7715588030576266510 | PASS 28.6 s -15.6 LUFS |
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PUBLISHED | https://www.youtube.com/shorts/3So2fcHX_w0 | https://tiktok.com/@curiolabstudio30/video/7715819697094151438 | PASS 27.367 s -15.5 LUFS |
-| 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715881949960604959 | PASS 28.1 s -15.5 LUFS |
-| 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
+| 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PUBLISHED | https://www.youtube.com/shorts/8cEX95MY4ZM | https://tiktok.com/@curiolabstudio30/video/7715881949960604959 | PASS 28.1 s -15.5 LUFS |
+| 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PUBLISHED | https://www.youtube.com/shorts/ICxYoN2Cnuk | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
 | 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716190698986376462 | PASS 25.6 s -15.6 LUFS |
 | 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716562145571360031 | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716624344352378126 | PASS 27.3 s -15.8 LUFS |
 | 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
-| 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | — | PASS 25.9 s -15.7 LUFS |
-| 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | — | PASS 25.8 s -15.7 LUFS |
+| 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716933250404420877 | PASS 25.9 s -15.7 LUFS |
+| 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716995414515371277 | PASS 25.8 s -15.7 LUFS |
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | — | PASS 26.167 s -15.7 LUFS |
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | — | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | — | PASS 25.167 s -15.7 LUFS |
@@ -247,8 +247,8 @@ Actualizado: 2026-12-08T07:08-05:00 (America/New_York) · Costo real: US$0
 - 104 · 2026-12-04 · Mecanismo · ¿Cómo pica una picadora manual de cuerda? · PUBLISHED
 - 105 · 2026-12-04 · Ciencia · ¿Cómo se forma un tornado? · PUBLISHED
 - 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PUBLISHED
-- 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PRODUCED
-- 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PRODUCED
+- 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PUBLISHED
+- 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PUBLISHED
 - 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PRODUCED
 - 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PRODUCED
 - 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PRODUCED

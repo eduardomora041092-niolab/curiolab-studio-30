@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T07:08-05:00",
+ "actualizado": "2026-12-08T13:47-05:00",
  "estados": {
-  "PUBLISHED": 106,
-  "PRODUCED": 14,
+  "PUBLISHED": 108,
+  "PRODUCED": 12,
   "PLANNED": 240
  },
  "costo_real_usd": 0,
@@ -10580,7 +10580,7 @@
    "fecha": "2026-12-05",
    "titulo": "¿Cómo levanta tierra una excavadora?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b130a466a4ff8487fa6602d",
@@ -10590,9 +10590,9 @@
     },
     "youtube": {
      "post_id": "6b145baf8f3fff7d727a53ab",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-05T13:45:06-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/8cEX95MY4ZM",
+     "recorded": "2026-12-08T13:42:10-05:00"
     }
    },
    "qa": {
@@ -10740,7 +10740,7 @@
    "fecha": "2026-12-05",
    "titulo": "¿Por qué se corta la leche con limón?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b130a4b1925655da3b45db7",
@@ -10750,9 +10750,9 @@
     },
     "youtube": {
      "post_id": "6b14a21c1c202fc1dc35a494",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-05T18:45:35-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/ICxYoN2Cnuk",
+     "recorded": "2026-12-08T13:42:10-05:00"
     }
    },
    "qa": {
@@ -11562,6 +11562,12 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7716624344352378126",
      "recorded": "2026-12-07T13:42:18-05:00"
+    },
+    "youtube": {
+     "post_id": "6b185033a80e1f4a25ce0cf1",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-08T13:45:09-05:00"
     }
    },
    "qa": {
@@ -11880,9 +11886,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b16fe835639425bd57f0693",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-07T13:44:20-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7716933250404420877",
+     "recorded": "2026-12-08T13:42:10-05:00"
     }
    },
    "qa": {
@@ -12043,9 +12049,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b16fe885639425bd57f0c21",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-07T13:44:26-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7716995414515371277",
+     "recorded": "2026-12-08T13:42:10-05:00"
     }
    },
    "qa": {
@@ -12366,7 +12372,14 @@
    "titulo": "¿Cómo se mueven los limpiaparabrisas?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1850185c20a29e3c597609",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-08T13:44:42-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 25.867,
@@ -12517,14 +12530,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-118/CurioLab_118.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 25867
   },
   "119": {
    "fecha": "2026-12-09",
    "titulo": "¿Cómo exprime la ropa una lavadora al centrifugar?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b18501d7c0d254cb12279a0",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-08T13:44:47-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 25.167,
@@ -12675,14 +12696,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-119/CurioLab_119.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 25167
   },
   "120": {
    "fecha": "2026-12-09",
    "titulo": "¿Por qué se tapan los oídos en un avión?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b18502392559be292917259",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-08T13:44:52-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 26.233,
@@ -12833,7 +12862,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-120/CurioLab_120.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 26233
   },
   "121": {
    "fecha": "2026-12-10",

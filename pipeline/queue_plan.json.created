@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T18:45:05-05:00",
+ "generated": "2026-12-08T13:44:35-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,20 +28,77 @@
  "reconciled": [],
  "create": [
   {
-   "id": "112",
+   "id": "118",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-09T09:00:00-05:00",
+   "text": "¿Cómo se mueven los limpiaparabrisas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-118/CurioLab_118.mp4",
+    "title": "CurioLab_118.mp4",
+    "thumbnailOffset": 2303
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "119",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-09T13:00:00-05:00",
+   "text": "¿Cómo exprime la ropa una lavadora al centrifugar?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-119/CurioLab_119.mp4",
+    "title": "CurioLab_119.mp4",
+    "thumbnailOffset": 3029
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "120",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-09T18:00:00-05:00",
+   "text": "¿Por qué se tapan los oídos en un avión?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-120/CurioLab_120.mp4",
+    "title": "CurioLab_120.mp4",
+    "thumbnailOffset": 2815
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "113",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-10T13:00:00-05:00",
-   "text": "¿Cómo genera electricidad un aerogenerador?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-11T09:00:00-05:00",
+   "text": "¿Cómo imprime una impresora 3D?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-112/CurioLab_112.mp4",
-    "title": "CurioLab_112.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-113/CurioLab_113.mp4",
+    "title": "CurioLab_113.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo genera electricidad un aerogenerador?",
+     "title": "¿Cómo imprime una impresora 3D?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -51,12 +108,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "113",
-   "platform": "youtube",
-   "dueAt": "2026-12-11T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "114",
    "platform": "youtube",
@@ -80,22 +131,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-13T09:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "118",
+   "platform": "youtube",
+   "dueAt": "2026-12-13T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "119",
+   "platform": "youtube",
+   "dueAt": "2026-12-14T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "120",
+   "platform": "youtube",
+   "dueAt": "2026-12-14T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261207T184505_pre-create_4721532c18a1/",
+   "file": "evidence/buffer/20261208T134435_pre-create_45c353d3a6bd/",
    "files": {
-    "account.json": "6db757894c1877996c667efd45930bb373012ff4091b1da6671df699dea2203e",
-    "errors.json": "4b985d2077a7db8f0e55c08995de060f3c1c8cb1e6a94ee218562c91b608707a",
-    "open.json": "3a1437f5a733c88ea0131994a5f1eadd19b531c305ee462fc36c513976ba6abb",
-    "recent.json": "817cb3d4cf949b1851bfdd6b8577cb0e3149962c1092e96cf2076d784dc3058c"
+    "account.json": "f40002e49266e64cb965b438b9c9a291e030e7f4804f9514267233a03cecc5ad",
+    "errors.json": "29dc2a7a8a1f9bfc10ed01a2b1753b90593d6cd88f11caa7c0a774e4e86ee277",
+    "open.json": "be2a253a3cf9a2f07be2ba94f75b21cf8d8c68b110367c4dad915991663462e0",
+    "recent.json": "db3ace3f29924c0b17b62e7d6ea12b8fe74f04117a4af2b98623cac6f20392e7"
    },
-   "nonce": "4721532c18a1",
-   "nonce_issued": "2026-12-07T18:42:41-05:00",
-   "buffer_time": "2026-12-07T18:42:52-05:00",
+   "nonce": "45c353d3a6bd",
+   "nonce_issued": "2026-12-08T13:42:37-05:00",
+   "buffer_time": "2026-12-08T13:42:43-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -105,16 +174,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-07T18:55:05-05:00",
+ "valid_until": "2026-12-08T13:54:35-05:00",
  "offered": [
   {
-   "id": "112",
-   "platform": "youtube",
-   "offered": "2026-12-07T18:45:05-05:00",
+   "id": "118",
+   "platform": "tiktok",
+   "offered": "2026-12-08T13:44:35-05:00",
    "result": {
-    "post_id": "6b17450d445a8fbaced8c527",
+    "post_id": "6b1850185c20a29e3c597609",
     "status": "scheduled",
-    "at": "2026-12-07T18:45:19-05:00"
+    "at": "2026-12-08T13:44:41-05:00"
+   }
+  },
+  {
+   "id": "119",
+   "platform": "tiktok",
+   "offered": "2026-12-08T13:44:42-05:00",
+   "result": {
+    "post_id": "6b18501d7c0d254cb12279a0",
+    "status": "scheduled",
+    "at": "2026-12-08T13:44:47-05:00"
+   }
+  },
+  {
+   "id": "120",
+   "platform": "tiktok",
+   "offered": "2026-12-08T13:44:47-05:00",
+   "result": {
+    "post_id": "6b18502392559be292917259",
+    "status": "scheduled",
+    "at": "2026-12-08T13:44:52-05:00"
+   }
+  },
+  {
+   "id": "113",
+   "platform": "youtube",
+   "offered": "2026-12-08T13:44:52-05:00",
+   "result": {
+    "post_id": "6b185033a80e1f4a25ce0cf1",
+    "status": "scheduled",
+    "at": "2026-12-08T13:45:09-05:00"
    }
   }
  ]
