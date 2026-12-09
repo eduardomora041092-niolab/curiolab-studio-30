@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-09T07:18:34-05:00",
+ "generated": "2026-12-09T13:43:06-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 5,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 0,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 3,
-   "sent": 0,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,50 +28,89 @@
  "reconciled": [],
  "create": [
   {
-   "id": "121",
+   "id": "122",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-10T09:00:00-05:00",
-   "text": "¿Cómo corta una rasuradora eléctrica?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-10T13:00:00-05:00",
+   "text": "¿Cómo pesa una báscula digital?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-121/CurioLab_121.mp4",
-    "title": "CurioLab_121.mp4",
-    "thumbnailOffset": 2922
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-122/CurioLab_122.mp4",
+    "title": "CurioLab_122.mp4",
+    "thumbnailOffset": 2474
    },
    "metadata": {
     "tiktok": {
      "isAiGenerated": true
     }
    }
-  }
- ],
- "waiting": [
-  {
-   "id": "122",
-   "platform": "tiktok",
-   "dueAt": "2026-12-10T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
   },
   {
    "id": "123",
    "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-10T18:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "text": "¿Por qué sopla el viento?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-123/CurioLab_123.mp4",
+    "title": "CurioLab_123.mp4",
+    "thumbnailOffset": 2517
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
   },
   {
    "id": "114",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-11T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "text": "¿Por qué un globo frotado se pega al pelo?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-114/CurioLab_114.mp4",
+    "title": "CurioLab_114.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Por qué un globo frotado se pega al pelo?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
   },
   {
    "id": "115",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-12T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
+   "text": "¿Cómo se recuesta un sillón reclinable?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-115/CurioLab_115.mp4",
+    "title": "CurioLab_115.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo se recuesta un sillón reclinable?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  }
+ ],
+ "waiting": [
   {
    "id": "116",
    "platform": "youtube",
@@ -125,16 +164,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261209T071834_pre-create_7a9f036262a2/",
+   "file": "evidence/buffer/20261209T134306_pre-create_6673d3695f03/",
    "files": {
-    "account.json": "0c0bdfe676aa022fb0c539a70f1d5353f6f2e038f882af428bb741e474aea2a8",
-    "errors.json": "dad207e0632b73f8464f53f9decc51f10e3a90d662f02779f2cb134916e0d38f",
-    "open.json": "854a3e0745b2102f024381b04515f27ad7e273fd9d958d2989a51a456449993c",
-    "recent.json": "4fe0bb60285fbcc853e1b278c9bc1f3d459a16c2f3891574aa93461fd4146244"
+    "account.json": "6accfdf8467625dcb172fb869418b865be4d185502dd8345002d65b3139aa209",
+    "errors.json": "c9b35e2419aaa475e997ba393aff3e6f9603841d1872e8b785a77a398eb1c5b7",
+    "open.json": "844e6d089fcb0c0a5410338d5a1ed46e4b842214f19ec9ec619ed6ca1daad66c",
+    "recent.json": "0a32a8da63198eb86524e2463efc40f3f710fd52bc77551a595f4ae8d5452594"
    },
-   "nonce": "7a9f036262a2",
-   "nonce_issued": "2026-12-09T07:16:09-05:00",
-   "buffer_time": "2026-12-09T07:18:28-05:00",
+   "nonce": "6673d3695f03",
+   "nonce_issued": "2026-12-09T13:42:38-05:00",
+   "buffer_time": "2026-12-09T13:43:01-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -144,16 +183,46 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-09T07:28:34-05:00",
+ "valid_until": "2026-12-09T13:53:06-05:00",
  "offered": [
   {
-   "id": "121",
+   "id": "122",
    "platform": "tiktok",
-   "offered": "2026-12-09T07:18:34-05:00",
+   "offered": "2026-12-09T13:43:06-05:00",
    "result": {
-    "post_id": "6b19471f485ba4d17f011b76",
+    "post_id": "6b19a13e9b452ce02f657135",
     "status": "scheduled",
-    "at": "2026-12-09T07:18:40-05:00"
+    "at": "2026-12-09T13:43:12-05:00"
+   }
+  },
+  {
+   "id": "123",
+   "platform": "tiktok",
+   "offered": "2026-12-09T13:43:12-05:00",
+   "result": {
+    "post_id": "6b19a14408e9220ac46c5ed0",
+    "status": "scheduled",
+    "at": "2026-12-09T13:43:18-05:00"
+   }
+  },
+  {
+   "id": "114",
+   "platform": "youtube",
+   "offered": "2026-12-09T13:43:18-05:00",
+   "result": {
+    "post_id": "6b19a153a251511eabc0ee19",
+    "status": "scheduled",
+    "at": "2026-12-09T13:43:33-05:00"
+   }
+  },
+  {
+   "id": "115",
+   "platform": "youtube",
+   "offered": "2026-12-09T13:43:33-05:00",
+   "result": {
+    "post_id": "6b19a15908e9220ac46c619b",
+    "status": "scheduled",
+    "at": "2026-12-09T13:43:40-05:00"
    }
   }
  ]

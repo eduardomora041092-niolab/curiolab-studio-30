@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-09T07:21-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-09T13:45-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 237
-- **PRODUCED**: 15
-- **PUBLISHED**: 108
+- **PRODUCED**: 13
+- **PUBLISHED**: 110
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -126,8 +126,8 @@ Actualizado: 2026-12-09T07:21-05:00 (America/New_York) · Costo real: US$0
 | 106 | 2026-12-05 | ¿Cómo seca un secador de manos? | PUBLISHED | https://www.youtube.com/shorts/3So2fcHX_w0 | https://tiktok.com/@curiolabstudio30/video/7715819697094151438 | PASS 27.367 s -15.5 LUFS |
 | 107 | 2026-12-05 | ¿Cómo levanta tierra una excavadora? | PUBLISHED | https://www.youtube.com/shorts/8cEX95MY4ZM | https://tiktok.com/@curiolabstudio30/video/7715881949960604959 | PASS 28.1 s -15.5 LUFS |
 | 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PUBLISHED | https://www.youtube.com/shorts/ICxYoN2Cnuk | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
-| 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716190698986376462 | PASS 25.6 s -15.6 LUFS |
-| 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
+| 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PUBLISHED | https://www.youtube.com/shorts/jLqspBLtERw | https://tiktok.com/@curiolabstudio30/video/7716190698986376462 | PASS 25.6 s -15.6 LUFS |
+| 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PUBLISHED | https://www.youtube.com/shorts/J84WGHnSFlw | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716562145571360031 | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716624344352378126 | PASS 27.3 s -15.8 LUFS |
@@ -135,8 +135,8 @@ Actualizado: 2026-12-09T07:21-05:00 (America/New_York) · Costo real: US$0
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716933250404420877 | PASS 25.9 s -15.7 LUFS |
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716995414515371277 | PASS 25.8 s -15.7 LUFS |
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
-| 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | — | PASS 25.867 s -15.8 LUFS |
-| 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | — | PASS 25.167 s -15.7 LUFS |
+| 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
+| 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | — | PASS 26.233 s -15.9 LUFS |
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
@@ -252,8 +252,8 @@ Actualizado: 2026-12-09T07:21-05:00 (America/New_York) · Costo real: US$0
 - 106 · 2026-12-05 · Mecanismo · ¿Cómo seca un secador de manos? · PUBLISHED
 - 107 · 2026-12-05 · Mecanismo · ¿Cómo levanta tierra una excavadora? · PUBLISHED
 - 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PUBLISHED
-- 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PRODUCED
-- 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PRODUCED
+- 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PUBLISHED
+- 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PUBLISHED
 - 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PRODUCED
 - 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PRODUCED
 - 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PRODUCED

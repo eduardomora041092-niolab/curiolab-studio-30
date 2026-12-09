@@ -1737,3 +1737,21 @@ timestamp_local,level,message
 2026-12-09T07:18:40-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-09T07:21:15-05:00,INFO,"en espera por capacidad: 122 tiktok (cola de Buffer llena), 123 tiktok (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
 2026-12-09T07:21:15-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 12"
+2026-12-09T13:42:16-05:00,INFO,conciliado 109 youtube 6b15ace7584d9bf481eaed5b sent https://www.youtube.com/shorts/jLqspBLtERw
+2026-12-09T13:42:16-05:00,INFO,conciliado 110 youtube 6b15acee0b3f568c37ce0918 sent https://www.youtube.com/shorts/J84WGHnSFlw
+2026-12-09T13:42:16-05:00,INFO,conciliado 118 tiktok 6b1850185c20a29e3c597609 sent https://tiktok.com/@curiolabstudio30/video/7717304442005048589
+2026-12-09T13:42:16-05:00,INFO,conciliado 119 tiktok 6b18501d7c0d254cb12279a0 sent https://tiktok.com/@curiolabstudio30/video/7717366779911212301
+2026-12-09T13:42:16-05:00,INFO,"en espera por capacidad: 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T13:42:16-05:00,INFO,"etapa reconcile: PASS ocupados 5/10, crear 4, en espera 8"
+2026-12-09T13:42:21-05:00,WARN,etapa metrics: PENDING 4 capturas pendientes
+2026-12-09T13:42:30-05:00,INFO,metrics appended for 4 posts
+2026-12-09T13:42:30-05:00,INFO,etapa metrics: PASS 4 posts capturados
+2026-12-09T13:43:06-05:00,INFO,"en espera por capacidad: 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T13:43:06-05:00,INFO,"etapa pre-create: PASS ocupados 5/10, crear 4, en espera 8"
+2026-12-09T13:43:12-05:00,INFO,122 tiktok 6b19a13e9b452ce02f657135 scheduled 
+2026-12-09T13:43:18-05:00,INFO,123 tiktok 6b19a14408e9220ac46c5ed0 scheduled 
+2026-12-09T13:43:33-05:00,INFO,114 youtube 6b19a153a251511eabc0ee19 scheduled 
+2026-12-09T13:43:40-05:00,INFO,115 youtube 6b19a15908e9220ac46c619b scheduled 
+2026-12-09T13:43:40-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
+2026-12-09T13:44:55-05:00,INFO,"en espera por capacidad: 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T13:44:55-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 8"
