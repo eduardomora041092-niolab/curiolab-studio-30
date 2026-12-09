@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-08T13:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-08T21:38-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -134,7 +134,7 @@ Actualizado: 2026-12-08T13:47-05:00 (America/New_York) · Costo real: US$0
 | 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716933250404420877 | PASS 25.9 s -15.7 LUFS |
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716995414515371277 | PASS 25.8 s -15.7 LUFS |
-| 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | — | PASS 26.167 s -15.7 LUFS |
+| 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | — | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | — | PASS 25.167 s -15.7 LUFS |
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | — | PASS 26.233 s -15.9 LUFS |

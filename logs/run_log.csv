@@ -1697,3 +1697,15 @@ timestamp_local,level,message
 2026-12-08T13:45:09-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
 2026-12-08T13:47:41-05:00,INFO,"en espera por capacidad: 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena)"
 2026-12-08T13:47:41-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 7"
+2026-12-08T20:21:10-05:00,INFO,conciliado 117 tiktok 6b16fe8dd834a62956e62a6d sent https://tiktok.com/@curiolabstudio30/video/7717072331268525325
+2026-12-08T20:21:10-05:00,INFO,"en espera por capacidad: 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena)"
+2026-12-08T20:21:10-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 6"
+2026-12-08T20:21:13-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-08T20:21:23-05:00,INFO,metrics appended for 2 posts
+2026-12-08T20:21:23-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-08T20:23:52-05:00,INFO,"en espera por capacidad: 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena)"
+2026-12-08T20:23:52-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 6"
+2026-12-08T21:38:33-05:00,ERROR,"create_post 114 youtube falló: create_post rechazado por validación de entrada del conector Buffer: metadata.youtube.type: Invalid option: expected one of ""short""|""regularVideo"" (esquema MCP nuevo; no se creó nada)"
+2026-12-08T21:38:33-05:00,ERROR,"etapa scheduling: FAIL create_post 114 youtube: create_post rechazado por validación de entrada del conector Buffer: metadata.youtube.type: Invalid option: expected one of ""short""|""regularVideo"" (esquema MCP nuevo; no se creó nada)"
+2026-12-08T21:38:36-05:00,ERROR,"etapa confirm: FAIL no se creó ningún post: 114 YouTube rechazado por el esquema nuevo de create_post (falta metadata.youtube.type); plan caducado tras latencias de 1–1,5 h de las herramientas; sin confirmación"
+2026-12-08T21:38:36-05:00,ERROR,Buffer MCP cambió esquemas el 2026-12-08: get_account organizations[].id→organizationId (arreglado en queue_editorial.py) y create_post exige metadata.youtube.type (pendiente: daily.py no lo envía)

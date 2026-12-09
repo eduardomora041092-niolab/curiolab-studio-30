@@ -74,7 +74,7 @@ def load_mcp_dir(d, req=None):
         return None, files, "falta account.json (salida de get_account)"
     except ValueError as e:
         return None, files, f"account.json ilegible: {e}"
-    org = next((o for o in acct.get("organizations") or [] if o.get("id") == D.ORG), None)
+    org = next((o for o in acct.get("organizations") or [] if (o.get("id") or o.get("organizationId")) == D.ORG), None)  # Buffer MCP renamed id→organizationId (2026-12-08)
     if org is None: return None, files, f"account.json no contiene la organización {D.ORG}"
     if not isinstance((org.get("limits") or {}).get("scheduledPosts"), int): return None, files, "account.json sin organizations[].limits.scheduledPosts"
     try:
@@ -271,7 +271,7 @@ def slot_dt(r):
 # ---------------------------------------------------------------- queue (reconcile + capacity + plan)
 def plan_queue(data, st, cal, now):
     orgs = (data.get("account") or {}).get("organizations") or []
-    org = next((o for o in orgs if o.get("id") == D.ORG), orgs[0] if orgs else {})
+    org = next((o for o in orgs if (o.get("id") or o.get("organizationId")) == D.ORG), orgs[0] if orgs else {})
     limit = (org.get("limits") or {}).get("scheduledPosts") or 10
     open_n, recent, errs = nodes(data, "open"), nodes(data, "recent"), nodes(data, "errors")
     posts = {n["id"]: n for n in recent + errs + open_n}
