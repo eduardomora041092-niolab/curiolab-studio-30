@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-08T21:38-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-09T07:21-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 240
-- **PRODUCED**: 12
+- **PLANNED**: 237
+- **PRODUCED**: 15
 - **PUBLISHED**: 108
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -138,6 +138,9 @@ Actualizado: 2026-12-08T21:38-05:00 (America/New_York) · Costo real: US$0
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | — | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | — | PASS 25.167 s -15.7 LUFS |
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | — | PASS 26.233 s -15.9 LUFS |
+| 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
+| 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
+| 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | — | PASS 26.933 s -15.4 LUFS |
 
 ## Calendario completo
 
@@ -261,9 +264,9 @@ Actualizado: 2026-12-08T21:38-05:00 (America/New_York) · Costo real: US$0
 - 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PRODUCED
 - 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PRODUCED
 - 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PRODUCED
-- 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PLANNED
-- 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PLANNED
-- 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PLANNED
+- 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PRODUCED
+- 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PRODUCED
+- 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PRODUCED
 - 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PLANNED
 - 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PLANNED
 - 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PLANNED

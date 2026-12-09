@@ -1,0 +1,10 @@
+# 122 — revisión visual
+Escena 1 en acción desde 0 s: sí (fotograma 0,0 s del MP4 final: los pies ya bajan sobre la báscula y la pantalla arranca en 0.0 y sube).
+Gancho situado: sí («¿Cómo sabe la báscula tu peso apenas te subes?», 9 palabras; situación cotidiana de subirse a la báscula, no empieza por los comienzos definitorios). Regla vigente desde 121: situada.
+Skills: yt-script (CURIOLAB.md) — gancho por criterios del RUNBOOK (¿…?, 9 palabras, situado, mostrable desde 0 s); 0–3 s pies subiendo y número que sube; 3–5 s corte a la celda de carga resaltada; sin hookscore.py.
+(a) imágenes = frases (pies sobre la báscula con número; tapa y celda de carga resaltada «CELDA DE CARGA»; flecha PESO y viga que se dobla «SE DOBLA UN POQUITO»; rejilla en zigzag ampliada «REJILLA EN ZIGZAG»; rejilla que se estira con flechas y «R» con flecha «CAMBIA LA RESISTENCIA»; señal que va al CHIP y número en pantalla; más peso, más curvatura y número mayor «MÁS PESO, MÁS NÚMERO»; cierre);
+(b) correcto según research.md: deformación ligera del metal, la galga cambia su resistencia, un chip convierte la señal en número; la curvatura está exagerada a propósito y la frase dice «tan poco que no se nota a simple vista»; no se afirman voltajes ni precisión;
+(c) corregido tras la previsualización: la tapa usaba un color con transparencia no válido → contorno; el punto de señal hacia el chip seguía un recorrido raro → sigue el cable; nada en y<260 ni y>1190;
+(d) sin glifos vacíos.
+Reglas: ≤33 s, gancho ≤12 palabras, léxico latino (báscula), voz es-419, R1–R3 congeladas por el experimento pregunta_situada.
+QA: 1.er render 24,9 s → QA FAIL (duration_25_35s, < 25 s; EDITORIAL PASS). Corrección: frases 3 y 6 alargadas («tan poco que no se nota a simple vista», «Un pequeño chip … el número de la pantalla»). 2.º render 27,2 s, gancho y voz es-419 sin cambios, léxico latino, arm_ok (QA PASS, EDITORIAL PASS). Nota: el 1.er intento corrió en paralelo con 121 y su escritura en state.json se pisó, por lo que se repitió en serie antes de detectar el fallo de duración. final_sheet revisado.

@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-08T20:23:52-05:00",
+ "generated": "2026-12-09T07:21:15-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 9,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
-   "sent": 2,
+   "scheduled": 2,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 3,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   }
@@ -26,31 +26,26 @@
   "límite diario de publicación por canal (dailyPostingLimits): ninguna herramienta MCP de Buffer lo expone; si Buffer rechaza un create_post por ese límite, se registra como failed y se detiene solo esa plataforma; YouTube se planifica con youtube_daily.max (2/día)"
  ],
  "reconciled": [],
- "create": [
+ "create": [],
+ "waiting": [
+  {
+   "id": "122",
+   "platform": "tiktok",
+   "dueAt": "2026-12-10T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "123",
+   "platform": "tiktok",
+   "dueAt": "2026-12-10T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
   {
    "id": "114",
    "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
    "dueAt": "2026-12-11T13:00:00-05:00",
-   "text": "¿Por qué un globo frotado se pega al pelo?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-114/CurioLab_114.mp4",
-    "title": "CurioLab_114.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Por qué un globo frotado se pega al pelo?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  }
- ],
- "waiting": [
+   "reason": "cola de Buffer llena"
+  },
   {
    "id": "115",
    "platform": "youtube",
@@ -86,22 +81,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-14T13:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "121",
+   "platform": "youtube",
+   "dueAt": "2026-12-15T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "122",
+   "platform": "youtube",
+   "dueAt": "2026-12-15T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "123",
+   "platform": "youtube",
+   "dueAt": "2026-12-16T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261208T202352_pre-create_a1d745ace496/",
+   "file": "evidence/buffer/20261209T072115_confirm_fe8e8eebb515/",
    "files": {
-    "account.json": "07bafee372207483078939e3698903514516d0659b39708710b6738657086c14",
-    "errors.json": "ed91d650698848d2366c24a89ec7e605af1bfc65d9a86270eb78108bf344d7d9",
-    "open.json": "54026031152c26613a189ab7e81c0f9b8fa7c97f44bf6436995431b77aef381a",
-    "recent.json": "d53ea4b8fc5778d318d866a1b4efa7e2254c95bb66131590a94e1c60b28861f0"
+    "account.json": "ff2a67d177711995e709d1654288f813d7b637cfb97c20ebd6a81c39300d38a7",
+    "errors.json": "d99479641fcafc032ae0183cbc95eea80850a62b377cd8892c19303e743fe7ac",
+    "open.json": "f41e1878ee0990461988f18d31e1006072056aafc140c1434b7ef64396bd82bc",
+    "recent.json": "82fefb4d8a0b3e964fd36d1044f11e01f252138b74c62ea1348c56ea5614000b"
    },
-   "nonce": "a1d745ace496",
-   "nonce_issued": "2026-12-08T20:21:26-05:00",
-   "buffer_time": "2026-12-08T20:21:33-05:00",
+   "nonce": "fe8e8eebb515",
+   "nonce_issued": "2026-12-09T07:18:42-05:00",
+   "buffer_time": "2026-12-09T07:21:09-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -110,22 +123,20 @@
    }
   }
  ],
- "for_create": true,
- "valid_until": "2026-12-08T20:33:52-05:00",
- "offered": [
+ "for_create": false,
+ "valid_until": null,
+ "offered": [],
+ "verified_created": [
   {
-   "id": "114",
-   "platform": "youtube",
-   "offered": "2026-12-08T20:23:52-05:00",
-   "result": {
-    "post_id": "-",
-    "status": "failed",
-    "at": "2026-12-08T21:38:33-05:00",
-    "msg": "create_post rechazado por validación de entrada del conector Buffer: metadata.youtube.type: Invalid option: expected one of \"short\"|\"regularVideo\" (esquema MCP nuevo; no se creó nada)"
-   }
+   "id": "121",
+   "platform": "tiktok",
+   "post_id": "6b19471f485ba4d17f011b76",
+   "channelId": "6ad739bd778b240e2f677654",
+   "status": "scheduled",
+   "dueAt_buffer": "2026-12-10T14:00:00.000Z",
+   "dueAt_plan": "2026-12-10T09:00:00-05:00",
+   "ok": true
   }
  ],
- "stop_platforms": [
-  "youtube"
- ]
+ "pending": []
 }

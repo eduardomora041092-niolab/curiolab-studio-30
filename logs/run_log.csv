@@ -1709,3 +1709,31 @@ timestamp_local,level,message
 2026-12-08T21:38:33-05:00,ERROR,"etapa scheduling: FAIL create_post 114 youtube: create_post rechazado por validación de entrada del conector Buffer: metadata.youtube.type: Invalid option: expected one of ""short""|""regularVideo"" (esquema MCP nuevo; no se creó nada)"
 2026-12-08T21:38:36-05:00,ERROR,"etapa confirm: FAIL no se creó ningún post: 114 YouTube rechazado por el esquema nuevo de create_post (falta metadata.youtube.type); plan caducado tras latencias de 1–1,5 h de las herramientas; sin confirmación"
 2026-12-08T21:38:36-05:00,ERROR,Buffer MCP cambió esquemas el 2026-12-08: get_account organizations[].id→organizationId (arreglado en queue_editorial.py) y create_post exige metadata.youtube.type (pendiente: daily.py no lo envía)
+2026-12-09T06:41:54-05:00,INFO,"en espera por capacidad: 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena)"
+2026-12-09T06:41:54-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 6"
+2026-12-09T06:41:56-05:00,WARN,etapa metrics: PENDING 22 capturas pendientes
+2026-12-09T06:42:20-05:00,INFO,metrics appended for 22 posts
+2026-12-09T06:42:20-05:00,INFO,etapa metrics: PASS 22 posts capturados
+2026-12-09T06:50:34-05:00,ERROR,123 QA all_pass=False
+2026-12-09T06:50:34-05:00,ERROR,etapa production_123: FAIL 23.867 s
+2026-12-09T06:50:41-05:00,ERROR,122 QA all_pass=False
+2026-12-09T06:50:41-05:00,ERROR,etapa production_122: FAIL 24.933 s
+2026-12-09T06:50:48-05:00,INFO,121 QA all_pass=True
+2026-12-09T06:50:48-05:00,INFO,etapa production_121: PASS 26.1 s
+2026-12-09T06:56:13-05:00,ERROR,122 QA all_pass=False
+2026-12-09T06:56:13-05:00,ERROR,etapa production_122: FAIL 24.933 s
+2026-12-09T06:59:15-05:00,ERROR,123 QA all_pass=False
+2026-12-09T06:59:15-05:00,ERROR,etapa production_123: FAIL 23.867 s
+2026-12-09T07:04:05-05:00,INFO,121 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-121/CurioLab_121.mp4
+2026-12-09T07:06:49-05:00,INFO,122 QA all_pass=True
+2026-12-09T07:06:49-05:00,INFO,etapa production_122: PASS 27.2 s
+2026-12-09T07:10:38-05:00,INFO,123 QA all_pass=True
+2026-12-09T07:10:38-05:00,INFO,etapa production_123: PASS 26.933 s
+2026-12-09T07:14:54-05:00,INFO,122 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-122/CurioLab_122.mp4
+2026-12-09T07:15:59-05:00,INFO,123 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-123/CurioLab_123.mp4
+2026-12-09T07:18:34-05:00,INFO,"en espera por capacidad: 122 tiktok (cola de Buffer llena), 123 tiktok (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T07:18:34-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 12"
+2026-12-09T07:18:40-05:00,INFO,121 tiktok 6b19471f485ba4d17f011b76 scheduled 
+2026-12-09T07:18:40-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-09T07:21:15-05:00,INFO,"en espera por capacidad: 122 tiktok (cola de Buffer llena), 123 tiktok (cola de Buffer llena), 114 youtube (cola de Buffer llena), 115 youtube (cola de Buffer llena), 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T07:21:15-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 12"
