@@ -1755,3 +1755,16 @@ timestamp_local,level,message
 2026-12-09T13:43:40-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
 2026-12-09T13:44:55-05:00,INFO,"en espera por capacidad: 116 youtube (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
 2026-12-09T13:44:55-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 8"
+2026-12-09T18:42:03-05:00,INFO,conciliado 120 tiktok 6b18502392559be292917259 sent https://tiktok.com/@curiolabstudio30/video/7717443236675046669
+2026-12-09T18:42:03-05:00,INFO,"en espera por capacidad: 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T18:42:03-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 7"
+2026-12-09T18:42:06-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-09T18:42:12-05:00,INFO,metrics appended for 2 posts
+2026-12-09T18:42:12-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-09T18:44:45-05:00,INFO,"en espera por capacidad: 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T18:44:45-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 7"
+2026-12-09T18:44:55-05:00,INFO,116 youtube 6b19e7f4e63d8e6a1bcc1dd7 scheduled 
+2026-12-09T18:44:55-05:00,WARN,"create-next no incluye metadata.youtube.type; el esquema de create_post lo exige. Se añadió type=short (igual que los Shorts previos) a 116 YouTube; fecha, hora y modo sin cambios."
+2026-12-09T18:44:56-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-09T18:47:28-05:00,INFO,"en espera por capacidad: 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-09T18:47:28-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 7"

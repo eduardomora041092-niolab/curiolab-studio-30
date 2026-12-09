@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-09T13:45-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-09T18:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -137,7 +137,7 @@ Actualizado: 2026-12-09T13:45-05:00 (America/New_York) · Costo real: US$0
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
-| 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | — | PASS 26.233 s -15.9 LUFS |
+| 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | — | PASS 26.933 s -15.4 LUFS |
