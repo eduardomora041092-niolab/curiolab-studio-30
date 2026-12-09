@@ -1,31 +1,5 @@
 {
- "run_id": "f5f457",
- "started": "2026-12-08T18:37:50-05:00",
- "stages": {
-  "reconcile": {
-   "status": "PASS",
-   "msg": "ocupados 8/10, crear 1, en espera 6",
-   "at": "2026-12-08T20:21:10-05:00"
-  },
-  "metrics": {
-   "status": "PASS",
-   "msg": "2 posts capturados",
-   "at": "2026-12-08T20:21:23-05:00"
-  },
-  "pre-create": {
-   "status": "PASS",
-   "msg": "ocupados 8/10, crear 1, en espera 6",
-   "at": "2026-12-08T20:23:52-05:00"
-  },
-  "scheduling": {
-   "status": "FAIL",
-   "msg": "create_post 114 youtube: create_post rechazado por validación de entrada del conector Buffer: metadata.youtube.type: Invalid option: expected one of \"short\"|\"regularVideo\" (esquema MCP nuevo; no se creó nada)",
-   "at": "2026-12-08T21:38:33-05:00"
-  },
-  "confirm": {
-   "status": "FAIL",
-   "msg": "no se creó ningún post: 114 YouTube rechazado por el esquema nuevo de create_post (falta metadata.youtube.type); plan caducado tras latencias de 1–1,5 h de las herramientas; sin confirmación",
-   "at": "2026-12-08T21:38:36-05:00"
-  }
- }
+ "run_id": "08586d",
+ "started": "2026-12-09T06:38:06-05:00",
+ "stages": {}
 }
