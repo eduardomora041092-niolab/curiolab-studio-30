@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-10T13:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-10T18:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -140,7 +140,7 @@ Actualizado: 2026-12-10T13:47-05:00 (America/New_York) · Costo real: US$0
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
-| 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | — | PASS 26.933 s -15.4 LUFS |
+| 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | — | PASS 26.433 s -15.8 LUFS |
 | 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | — | PASS 25.767 s -15.5 LUFS |
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | — | PASS 25.4 s -15.6 LUFS |

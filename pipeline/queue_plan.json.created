@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T13:44:14-05:00",
+ "generated": "2026-12-10T18:45:05-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
+ "occupied": 8,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,77 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "124",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-11T09:00:00-05:00",
-   "text": "¿Cómo acerca la imagen un zoom óptico?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-124/CurioLab_124.mp4",
-    "title": "CurioLab_124.mp4",
-    "thumbnailOffset": 2858
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "125",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-11T13:00:00-05:00",
-   "text": "¿Cómo se sostiene un avión en el aire?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-125/CurioLab_125.mp4",
-    "title": "CurioLab_125.mp4",
-    "thumbnailOffset": 2453
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "126",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-11T18:00:00-05:00",
-   "text": "¿Cómo se forman las estalactitas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-126/CurioLab_126.mp4",
-    "title": "CurioLab_126.mp4",
-    "thumbnailOffset": 2687
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "117",
+   "id": "118",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-13T09:00:00-05:00",
-   "text": "¿Cómo late el corazón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-13T13:00:00-05:00",
+   "text": "¿Cómo se mueven los limpiaparabrisas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-117/CurioLab_117.mp4",
-    "title": "CurioLab_117.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-118/CurioLab_118.mp4",
+    "title": "CurioLab_118.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo late el corazón?",
+     "title": "¿Cómo se mueven los limpiaparabrisas?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -108,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "118",
-   "platform": "youtube",
-   "dueAt": "2026-12-13T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "119",
    "platform": "youtube",
@@ -167,16 +104,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261210T134414_pre-create_df42c69d8e2d/",
+   "file": "evidence/buffer/20261210T184505_pre-create_fe500e0c1cf4/",
    "files": {
-    "account.json": "88183128f80377481b1bb0ed57c785c6089a087b1cc39bdd96718f061f4507bb",
-    "errors.json": "5a1ae38327a7faed11ec6c071a30ad9fe726333ec78ede4741e298e2eaaa1c0a",
-    "open.json": "3b560114aaf549397fc885cb7bc3f7ce273761bafcc549df704df2535e0681f5",
-    "recent.json": "66fb439f23cc4de303736c8d3bed989ef47a9e2f8f60f23e9a706d5322c4d270"
+    "account.json": "a88eaa018f7035fce331742f2cb3775c47df3a204eb4737e467b2015533e0195",
+    "errors.json": "d1305a9b2ac22189236991134902cd4fa682a3e63196f9cabdd9b76c8339d725",
+    "open.json": "0a339d052b6c519e5d4593089d82fed166e27e7bc277179a4c1eaad61f874001",
+    "recent.json": "49e8eb4f824b5b4e6a46d019586030769c6a8297753624ef1ffc13ba8339a235"
    },
-   "nonce": "df42c69d8e2d",
-   "nonce_issued": "2026-12-10T13:42:20-05:00",
-   "buffer_time": "2026-12-10T13:44:08-05:00",
+   "nonce": "fe500e0c1cf4",
+   "nonce_issued": "2026-12-10T18:42:39-05:00",
+   "buffer_time": "2026-12-10T18:42:44-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -186,46 +123,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-10T13:54:14-05:00",
+ "valid_until": "2026-12-10T18:55:05-05:00",
  "offered": [
   {
-   "id": "124",
-   "platform": "tiktok",
-   "offered": "2026-12-10T13:44:15-05:00",
-   "result": {
-    "post_id": "6b1af304200229e2e5b2c332",
-    "status": "scheduled",
-    "at": "2026-12-10T13:44:21-05:00"
-   }
-  },
-  {
-   "id": "125",
-   "platform": "tiktok",
-   "offered": "2026-12-10T13:44:21-05:00",
-   "result": {
-    "post_id": "6b1af309200229e2e5b2c33d",
-    "status": "scheduled",
-    "at": "2026-12-10T13:44:27-05:00"
-   }
-  },
-  {
-   "id": "126",
-   "platform": "tiktok",
-   "offered": "2026-12-10T13:44:27-05:00",
-   "result": {
-    "post_id": "6b1af30fb77b51842b131ede",
-    "status": "scheduled",
-    "at": "2026-12-10T13:44:32-05:00"
-   }
-  },
-  {
-   "id": "117",
+   "id": "118",
    "platform": "youtube",
-   "offered": "2026-12-10T13:44:33-05:00",
+   "offered": "2026-12-10T18:45:07-05:00",
    "result": {
-    "post_id": "6b1af31b7542fe63e3b88d11",
+    "post_id": "6b1b398f573182298184e3c5",
     "status": "scheduled",
-    "at": "2026-12-10T13:44:45-05:00"
+    "at": "2026-12-10T18:45:22-05:00"
    }
   }
  ]

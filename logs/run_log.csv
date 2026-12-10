@@ -1809,3 +1809,16 @@ timestamp_local,level,message
 2026-12-10T13:47:15-05:00,INFO,"en espera por capacidad: 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
 2026-12-10T13:47:15-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 9"
 2026-12-10T13:47:20-05:00,WARN,"evidence/buffer/20261210T134212_reconcile_0bd29fbb8340 es copia del mismo snapshot reconcile (queue se ejecutó dos veces sobre la misma carpeta, solo lectura); create_post YT 117: el plan no traía metadata.youtube.type y el conector lo exige; se añadió type=short (igual que todos los Shorts previos), sin cambiar fecha ni modo"
+2026-12-10T18:42:16-05:00,INFO,conciliado 123 tiktok 6b19a14408e9220ac46c5ed0 sent https://tiktok.com/@curiolabstudio30/video/7717814530411220237
+2026-12-10T18:42:16-05:00,INFO,"en espera por capacidad: 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T18:42:16-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 8"
+2026-12-10T18:42:18-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-10T18:42:24-05:00,INFO,metrics appended for 2 posts
+2026-12-10T18:42:24-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-10T18:45:05-05:00,INFO,"en espera por capacidad: 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T18:45:05-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 8"
+2026-12-10T18:45:22-05:00,INFO,118 youtube 6b1b398f573182298184e3c5 scheduled 
+2026-12-10T18:45:22-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-10T18:45:22-05:00,WARN,"create_post YT 118: el plan no traía metadata.youtube.type y el conector lo exige (primer intento rechazado por validación, nada creado); se añadió type=short como en la ejecución de 13:37, sin cambiar fecha ni modo"
+2026-12-10T18:47:52-05:00,INFO,"en espera por capacidad: 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T18:47:52-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 8"

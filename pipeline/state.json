@@ -12041,6 +12041,12 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7717304442005048589",
      "recorded": "2026-12-09T13:42:16-05:00"
+    },
+    "youtube": {
+     "post_id": "6b1b398f573182298184e3c5",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-10T18:45:22-05:00"
     }
    },
    "qa": {
@@ -12859,9 +12865,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b19a14408e9220ac46c5ed0",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-09T13:43:18-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7717814530411220237",
+     "recorded": "2026-12-10T18:42:16-05:00"
     }
    },
    "qa": {
