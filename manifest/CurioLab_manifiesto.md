@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-09T18:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-10T07:07-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 237
-- **PRODUCED**: 13
+- **PLANNED**: 234
+- **PRODUCED**: 16
 - **PUBLISHED**: 110
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -141,6 +141,9 @@ Actualizado: 2026-12-09T18:47-05:00 (America/New_York) · Costo real: US$0
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | — | PASS 26.933 s -15.4 LUFS |
+| 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | — | PASS 26.433 s -15.8 LUFS |
+| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | — | PASS 25.767 s -15.5 LUFS |
+| 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | — | PASS 25.4 s -15.6 LUFS |
 
 ## Calendario completo
 
@@ -267,9 +270,9 @@ Actualizado: 2026-12-09T18:47-05:00 (America/New_York) · Costo real: US$0
 - 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PRODUCED
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PRODUCED
 - 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PRODUCED
-- 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PLANNED
-- 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PLANNED
-- 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PLANNED
+- 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PRODUCED
+- 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PRODUCED
+- 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PRODUCED
 - 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PLANNED
 - 128 · 2026-12-12 · Mecanismo · ¿Cómo avanza un carrito de juguete a fricción? · PLANNED
 - 129 · 2026-12-12 · Ciencia · ¿Por qué flotan los astronautas? · PLANNED

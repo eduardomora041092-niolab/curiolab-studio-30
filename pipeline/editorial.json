@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-09T18:42:12-05:00",
+ "updated": "2026-12-10T06:42:37-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
   "caption_cta": false,
   "weak_category": null,
-  "applies_from": "046"
+  "applies_from": "046",
+  "hook_type": "situada"
  },
  "reasons": [
-  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 115 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
-  "R2: 11 comentarios en 221 publicaciones medidas → pregunta en el texto: no",
+  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 116 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
+  "R2: 11 comentarios en 223 publicaciones medidas → pregunta en el texto: no",
   "R3: visionado medio TikTok Mecanismo 9.1 s, Ciencia 9.1 s → categoría débil: ninguna"
  ],
  "evaluation": {
@@ -1215,7 +1216,7 @@
    "slot": 3,
    "duration_s": 26.267,
    "tt_views": 249.0,
-   "yt_views": 1238.0,
+   "yt_views": 1239.0,
    "tt_avg_watch_s": 11.14,
    "tt_retention": 0.424,
    "comments": 0.0,
@@ -1227,7 +1228,7 @@
    "slot": 1,
    "duration_s": 27.433,
    "tt_views": 177.0,
-   "yt_views": 1165.0,
+   "yt_views": 1171.0,
    "tt_avg_watch_s": 9.33,
    "tt_retention": 0.34,
    "comments": 0.0,
@@ -1239,7 +1240,7 @@
    "slot": 2,
    "duration_s": 28.9,
    "tt_views": 132.0,
-   "yt_views": 1029.0,
+   "yt_views": 1030.0,
    "tt_avg_watch_s": 7.63,
    "tt_retention": 0.264,
    "comments": 0.0,
@@ -1251,7 +1252,7 @@
    "slot": 3,
    "duration_s": 28.6,
    "tt_views": 192.0,
-   "yt_views": 1205.0,
+   "yt_views": 1207.0,
    "tt_avg_watch_s": 9.66,
    "tt_retention": 0.338,
    "comments": 0.0,
@@ -1262,10 +1263,10 @@
    "categoria": "Mecanismo",
    "slot": 1,
    "duration_s": 27.367,
-   "tt_views": 260.0,
-   "yt_views": 859.0,
-   "tt_avg_watch_s": 8.89,
-   "tt_retention": 0.325,
+   "tt_views": 272.0,
+   "yt_views": 995.0,
+   "tt_avg_watch_s": 9.02,
+   "tt_retention": 0.33,
    "comments": 0.0,
    "comment_metrics": 2
   },
@@ -1275,7 +1276,7 @@
    "slot": 2,
    "duration_s": 28.1,
    "tt_views": 181.0,
-   "yt_views": 355.0,
+   "yt_views": 607.0,
    "tt_avg_watch_s": 8.77,
    "tt_retention": 0.312,
    "comments": 0.0,
@@ -1286,10 +1287,10 @@
    "categoria": "Ciencia",
    "slot": 3,
    "duration_s": 27.633,
-   "tt_views": 245.0,
-   "yt_views": 973.0,
-   "tt_avg_watch_s": 11.0,
-   "tt_retention": 0.398,
+   "tt_views": 247.0,
+   "yt_views": 987.0,
+   "tt_avg_watch_s": 10.93,
+   "tt_retention": 0.396,
    "comments": 0.0,
    "comment_metrics": 2
   },
@@ -1299,11 +1300,11 @@
    "slot": 1,
    "duration_s": 25.6,
    "tt_views": 193.0,
-   "yt_views": null,
-   "tt_avg_watch_s": 8.61,
-   "tt_retention": 0.336,
+   "yt_views": 928.0,
+   "tt_avg_watch_s": 8.58,
+   "tt_retention": 0.335,
    "comments": 0.0,
-   "comment_metrics": 1
+   "comment_metrics": 2
   },
   {
    "id": "110",
@@ -1324,8 +1325,8 @@
    "duration_s": 25.333,
    "tt_views": 188.0,
    "yt_views": null,
-   "tt_avg_watch_s": 9.76,
-   "tt_retention": 0.385,
+   "tt_avg_watch_s": 9.72,
+   "tt_retention": 0.384,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1346,10 +1347,10 @@
    "categoria": "Mecanismo",
    "slot": 2,
    "duration_s": 27.3,
-   "tt_views": 139.0,
+   "tt_views": 140.0,
    "yt_views": null,
-   "tt_avg_watch_s": 7.44,
-   "tt_retention": 0.273,
+   "tt_avg_watch_s": 7.5,
+   "tt_retention": 0.275,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1358,9 +1359,9 @@
    "categoria": "Ciencia",
    "slot": 3,
    "duration_s": 27.3,
-   "tt_views": 142.0,
+   "tt_views": 143.0,
    "yt_views": null,
-   "tt_avg_watch_s": 7.72,
+   "tt_avg_watch_s": 7.73,
    "tt_retention": 0.283,
    "comments": 0.0,
    "comment_metrics": 1
@@ -1370,9 +1371,9 @@
    "categoria": "Mecanismo",
    "slot": 1,
    "duration_s": 25.9,
-   "tt_views": 136.0,
+   "tt_views": 137.0,
    "yt_views": null,
-   "tt_avg_watch_s": 7.26,
+   "tt_avg_watch_s": 7.24,
    "tt_retention": 0.28,
    "comments": 0.0,
    "comment_metrics": 1
@@ -1382,10 +1383,10 @@
    "categoria": "Mecanismo",
    "slot": 2,
    "duration_s": 25.8,
-   "tt_views": 153.0,
+   "tt_views": 196.0,
    "yt_views": null,
-   "tt_avg_watch_s": 8.69,
-   "tt_retention": 0.337,
+   "tt_avg_watch_s": 8.81,
+   "tt_retention": 0.341,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1394,10 +1395,22 @@
    "categoria": "Ciencia",
    "slot": 3,
    "duration_s": 26.167,
-   "tt_views": 151.0,
+   "tt_views": 173.0,
    "yt_views": null,
-   "tt_avg_watch_s": 7.63,
-   "tt_retention": 0.292,
+   "tt_avg_watch_s": 7.88,
+   "tt_retention": 0.301,
+   "comments": 0.0,
+   "comment_metrics": 1
+  },
+  {
+   "id": "118",
+   "categoria": "Mecanismo",
+   "slot": 1,
+   "duration_s": 25.867,
+   "tt_views": 141.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 6.3,
+   "tt_retention": 0.244,
    "comments": 0.0,
    "comment_metrics": 1
   }
@@ -1517,7 +1530,8 @@
   "114",
   "115",
   "116",
-  "117"
+  "117",
+  "118"
  ],
  "experiment": {
   "name": "pregunta_situada",
@@ -1561,7 +1575,65 @@
   "support": "T1 (a ~72 h): los 8 ganchos definitorios rindieron 31 % de proporción media vista en TikTok frente a 34 % del resto de ganchos-pregunta, y 804 frente a ~1.000 vistas en YouTube. Débil: n=8, solo vistas en YouTube, y los 5 peores de YouTube (047, 063, 067, 069, 073) NO eran definitorios.",
   "status": "HIPÓTESIS",
   "decide_with": "python3 pipeline/daily.py compare-arms 72h",
-  "decision": null
+  "decision": {
+   "decided_at": "2026-12-10T06:42:59-05:00",
+   "result": "sin diferencia",
+   "compare_arms_72h": {
+    "band": "72h",
+    "arms": {
+     "A": {
+      "ids": [
+       "094",
+       "096",
+       "098",
+       "100",
+       "102",
+       "104",
+       "106",
+       "108",
+       "110",
+       "112",
+       "114",
+       "116",
+       "118",
+       "120"
+      ],
+      "n_tt": 10,
+      "n_yt": 6,
+      "tt_prop_media_vista_mediana": 0.342,
+      "yt_vistas_mediana": 1181.5
+     },
+     "B": {
+      "ids": [
+       "091",
+       "092",
+       "093",
+       "095",
+       "097",
+       "099",
+       "101",
+       "103",
+       "105",
+       "107",
+       "109",
+       "111",
+       "113",
+       "115",
+       "117",
+       "119"
+      ],
+      "n_tt": 12,
+      "n_yt": 9,
+      "tt_prop_media_vista_mediana": 0.347,
+      "yt_vistas_mediana": 1165.0
+     }
+    },
+    "missing": "YouTube: decidió ver y porcentaje medio visto requieren export de YouTube Studio",
+    "decision": "sin diferencia"
+   },
+   "hook_type_set": "situada",
+   "status": "HIPÓTESIS no confirmada: B - A = +0.5 pp en TikTok (umbral +2 pp); YouTube vistas B 1165 vs A 1182. Faltan 'decidió ver' y 'porcentaje medio visto' de YouTube (sin fuente de YouTube Studio)."
+  }
  },
  "rules_before": {
   "target_max_s": 28.0,

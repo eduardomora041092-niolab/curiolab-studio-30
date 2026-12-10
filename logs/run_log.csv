@@ -1768,3 +1768,23 @@ timestamp_local,level,message
 2026-12-09T18:44:56-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-09T18:47:28-05:00,INFO,"en espera por capacidad: 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
 2026-12-09T18:47:28-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 7"
+2026-12-10T06:42:10-05:00,INFO,"en espera por capacidad: 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena)"
+2026-12-10T06:42:10-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 7"
+2026-12-10T06:42:12-05:00,WARN,etapa metrics: PENDING 22 capturas pendientes
+2026-12-10T06:42:36-05:00,INFO,metrics appended for 22 posts
+2026-12-10T06:42:36-05:00,INFO,etapa metrics: PASS 22 posts capturados
+2026-12-10T06:49:42-05:00,INFO,124 QA all_pass=True
+2026-12-10T06:49:42-05:00,INFO,etapa production_124: PASS 26.433 s
+2026-12-10T06:54:45-05:00,INFO,124 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-124/CurioLab_124.mp4
+2026-12-10T06:57:18-05:00,INFO,126 QA all_pass=True
+2026-12-10T06:57:18-05:00,INFO,etapa production_126: PASS 25.4 s
+2026-12-10T06:57:19-05:00,INFO,125 QA all_pass=True
+2026-12-10T06:57:19-05:00,INFO,etapa production_125: PASS 25.767 s
+2026-12-10T07:01:04-05:00,INFO,125 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-125/CurioLab_125.mp4
+2026-12-10T07:02:09-05:00,INFO,126 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-126/CurioLab_126.mp4
+2026-12-10T07:04:47-05:00,INFO,"en espera por capacidad: 124 tiktok (cola de Buffer llena), 125 tiktok (cola de Buffer llena), 126 tiktok (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T07:04:47-05:00,INFO,"etapa pre-create: PASS ocupados 9/10, crear 0, en espera 13"
+2026-12-10T07:04:47-05:00,INFO,etapa scheduling: PASS 0 creados y registrados de 0 autorizados
+2026-12-10T07:07:42-05:00,INFO,"en espera por capacidad: 124 tiktok (cola de Buffer llena), 125 tiktok (cola de Buffer llena), 126 tiktok (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T07:07:42-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 13"
+2026-12-10T07:07:42-05:00,INFO,etapa weekly: SKIP weekly --check DONE 2026-11-30
