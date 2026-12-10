@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10T07:07-05:00",
+ "actualizado": "2026-12-10T13:47-05:00",
  "estados": {
-  "PUBLISHED": 110,
-  "PRODUCED": 16,
+  "PUBLISHED": 112,
+  "PRODUCED": 14,
   "PLANNED": 234
  },
  "costo_real_usd": 0,
@@ -11226,7 +11226,7 @@
    "fecha": "2026-12-06",
    "titulo": "¿Por qué se cierra la mimosa al tocarla?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b145ba1b4760ec00e0630e9",
@@ -11236,9 +11236,9 @@
     },
     "youtube": {
      "post_id": "6b16fe9bd834a62956e62ce6",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-07T13:44:45-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/Au8Pd3bee-k",
+     "recorded": "2026-12-10T13:41:56-05:00"
     }
    },
    "qa": {
@@ -11389,7 +11389,7 @@
    "fecha": "2026-12-07",
    "titulo": "¿Cómo genera electricidad un aerogenerador?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b15acd2584d9bf481eae468",
@@ -11399,9 +11399,9 @@
     },
     "youtube": {
      "post_id": "6b17450d445a8fbaced8c527",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-07T18:45:19-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/ZtA5cQu9aAY",
+     "recorded": "2026-12-10T13:41:56-05:00"
     }
    },
    "qa": {
@@ -12233,6 +12233,12 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7717072331268525325",
      "recorded": "2026-12-08T20:21:09-05:00"
+    },
+    "youtube": {
+     "post_id": "6b1af31b7542fe63e3b88d11",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-10T13:44:45-05:00"
     }
    },
    "qa": {
@@ -12891,9 +12897,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b19471f485ba4d17f011b76",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-09T07:18:40-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7717675700890684686",
+     "recorded": "2026-12-10T13:41:56-05:00"
     }
    },
    "qa": {
@@ -13060,9 +13066,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b19a13e9b452ce02f657135",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-09T13:43:12-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7717737618724752654",
+     "recorded": "2026-12-10T13:41:56-05:00"
     }
    },
    "qa": {
@@ -13395,7 +13401,14 @@
    "titulo": "¿Cómo acerca la imagen un zoom óptico?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1af304200229e2e5b2c332",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-10T13:44:21-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 26.433,
@@ -13552,14 +13565,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-124/CurioLab_124.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 26433
   },
   "125": {
    "fecha": "2026-12-11",
    "titulo": "¿Cómo se sostiene un avión en el aire?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1af309200229e2e5b2c33d",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-10T13:44:27-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 25.767,
@@ -13716,14 +13737,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-125/CurioLab_125.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 25767
   },
   "126": {
    "fecha": "2026-12-11",
    "titulo": "¿Cómo se forman las estalactitas?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1af30fb77b51842b131ede",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-10T13:44:32-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 25.4,
@@ -13880,7 +13909,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-126/CurioLab_126.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 25400
   },
   "127": {
    "fecha": "2026-12-12",

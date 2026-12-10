@@ -1788,3 +1788,24 @@ timestamp_local,level,message
 2026-12-10T07:07:42-05:00,INFO,"en espera por capacidad: 124 tiktok (cola de Buffer llena), 125 tiktok (cola de Buffer llena), 126 tiktok (cola de Buffer llena), 117 youtube (cola de Buffer llena), 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
 2026-12-10T07:07:42-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 13"
 2026-12-10T07:07:42-05:00,INFO,etapa weekly: SKIP weekly --check DONE 2026-11-30
+2026-12-10T13:41:57-05:00,INFO,conciliado 111 youtube 6b16fe9bd834a62956e62ce6 sent https://www.youtube.com/shorts/Au8Pd3bee-k
+2026-12-10T13:41:57-05:00,INFO,conciliado 112 youtube 6b17450d445a8fbaced8c527 sent https://www.youtube.com/shorts/ZtA5cQu9aAY
+2026-12-10T13:41:57-05:00,INFO,conciliado 121 tiktok 6b19471f485ba4d17f011b76 sent https://tiktok.com/@curiolabstudio30/video/7717675700890684686
+2026-12-10T13:41:57-05:00,INFO,conciliado 122 tiktok 6b19a13e9b452ce02f657135 sent https://tiktok.com/@curiolabstudio30/video/7717737618724752654
+2026-12-10T13:41:57-05:00,INFO,"en espera por capacidad: 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T13:41:57-05:00,INFO,"etapa reconcile: PASS ocupados 5/10, crear 4, en espera 9"
+2026-12-10T13:41:57-05:00,WARN,etapa metrics: PENDING 4 capturas pendientes
+2026-12-10T13:42:06-05:00,INFO,metrics appended for 4 posts
+2026-12-10T13:42:06-05:00,INFO,etapa metrics: PASS 4 posts capturados
+2026-12-10T13:42:12-05:00,INFO,"en espera por capacidad: 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T13:42:12-05:00,INFO,"etapa reconcile: PASS ocupados 5/10, crear 4, en espera 9"
+2026-12-10T13:44:15-05:00,INFO,"en espera por capacidad: 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T13:44:15-05:00,INFO,"etapa pre-create: PASS ocupados 5/10, crear 4, en espera 9"
+2026-12-10T13:44:21-05:00,INFO,124 tiktok 6b1af304200229e2e5b2c332 scheduled 
+2026-12-10T13:44:27-05:00,INFO,125 tiktok 6b1af309200229e2e5b2c33d scheduled 
+2026-12-10T13:44:32-05:00,INFO,126 tiktok 6b1af30fb77b51842b131ede scheduled 
+2026-12-10T13:44:45-05:00,INFO,117 youtube 6b1af31b7542fe63e3b88d11 scheduled 
+2026-12-10T13:44:45-05:00,INFO,etapa scheduling: PASS 4 creados y registrados de 4 autorizados
+2026-12-10T13:47:15-05:00,INFO,"en espera por capacidad: 118 youtube (cola de Buffer llena), 119 youtube (cola de Buffer llena), 120 youtube (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena)"
+2026-12-10T13:47:15-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 9"
+2026-12-10T13:47:20-05:00,WARN,"evidence/buffer/20261210T134212_reconcile_0bd29fbb8340 es copia del mismo snapshot reconcile (queue se ejecutó dos veces sobre la misma carpeta, solo lectura); create_post YT 117: el plan no traía metadata.youtube.type y el conector lo exige; se añadió type=short (igual que todos los Shorts previos), sin cambiar fecha ni modo"

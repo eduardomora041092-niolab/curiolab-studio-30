@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-10T07:07-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-10T13:47-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 234
-- **PRODUCED**: 16
-- **PUBLISHED**: 110
+- **PRODUCED**: 14
+- **PUBLISHED**: 112
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -128,8 +128,8 @@ Actualizado: 2026-12-10T07:07-05:00 (America/New_York) · Costo real: US$0
 | 108 | 2026-12-05 | ¿Por qué se corta la leche con limón? | PUBLISHED | https://www.youtube.com/shorts/ICxYoN2Cnuk | https://tiktok.com/@curiolabstudio30/video/7715958930312121614 | PASS 27.633 s -15.8 LUFS |
 | 109 | 2026-12-06 | ¿Cómo se cierra un seguro de gancho? | PUBLISHED | https://www.youtube.com/shorts/jLqspBLtERw | https://tiktok.com/@curiolabstudio30/video/7716190698986376462 | PASS 25.6 s -15.6 LUFS |
 | 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PUBLISHED | https://www.youtube.com/shorts/J84WGHnSFlw | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
-| 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
-| 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716562145571360031 | PASS 26.6 s -15.7 LUFS |
+| 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PUBLISHED | https://www.youtube.com/shorts/Au8Pd3bee-k | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
+| 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PUBLISHED | https://www.youtube.com/shorts/ZtA5cQu9aAY | https://tiktok.com/@curiolabstudio30/video/7716562145571360031 | PASS 26.6 s -15.7 LUFS |
 | 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716624344352378126 | PASS 27.3 s -15.8 LUFS |
 | 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716933250404420877 | PASS 25.9 s -15.7 LUFS |
@@ -138,8 +138,8 @@ Actualizado: 2026-12-10T07:07-05:00 (America/New_York) · Costo real: US$0
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
-| 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
-| 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
+| 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
+| 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | — | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | — | PASS 26.433 s -15.8 LUFS |
 | 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | — | PASS 25.767 s -15.5 LUFS |
@@ -257,8 +257,8 @@ Actualizado: 2026-12-10T07:07-05:00 (America/New_York) · Costo real: US$0
 - 108 · 2026-12-05 · Ciencia · ¿Por qué se corta la leche con limón? · PUBLISHED
 - 109 · 2026-12-06 · Mecanismo · ¿Cómo se cierra un seguro de gancho? · PUBLISHED
 - 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PUBLISHED
-- 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PRODUCED
-- 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PRODUCED
+- 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PUBLISHED
+- 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PUBLISHED
 - 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PRODUCED
 - 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PRODUCED
 - 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PRODUCED
