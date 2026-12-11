@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T07:13-05:00",
+ "actualizado": "2026-12-11T13:53-05:00",
  "estados": {
-  "PUBLISHED": 112,
-  "PRODUCED": 17,
+  "PUBLISHED": 114,
+  "PRODUCED": 15,
   "PLANNED": 231
  },
  "costo_real_usd": 0,
@@ -11555,7 +11555,7 @@
    "fecha": "2026-12-07",
    "titulo": "¿Cómo imprime una impresora 3D?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b15acd8d2f760b733953b00",
@@ -11564,10 +11564,10 @@
      "recorded": "2026-12-07T13:42:18-05:00"
     },
     "youtube": {
-     "post_id": "6b185033a80e1f4a25ce0cf1",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-08T13:45:09-05:00"
+     "post_id": "6b1c449f493a6639d48cdf1c",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/7wc6DUR2iBA",
+     "recorded": "2026-12-11T13:47:52-05:00"
     }
    },
    "qa": {
@@ -11721,7 +11721,7 @@
    "fecha": "2026-12-07",
    "titulo": "¿Por qué un globo frotado se pega al pelo?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b15f38968318216fab915d8",
@@ -11731,9 +11731,9 @@
     },
     "youtube": {
      "post_id": "6b19a153a251511eabc0ee19",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-09T13:43:33-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/9FYN7r71fL0",
+     "recorded": "2026-12-11T13:42:12-05:00"
     }
    },
    "qa": {
@@ -12574,6 +12574,12 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7717366779911212301",
      "recorded": "2026-12-09T13:42:16-05:00"
+    },
+    "youtube": {
+     "post_id": "6b1c45fb8f298016c6589611",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-11T13:50:37-05:00"
     }
    },
    "qa": {
@@ -13410,9 +13416,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1af304200229e2e5b2c332",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-10T13:44:21-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718046466685652238",
+     "recorded": "2026-12-11T13:42:12-05:00"
     }
    },
    "qa": {
@@ -13582,9 +13588,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1af309200229e2e5b2c33d",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-10T13:44:27-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718108735889034510",
+     "recorded": "2026-12-11T13:42:12-05:00"
     }
    },
    "qa": {
@@ -13923,7 +13929,14 @@
    "titulo": "¿Cómo lee tu huella el celular?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1c44a7493a6639d48cdf26",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-11T13:44:57-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.767,
@@ -14083,14 +14096,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-127/CurioLab_127.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27767
   },
   "128": {
    "fecha": "2026-12-12",
    "titulo": "¿Cómo avanza un carrito de juguete a fricción?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1c44ada005c256b608a486",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-11T13:45:02-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.5,
@@ -14250,14 +14271,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-128/CurioLab_128.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27500
   },
   "129": {
    "fecha": "2026-12-12",
    "titulo": "¿Por qué flotan los astronautas?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1c44b28f298016c658339f",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-11T13:45:08-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.1,
@@ -14417,7 +14446,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-129/CurioLab_129.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28100
   },
   "130": {
    "fecha": "2026-12-13",

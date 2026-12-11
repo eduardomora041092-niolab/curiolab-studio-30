@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:45:05-05:00",
+ "generated": "2026-12-11T13:50:30-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 8,
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,20 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "118",
+   "id": "119",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-13T13:00:00-05:00",
-   "text": "¿Cómo se mueven los limpiaparabrisas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-14T09:00:00-05:00",
+   "text": "¿Cómo exprime la ropa una lavadora al centrifugar?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-118/CurioLab_118.mp4",
-    "title": "CurioLab_118.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-119/CurioLab_119.mp4",
+    "title": "CurioLab_119.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo se mueven los limpiaparabrisas?",
+     "title": "¿Cómo exprime la ropa una lavadora al centrifugar?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -51,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "119",
-   "platform": "youtube",
-   "dueAt": "2026-12-14T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "120",
    "platform": "youtube",
@@ -98,22 +92,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-17T13:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "127",
+   "platform": "youtube",
+   "dueAt": "2026-12-18T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "128",
+   "platform": "youtube",
+   "dueAt": "2026-12-18T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "129",
+   "platform": "youtube",
+   "dueAt": "2026-12-19T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261210T184505_pre-create_fe500e0c1cf4/",
+   "file": "evidence/buffer/20261211T135030_pre-create_e39f9af25387/",
    "files": {
-    "account.json": "a88eaa018f7035fce331742f2cb3775c47df3a204eb4737e467b2015533e0195",
-    "errors.json": "d1305a9b2ac22189236991134902cd4fa682a3e63196f9cabdd9b76c8339d725",
-    "open.json": "0a339d052b6c519e5d4593089d82fed166e27e7bc277179a4c1eaad61f874001",
-    "recent.json": "49e8eb4f824b5b4e6a46d019586030769c6a8297753624ef1ffc13ba8339a235"
+    "account.json": "866b5d0218ba109b5cdcabcf97e39cce1fe9b7f8063d662d6cd99edce0c22cea",
+    "errors.json": "ef41bfd42499eb9be5defc027154af1e1efe0eb7f45665315123d70690f2beb1",
+    "open.json": "9e42bd143de249e79f22fd23c4c69574a8097c9a19b84d91e5bb0f808e6cc4d5",
+    "recent.json": "a41046b102759fdafe9700c1697450d9a1e9f4d22ab4735012d801eea9909dd9"
    },
-   "nonce": "fe500e0c1cf4",
-   "nonce_issued": "2026-12-10T18:42:39-05:00",
-   "buffer_time": "2026-12-10T18:42:44-05:00",
+   "nonce": "e39f9af25387",
+   "nonce_issued": "2026-12-11T13:47:57-05:00",
+   "buffer_time": "2026-12-11T13:48:03-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -123,16 +135,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-10T18:55:05-05:00",
+ "valid_until": "2026-12-11T14:00:30-05:00",
  "offered": [
   {
-   "id": "118",
+   "id": "119",
    "platform": "youtube",
-   "offered": "2026-12-10T18:45:07-05:00",
+   "offered": "2026-12-11T13:50:31-05:00",
    "result": {
-    "post_id": "6b1b398f573182298184e3c5",
+    "post_id": "6b1c45fb8f298016c6589611",
     "status": "scheduled",
-    "at": "2026-12-10T18:45:22-05:00"
+    "at": "2026-12-11T13:50:37-05:00"
    }
   }
  ]

@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-11T07:13-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-11T13:53-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 231
-- **PRODUCED**: 17
-- **PUBLISHED**: 112
+- **PRODUCED**: 15
+- **PUBLISHED**: 114
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -130,8 +130,8 @@ Actualizado: 2026-12-11T07:13-05:00 (America/New_York) · Costo real: US$0
 | 110 | 2026-12-06 | ¿Cómo se activa solo un rociador contra incendios? | PUBLISHED | https://www.youtube.com/shorts/J84WGHnSFlw | https://tiktok.com/@curiolabstudio30/video/7716252914519411999 | PASS 26.3 s -15.6 LUFS |
 | 111 | 2026-12-06 | ¿Por qué se cierra la mimosa al tocarla? | PUBLISHED | https://www.youtube.com/shorts/Au8Pd3bee-k | https://tiktok.com/@curiolabstudio30/video/7716329968745155854 | PASS 25.333 s -15.9 LUFS |
 | 112 | 2026-12-07 | ¿Cómo genera electricidad un aerogenerador? | PUBLISHED | https://www.youtube.com/shorts/ZtA5cQu9aAY | https://tiktok.com/@curiolabstudio30/video/7716562145571360031 | PASS 26.6 s -15.7 LUFS |
-| 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716624344352378126 | PASS 27.3 s -15.8 LUFS |
-| 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
+| 113 | 2026-12-07 | ¿Cómo imprime una impresora 3D? | PUBLISHED | https://www.youtube.com/shorts/7wc6DUR2iBA | https://tiktok.com/@curiolabstudio30/video/7716624344352378126 | PASS 27.3 s -15.8 LUFS |
+| 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PUBLISHED | https://www.youtube.com/shorts/9FYN7r71fL0 | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716933250404420877 | PASS 25.9 s -15.7 LUFS |
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7716995414515371277 | PASS 25.8 s -15.7 LUFS |
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
@@ -141,8 +141,8 @@ Actualizado: 2026-12-11T07:13-05:00 (America/New_York) · Costo real: US$0
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
-| 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | — | PASS 26.433 s -15.8 LUFS |
-| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | — | PASS 25.767 s -15.5 LUFS |
+| 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
+| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | — | PASS 25.4 s -15.6 LUFS |
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | — | PASS 27.767 s -15.6 LUFS |
 | 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | — | — | PASS 27.5 s -15.8 LUFS |
@@ -262,8 +262,8 @@ Actualizado: 2026-12-11T07:13-05:00 (America/New_York) · Costo real: US$0
 - 110 · 2026-12-06 · Mecanismo · ¿Cómo se activa solo un rociador contra incendios? · PUBLISHED
 - 111 · 2026-12-06 · Ciencia · ¿Por qué se cierra la mimosa al tocarla? · PUBLISHED
 - 112 · 2026-12-07 · Mecanismo · ¿Cómo genera electricidad un aerogenerador? · PUBLISHED
-- 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PRODUCED
-- 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PRODUCED
+- 113 · 2026-12-07 · Mecanismo · ¿Cómo imprime una impresora 3D? · PUBLISHED
+- 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PUBLISHED
 - 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PRODUCED
 - 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PRODUCED
 - 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PRODUCED
