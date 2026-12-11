@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:50:30-05:00",
+ "generated": "2026-12-11T18:45:29-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 8,
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,20 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "119",
+   "id": "120",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-14T09:00:00-05:00",
-   "text": "¿Cómo exprime la ropa una lavadora al centrifugar?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-14T13:00:00-05:00",
+   "text": "¿Por qué se tapan los oídos en un avión?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-119/CurioLab_119.mp4",
-    "title": "CurioLab_119.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-120/CurioLab_120.mp4",
+    "title": "CurioLab_120.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo exprime la ropa una lavadora al centrifugar?",
+     "title": "¿Por qué se tapan los oídos en un avión?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -51,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "120",
-   "platform": "youtube",
-   "dueAt": "2026-12-14T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "121",
    "platform": "youtube",
@@ -116,16 +110,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261211T135030_pre-create_e39f9af25387/",
+   "file": "evidence/buffer/20261211T184529_pre-create_97f8362cbf87/",
    "files": {
-    "account.json": "866b5d0218ba109b5cdcabcf97e39cce1fe9b7f8063d662d6cd99edce0c22cea",
-    "errors.json": "ef41bfd42499eb9be5defc027154af1e1efe0eb7f45665315123d70690f2beb1",
-    "open.json": "9e42bd143de249e79f22fd23c4c69574a8097c9a19b84d91e5bb0f808e6cc4d5",
-    "recent.json": "a41046b102759fdafe9700c1697450d9a1e9f4d22ab4735012d801eea9909dd9"
+    "account.json": "d80b687f5e25965e2c1133b6c8b89631d63a50972d66db7779df0bf21f83999d",
+    "errors.json": "66acf4734e7a5f59ea21c8aedb9ee0063d44b76cc1952221e3b2c749d2d625ad",
+    "open.json": "55a1d2f3218a62ce86af925ea065d6c52d3eb510f310091cbb2b899763be59fb",
+    "recent.json": "957346f0931f7334e8e98e2fec3dfd09ebfdd42b269db74c2ecbcc038f8e3290"
    },
-   "nonce": "e39f9af25387",
-   "nonce_issued": "2026-12-11T13:47:57-05:00",
-   "buffer_time": "2026-12-11T13:48:03-05:00",
+   "nonce": "97f8362cbf87",
+   "nonce_issued": "2026-12-11T18:42:56-05:00",
+   "buffer_time": "2026-12-11T18:45:23-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -135,16 +129,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-11T14:00:30-05:00",
+ "valid_until": "2026-12-11T18:55:29-05:00",
  "offered": [
   {
-   "id": "119",
+   "id": "120",
    "platform": "youtube",
-   "offered": "2026-12-11T13:50:31-05:00",
+   "offered": "2026-12-11T18:45:29-05:00",
    "result": {
-    "post_id": "6b1c45fb8f298016c6589611",
+    "post_id": "6b1c8b26bc9ba00e323782ec",
     "status": "scheduled",
-    "at": "2026-12-11T13:50:37-05:00"
+    "at": "2026-12-11T18:45:45-05:00"
    }
   }
  ]

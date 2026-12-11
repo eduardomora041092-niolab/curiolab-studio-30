@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-11T13:53-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-11T18:48-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -143,7 +143,7 @@ Actualizado: 2026-12-11T13:53-05:00 (America/New_York) · Costo real: US$0
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
 | 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
-| 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | — | PASS 25.4 s -15.6 LUFS |
+| 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718185669029399822 | PASS 25.4 s -15.6 LUFS |
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | — | PASS 27.767 s -15.6 LUFS |
 | 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | — | — | PASS 27.5 s -15.8 LUFS |
 | 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | — | PASS 28.1 s -15.7 LUFS |
