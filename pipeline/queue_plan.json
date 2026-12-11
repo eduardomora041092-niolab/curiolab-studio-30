@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:47:52-05:00",
+ "generated": "2026-12-11T07:13:12-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 9,
@@ -8,16 +8,16 @@
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
-   "sent": 2,
+   "scheduled": 2,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 3,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,6 +28,24 @@
  "reconciled": [],
  "create": [],
  "waiting": [
+  {
+   "id": "127",
+   "platform": "tiktok",
+   "dueAt": "2026-12-12T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "128",
+   "platform": "tiktok",
+   "dueAt": "2026-12-12T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "129",
+   "platform": "tiktok",
+   "dueAt": "2026-12-12T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
   {
    "id": "119",
    "platform": "youtube",
@@ -75,22 +93,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-17T13:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "127",
+   "platform": "youtube",
+   "dueAt": "2026-12-18T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "128",
+   "platform": "youtube",
+   "dueAt": "2026-12-18T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "129",
+   "platform": "youtube",
+   "dueAt": "2026-12-19T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261210T184752_confirm_1f9b8aa19742/",
+   "file": "evidence/buffer/20261211T071312_confirm_a41afad44159/",
    "files": {
-    "account.json": "1f50fb9d4689a17a2e3ff5021ffcaec1586f3cac58c0b60c54bf55e3b679a559",
-    "errors.json": "a7070cbcb7068222ed09c70fd30fa886a8d69e175022e3c3ca0c06e59faaeba1",
-    "open.json": "f9898fbd055091d6fa4102cda0309fe9431b96b88f149c96f098e5bea8f1bdc3",
-    "recent.json": "883c77a333d0c47dbfa1d7a16b13bafefc1dfef2e59bcc8dd685da9e200650fe"
+    "account.json": "7f09b6920ca22c164a91add7f05683ba4c3da60b750fe595533e75283d0db585",
+    "errors.json": "7f10e5f5e8fc3921d87b24559981f192473258bc5db05316a60aae10ff7214be",
+    "open.json": "d1023641aa21d7c12615d77a1f92504b23e19fbfd57533eb561aeee5c9d25543",
+    "recent.json": "4a43c8f983e6cc391aa565a461c63b3066ca63f0806c4c7ada69a4f272e66a86"
    },
-   "nonce": "1f9b8aa19742",
-   "nonce_issued": "2026-12-10T18:45:22-05:00",
-   "buffer_time": "2026-12-10T18:45:27-05:00",
+   "nonce": "a41afad44159",
+   "nonce_issued": "2026-12-11T07:10:38-05:00",
+   "buffer_time": "2026-12-11T07:10:42-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,

@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué un carrito sigue avanzando solo después de empujarlo?",
+  "start": 0.0,
+  "end": 3.179
+ },
+ {
+  "i": 1,
+  "text": "Al empujarlo contra el piso, sus ruedas giran.",
+  "start": 3.429,
+  "end": 6.053
+ },
+ {
+  "i": 2,
+  "text": "Esas ruedas mueven unos engranes escondidos adentro.",
+  "start": 6.303,
+  "end": 9.46
+ },
+ {
+  "i": 3,
+  "text": "Los engranes hacen girar muy rápido una rueda pesada: el volante.",
+  "start": 9.71,
+  "end": 13.379
+ },
+ {
+  "i": 4,
+  "text": "El volante guarda la energía de tu empujón en su giro.",
+  "start": 13.629,
+  "end": 16.573
+ },
+ {
+  "i": 5,
+  "text": "Cuando lo sueltas, el volante sigue girando y mueve las ruedas.",
+  "start": 16.823,
+  "end": 20.194
+ },
+ {
+  "i": 6,
+  "text": "Por eso el carrito avanza solo, hasta que el roce lo frena.",
+  "start": 20.444,
+  "end": 23.601
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 23.851,
+  "end": 26.518
+ }
+]

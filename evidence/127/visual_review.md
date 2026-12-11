@@ -1,0 +1,10 @@
+# 127 — revisión visual
+Escena 1 en acción desde 0 s: sí (fotograma 0,0 s del MP4 final: dedo presionando el sensor con anillos de lectura que se expanden; 0,0 s y 0,5 s difieren; el candado se abre a ~0,9 s).
+Gancho situado: sí («¿Por qué tu celular se desbloquea solo con tu dedo?», 10 palabras). Regla vigente: situada (decisión de pregunta_situada del 2026-12-10: «sin diferencia» → situada, HIPÓTESIS no confirmada).
+Skills: yt-script (CURIOLAB.md) — gancho por criterios del RUNBOOK (¿…?, 10 palabras, situado: desbloquear el celular con el dedo + comportamiento visible, mostrable desde 0 s); 0–3 s dedo sobre el sensor y candado que se abre; 3–5 s corte a la huella con «CRESTAS» y «VALLES»; sin hookscore.py.
+(a) imágenes = frases (celular con dedo en el sensor; huella con crestas y valles señalados; cuadrícula de celdas con el contorno de una cresta más ancho que varias celdas «CELDAS DIMINUTAS»; corte lateral piel/sensor con celdas bajo las crestas en ámbar y barras de señal altas «CRESTA: SEÑAL FUERTE»; mismo corte con «aire» en los valles y barras bajas «VALLE: SEÑAL DÉBIL»; mapa de la huella que se completa fila a fila con línea de lectura «MAPA DE TU HUELLA»; dos mapas iguales «TU DEDO» = «GUARDADA» y candado que se abre «COINCIDE»; cierre);
+(b) correcto según research.md: celdas más pequeñas que una cresta, mayor capacitancia/salida distinta bajo la cresta que bajo el valle (aire), imagen formada leyendo todas las celdas, comparación con la huella registrada; sin cifras de celdas ni de seguridad;
+(c) corregido tras la previsualización: la piel del corte lateral tenía las crestas como picos hacia arriba (parecían valles); ahora las crestas redondeadas tocan el sensor y los valles se levantan; etiquetas «aire» movidas al centro de cada valle; «PIEL» en blanco; nada en y<260 ni y>1190 (el dedo de la escena 1 se recorta en 1190);
+(d) sin glifos vacíos.
+Reglas: ≤33 s, gancho ≤12 palabras, léxico latino (celular), voz es-419.
+QA: 1.er render 27,8 s, gancho 10 palabras, voz es-419, léxico latino, arm_ok (QA PASS, EDITORIAL PASS). final_sheet revisado.
