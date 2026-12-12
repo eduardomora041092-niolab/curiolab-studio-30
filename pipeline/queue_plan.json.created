@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T18:45:29-05:00",
+ "generated": "2026-12-12T13:51:52-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 7,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,20 +28,39 @@
  "reconciled": [],
  "create": [
   {
-   "id": "120",
+   "id": "132",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-13T18:00:00-05:00",
+   "text": "¿Por qué duele la cabeza al comer helado rápido?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-132/CurioLab_132.mp4",
+    "title": "CurioLab_132.mp4",
+    "thumbnailOffset": 2901
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "121",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-14T13:00:00-05:00",
-   "text": "¿Por qué se tapan los oídos en un avión?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-15T09:00:00-05:00",
+   "text": "¿Cómo corta una rasuradora eléctrica?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-120/CurioLab_120.mp4",
-    "title": "CurioLab_120.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-121/CurioLab_121.mp4",
+    "title": "CurioLab_121.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Por qué se tapan los oídos en un avión?",
+     "title": "¿Cómo corta una rasuradora eléctrica?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -51,12 +70,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "121",
-   "platform": "youtube",
-   "dueAt": "2026-12-15T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "122",
    "platform": "youtube",
@@ -104,22 +117,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-19T09:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "130",
+   "platform": "youtube",
+   "dueAt": "2026-12-19T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "131",
+   "platform": "youtube",
+   "dueAt": "2026-12-20T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "132",
+   "platform": "youtube",
+   "dueAt": "2026-12-20T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261211T184529_pre-create_97f8362cbf87/",
+   "file": "evidence/buffer/20261212T135152_pre-create_35b32ea2c4e5/",
    "files": {
-    "account.json": "d80b687f5e25965e2c1133b6c8b89631d63a50972d66db7779df0bf21f83999d",
-    "errors.json": "66acf4734e7a5f59ea21c8aedb9ee0063d44b76cc1952221e3b2c749d2d625ad",
-    "open.json": "55a1d2f3218a62ce86af925ea065d6c52d3eb510f310091cbb2b899763be59fb",
-    "recent.json": "957346f0931f7334e8e98e2fec3dfd09ebfdd42b269db74c2ecbcc038f8e3290"
+    "account.json": "d05459c370f41398f8ff4615f4457774173f32971826bd7420fb431106efecb5",
+    "errors.json": "e18784d7585d26438a8ea80f738930d4a9e982bc10524a58eb624298c81919e0",
+    "open.json": "ffd9ecaf927365ba7ce84c818c1f0139bd24ec233486394217a11a82cd8cd621",
+    "recent.json": "33f59ca83a201433b2beff8d815de81ad1d2015e0293700e3536469beb08f842"
    },
-   "nonce": "97f8362cbf87",
-   "nonce_issued": "2026-12-11T18:42:56-05:00",
-   "buffer_time": "2026-12-11T18:45:23-05:00",
+   "nonce": "35b32ea2c4e5",
+   "nonce_issued": "2026-12-12T13:49:07-05:00",
+   "buffer_time": "2026-12-12T13:49:13-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -129,16 +160,26 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-11T18:55:29-05:00",
+ "valid_until": "2026-12-12T14:01:52-05:00",
  "offered": [
   {
-   "id": "120",
-   "platform": "youtube",
-   "offered": "2026-12-11T18:45:29-05:00",
+   "id": "132",
+   "platform": "tiktok",
+   "offered": "2026-12-12T13:51:52-05:00",
    "result": {
-    "post_id": "6b1c8b26bc9ba00e323782ec",
+    "post_id": "6b1d97cc669944ad5fee4a95",
     "status": "scheduled",
-    "at": "2026-12-11T18:45:45-05:00"
+    "at": "2026-12-12T13:51:58-05:00"
+   }
+  },
+  {
+   "id": "121",
+   "platform": "youtube",
+   "offered": "2026-12-12T13:51:58-05:00",
+   "result": {
+    "post_id": "6b1d97d3f30f22d706e1a193",
+    "status": "scheduled",
+    "at": "2026-12-12T13:52:06-05:00"
    }
   }
  ]
