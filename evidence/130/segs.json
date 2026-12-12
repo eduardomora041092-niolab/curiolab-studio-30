@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿De dónde sale el vapor que echa la plancha al planchar?",
+  "start": 0.0,
+  "end": 2.901
+ },
+ {
+  "i": 1,
+  "text": "La plancha guarda un tanque con agua en su parte de arriba.",
+  "start": 3.151,
+  "end": 6.373
+ },
+ {
+  "i": 2,
+  "text": "Abajo, una resistencia eléctrica calienta mucho la base de metal.",
+  "start": 6.623,
+  "end": 10.271
+ },
+ {
+  "i": 3,
+  "text": "Una pequeña válvula deja caer gotas de agua del tanque.",
+  "start": 10.521,
+  "end": 13.657
+ },
+ {
+  "i": 4,
+  "text": "Las gotas caen en una cámara dentro de la base caliente.",
+  "start": 13.907,
+  "end": 16.979
+ },
+ {
+  "i": 5,
+  "text": "Al tocar el metal caliente, el agua hierve y se vuelve vapor.",
+  "start": 17.229,
+  "end": 20.578
+ },
+ {
+  "i": 6,
+  "text": "Ese vapor sale por los agujeritos de la base hacia la ropa.",
+  "start": 20.828,
+  "end": 24.156
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 24.406,
+  "end": 27.073
+ }
+]

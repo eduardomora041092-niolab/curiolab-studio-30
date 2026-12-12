@@ -1880,3 +1880,22 @@ timestamp_local,level,message
 2026-12-11T18:45:45-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-11T18:48:24-05:00,INFO,"en espera por capacidad: 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena)"
 2026-12-11T18:48:24-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 9"
+2026-12-12T06:42:03-05:00,INFO,"en espera por capacidad: 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena)"
+2026-12-12T06:42:03-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 9"
+2026-12-12T06:42:05-05:00,WARN,etapa metrics: PENDING 21 capturas pendientes
+2026-12-12T06:42:30-05:00,INFO,metrics appended for 21 posts
+2026-12-12T06:42:30-05:00,INFO,etapa metrics: PASS 21 posts capturados
+2026-12-12T06:55:29-05:00,INFO,132 QA all_pass=True
+2026-12-12T06:55:29-05:00,INFO,etapa production_132: PASS 26.1 s
+2026-12-12T06:55:54-05:00,INFO,130 QA all_pass=True
+2026-12-12T06:55:54-05:00,INFO,etapa production_130: PASS 28.067 s
+2026-12-12T06:55:58-05:00,INFO,131 QA all_pass=True
+2026-12-12T06:55:58-05:00,INFO,etapa production_131: PASS 29.0 s
+2026-12-12T06:57:39-05:00,INFO,130 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-130/CurioLab_130.mp4
+2026-12-12T06:58:45-05:00,INFO,131 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-131/CurioLab_131.mp4
+2026-12-12T06:59:50-05:00,INFO,132 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-132/CurioLab_132.mp4
+2026-12-12T07:03:05-05:00,INFO,"en espera por capacidad: 130 tiktok (cola de Buffer llena), 131 tiktok (cola de Buffer llena), 132 tiktok (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena)"
+2026-12-12T07:03:05-05:00,INFO,"etapa pre-create: PASS ocupados 9/10, crear 0, en espera 15"
+2026-12-12T07:03:05-05:00,INFO,etapa scheduling: PASS 0 creados y registrados de 0 autorizados
+2026-12-12T07:06:21-05:00,INFO,"en espera por capacidad: 130 tiktok (cola de Buffer llena), 131 tiktok (cola de Buffer llena), 132 tiktok (cola de Buffer llena), 121 youtube (cola de Buffer llena), 122 youtube (cola de Buffer llena), 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena)"
+2026-12-12T07:06:21-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 15"

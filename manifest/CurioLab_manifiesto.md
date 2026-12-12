@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-11T18:48-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-12T07:06-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 231
-- **PRODUCED**: 15
+- **PLANNED**: 228
+- **PRODUCED**: 18
 - **PUBLISHED**: 114
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -147,6 +147,9 @@ Actualizado: 2026-12-11T18:48-05:00 (America/New_York) · Costo real: US$0
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | — | PASS 27.767 s -15.6 LUFS |
 | 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | — | — | PASS 27.5 s -15.8 LUFS |
 | 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | — | PASS 28.1 s -15.7 LUFS |
+| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
+| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | — | PASS 29.0 s -15.6 LUFS |
+| 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -279,9 +282,9 @@ Actualizado: 2026-12-11T18:48-05:00 (America/New_York) · Costo real: US$0
 - 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PRODUCED
 - 128 · 2026-12-12 · Mecanismo · ¿Cómo avanza un carrito de juguete a fricción? · PRODUCED
 - 129 · 2026-12-12 · Ciencia · ¿Por qué flotan los astronautas? · PRODUCED
-- 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PLANNED
-- 131 · 2026-12-13 · Mecanismo · ¿Cómo gira una rueda de la fortuna? · PLANNED
-- 132 · 2026-12-13 · Ciencia · ¿Por qué duele la cabeza al comer helado rápido? · PLANNED
+- 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PRODUCED
+- 131 · 2026-12-13 · Mecanismo · ¿Cómo gira una rueda de la fortuna? · PRODUCED
+- 132 · 2026-12-13 · Ciencia · ¿Por qué duele la cabeza al comer helado rápido? · PRODUCED
 - 133 · 2026-12-14 · Mecanismo · ¿Cómo se sumerge un submarino? · PLANNED
 - 134 · 2026-12-14 · Mecanismo · ¿Cómo lee la música un tocadiscos? · PLANNED
 - 135 · 2026-12-14 · Ciencia · ¿Por qué se oxida el hierro? · PLANNED
