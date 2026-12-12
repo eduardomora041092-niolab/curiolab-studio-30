@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-12T13:55-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-12T18:49-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -146,7 +146,7 @@ Actualizado: 2026-12-12T13:55-05:00 (America/New_York) · Costo real: US$0
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718185669029399822 | PASS 25.4 s -15.6 LUFS |
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
 | 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
-| 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | — | PASS 28.1 s -15.7 LUFS |
+| 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
 | 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
 | 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | — | PASS 29.0 s -15.6 LUFS |
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |

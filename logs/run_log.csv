@@ -1928,3 +1928,16 @@ timestamp_local,level,message
 2026-12-12T13:55:10-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 11"
 2026-12-12T13:55:15-05:00,WARN,control de seguridad bloqueó construir por script recent.json de la instantánea pre-create_fa285d0d9e8e a partir de la de reconcile; se rehízo con Write verbatim de la salida real (no se reintentó por otra vía)
 2026-12-12T13:55:15-05:00,WARN,YouTube: 115 y 116 fallaron en Buffer (daily posting limit) a las 09:00 y 13:00; recreados con shareNow (18:45 UTC). El límite parece ventana móvil de 24 h; 117 (13-dic 09:00) puede chocar con 115/116
+2026-12-12T18:42:54-05:00,INFO,conciliado 129 tiktok 6b1c44b28f298016c658339f sent https://tiktok.com/@curiolabstudio30/video/7718556531905596685
+2026-12-12T18:42:54-05:00,INFO,"en espera por capacidad: 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena)"
+2026-12-12T18:42:54-05:00,INFO,"etapa reconcile: PASS ocupados 8/10, crear 1, en espera 10"
+2026-12-12T18:42:57-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-12T18:43:04-05:00,INFO,metrics appended for 2 posts
+2026-12-12T18:43:04-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-12T18:46:08-05:00,INFO,"en espera por capacidad: 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena)"
+2026-12-12T18:46:08-05:00,INFO,"etapa pre-create: PASS ocupados 8/10, crear 1, en espera 10"
+2026-12-12T18:46:25-05:00,INFO,122 youtube 6b1ddccfbee0e9daaeab7f46 scheduled 
+2026-12-12T18:46:25-05:00,WARN,"create-next no incluye metadata.youtube.type; el esquema de create_post lo exige (validación local, nada se creó). Se añadió type=short (igual que los Shorts previos) a 122 YouTube; fecha, hora y modo sin cambios."
+2026-12-12T18:46:25-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
+2026-12-12T18:49:29-05:00,INFO,"en espera por capacidad: 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena)"
+2026-12-12T18:49:29-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 10"

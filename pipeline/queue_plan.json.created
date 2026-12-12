@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T13:51:52-05:00",
+ "generated": "2026-12-12T18:46:08-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 7,
+ "occupied": 8,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,39 +28,20 @@
  "reconciled": [],
  "create": [
   {
-   "id": "132",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-13T18:00:00-05:00",
-   "text": "¿Por qué duele la cabeza al comer helado rápido?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-132/CurioLab_132.mp4",
-    "title": "CurioLab_132.mp4",
-    "thumbnailOffset": 2901
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "121",
+   "id": "122",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-15T09:00:00-05:00",
-   "text": "¿Cómo corta una rasuradora eléctrica?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-15T13:00:00-05:00",
+   "text": "¿Cómo pesa una báscula digital?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-121/CurioLab_121.mp4",
-    "title": "CurioLab_121.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-122/CurioLab_122.mp4",
+    "title": "CurioLab_122.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo corta una rasuradora eléctrica?",
+     "title": "¿Cómo pesa una báscula digital?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -70,12 +51,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "122",
-   "platform": "youtube",
-   "dueAt": "2026-12-15T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "123",
    "platform": "youtube",
@@ -141,16 +116,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261212T135152_pre-create_35b32ea2c4e5/",
+   "file": "evidence/buffer/20261212T184608_pre-create_601f55166d55/",
    "files": {
-    "account.json": "d05459c370f41398f8ff4615f4457774173f32971826bd7420fb431106efecb5",
-    "errors.json": "e18784d7585d26438a8ea80f738930d4a9e982bc10524a58eb624298c81919e0",
-    "open.json": "ffd9ecaf927365ba7ce84c818c1f0139bd24ec233486394217a11a82cd8cd621",
-    "recent.json": "33f59ca83a201433b2beff8d815de81ad1d2015e0293700e3536469beb08f842"
+    "account.json": "fc8e5ecc71c8609242bf1f5dfc9d5d1aa06d72ecf465ff01ce94e69137347a18",
+    "errors.json": "24ef452603583e74d368482a0bbf44523fa56bfb7d4ed63d9c5d034e36e1a11f",
+    "open.json": "4774b7d20c734f91a2f2fe983090de14d6b5220db5bf06b99799c974399b8329",
+    "recent.json": "80efcbb65a61060a311e760fd15078ace67ba7ea80baaacd267c4c6e103e826b"
    },
-   "nonce": "35b32ea2c4e5",
-   "nonce_issued": "2026-12-12T13:49:07-05:00",
-   "buffer_time": "2026-12-12T13:49:13-05:00",
+   "nonce": "601f55166d55",
+   "nonce_issued": "2026-12-12T18:43:16-05:00",
+   "buffer_time": "2026-12-12T18:43:22-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -160,26 +135,16 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-12T14:01:52-05:00",
+ "valid_until": "2026-12-12T18:56:08-05:00",
  "offered": [
   {
-   "id": "132",
-   "platform": "tiktok",
-   "offered": "2026-12-12T13:51:52-05:00",
-   "result": {
-    "post_id": "6b1d97cc669944ad5fee4a95",
-    "status": "scheduled",
-    "at": "2026-12-12T13:51:58-05:00"
-   }
-  },
-  {
-   "id": "121",
+   "id": "122",
    "platform": "youtube",
-   "offered": "2026-12-12T13:51:58-05:00",
+   "offered": "2026-12-12T18:46:10-05:00",
    "result": {
-    "post_id": "6b1d97d3f30f22d706e1a193",
+    "post_id": "6b1ddccfbee0e9daaeab7f46",
     "status": "scheduled",
-    "at": "2026-12-12T13:52:06-05:00"
+    "at": "2026-12-12T18:46:25-05:00"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:42:16-05:00",
+ "updated": "2026-12-12T18:43:04-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -8,9 +8,9 @@
   "applies_from": "046"
  },
  "reasons": [
-  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 123 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
-  "R2: 13 comentarios en 235 publicaciones medidas → pregunta en el texto: no",
-  "R3: visionado medio TikTok Mecanismo 9.1 s, Ciencia 9.1 s → categoría débil: ninguna"
+  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 124 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
+  "R2: 13 comentarios en 236 publicaciones medidas → pregunta en el texto: no",
+  "R3: visionado medio TikTok Mecanismo 9.1 s, Ciencia 9.2 s → categoría débil: ninguna"
  ],
  "evaluation": {
   "R1": {
@@ -1496,6 +1496,18 @@
    "tt_retention": 0.304,
    "comments": 0.0,
    "comment_metrics": 1
+  },
+  {
+   "id": "126",
+   "categoria": "Ciencia",
+   "slot": 3,
+   "duration_s": 25.4,
+   "tt_views": 127.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 9.2,
+   "tt_retention": 0.362,
+   "comments": 0.0,
+   "comment_metrics": 1
   }
  ],
  "videos_measured": [
@@ -1621,7 +1633,8 @@
   "122",
   "123",
   "124",
-  "125"
+  "125",
+  "126"
  ],
  "experiment": {
   "name": "pregunta_situada",
