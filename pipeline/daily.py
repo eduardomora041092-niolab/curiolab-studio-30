@@ -212,6 +212,12 @@ def platform_due(vid, platform=None):
     seq = sorted(x["id"] for x in cal if frm <= x["id"] <= LAST_ID)
     first_day = min(dt.date.fromisoformat(x["fecha"]) for x in cal if x["id"] == frm)
     k = seq.index(vid); slots = YT_DAILY.get("slots") or [1, 2]
+    # extra_slots (e.g. the 3D pilot of 116 on 2026-12-16 09:00) take one YouTube turn: every video whose turn falls on or
+    # after it moves exactly one position (authorised by the owner 2026-12-13). Applied in time order.
+    for s in sorted(x["at"] for x in YT_DAILY.get("extra_slots") or []):
+        at = dt.datetime.fromisoformat(s)
+        idx = (at.date() - first_day).days * mx + [SLOT_TIMES[x] for x in slots].index(at.strftime("%H:%M"))
+        if k >= idx: k += 1
     return dt.datetime.combine(first_day + dt.timedelta(days=k // mx), dt.time.fromisoformat(SLOT_TIMES[slots[k % mx]]), TZ)
 
 def caption(vid, now=None, platform=None):

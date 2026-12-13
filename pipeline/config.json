@@ -23,7 +23,7 @@
   "authorized": "2026-11-29 (Eduardo, ver DEPENDENCIAS.md)",
   "tts_lang": "es-419",
   "production_end": "2027-02-27",
-  "note_end": "'end' = fin de la PRODUCCIÓN y de TikTok (calendario 091–360, 3/día). La temporada sigue activa hasta la última publicación por plataforma: YouTube publica los 270 a 2/día (extensión autorizada por Eduardo el 2026-12-01). Fechas de cierre: `daily.py season-end` (se calculan con platform_due, no se fijan a mano)."
+  "note_end": "'end' = fin de la PRODUCCIÓN y de TikTok (calendario 091–360, 3/día). La temporada sigue activa hasta la última publicación por plataforma: YouTube publica los 270 a 2/día (extensión autorizada por Eduardo el 2026-12-01), más el piloto 3D de 116 el 2026-12-16 09:00 (desplaza una posición; cierre 2027-04-14 09:00). Fechas de cierre: `daily.py season-end` (se calculan con platform_due, no se fijan a mano)."
  },
  "season1": {
   "start": "2026-10-20",
@@ -37,7 +37,20 @@
    1,
    2
   ],
-  "note": "Decisión del dueño 2026-11-30: máximo operativo de 2 Shorts/día en YouTube vía Buffer (Buffer rechaza el 3.º: 'Limit reached … YouTube allows in a day (2)'); TikTok mantiene 3/día. Desde 091, el YouTube de cada vídeo va al siguiente cupo libre (09:00 y 13:00 de Nueva York) conservando el orden de calendario; TikTok sigue en su hora de calendario."
+  "note": "Decisión del dueño 2026-11-30: máximo operativo de 2 Shorts/día en YouTube vía Buffer (Buffer rechaza el 3.º: 'Limit reached … YouTube allows in a day (2)'); TikTok mantiene 3/día. Desde 091, el YouTube de cada vídeo va al siguiente cupo libre (09:00 y 13:00 de Nueva York) conservando el orden de calendario; TikTok sigue en su hora de calendario.",
+  "extra_slots": [
+   {
+    "at": "2026-12-16T09:00",
+    "label": "Piloto 3D de 116",
+    "asset_title": "CurioLab_116_3D.mp4",
+    "youtube_title": "¿Cómo funciona un dispensador de jabón? | En 3D",
+    "buffer_post_id": "6b1df38f4e5641fbcc941614",
+    "authorized": "2026-12-13 01:20 UTC (Eduardo): \"programa CurioLab_116_3D.mp4, versión limpia aprobada, el 16-dic-2026 a las 09:00 ET en YouTube de CurioLab Studio 30 y desplaza exactamente una posición a los vídeos siguientes de YouTube, cierre 14-abr-2027 09:00 ET\"",
+    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-116-3d/CurioLab_116_3D.mp4",
+    "sha256": "f9402aa3dbc54a782ee0262544c576589578074d00f0148c5832b9c38d7c366b"
+   }
+  ],
+  "note_extra": "extra_slots: publicaciones fuera del calendario 091–360 que ocupan un cupo de YouTube; platform_due desplaza una posición a todos los vídeos cuyo turno cae en ese cupo o después. No las crea ni las toca la producción diaria (el título del asset no sigue CurioLab_NNN.mp4)."
  },
  "youtube_extension": {
   "authorized": "2026-12-01 00:43 UTC (Eduardo)",

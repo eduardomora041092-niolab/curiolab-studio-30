@@ -1941,3 +1941,4 @@ timestamp_local,level,message
 2026-12-12T18:46:25-05:00,INFO,etapa scheduling: PASS 1 creados y registrados de 1 autorizados
 2026-12-12T18:49:29-05:00,INFO,"en espera por capacidad: 123 youtube (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena)"
 2026-12-12T18:49:29-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 10"
+2026-12-12T20:23:38-05:00,INFO,"piloto 3D de 116 programado (autorización del dueño 2026-12-13): YouTube 6b1df38f4e5641fbcc941614 dueAt 2026-12-16 09:00 NY, asset CurioLab_116_3D.mp4 (rama media-116-3d); YouTube 123–360 desplazado una posición, cierre 2027-04-14 09:00"

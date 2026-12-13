@@ -12,10 +12,10 @@ ejecución nunca debe crear publicaciones duplicadas.
   activar planes o funciones de pago; usar créditos de vidIQ para generar audio o vídeo; publicar fuera
   del calendario; publicar dos veces el mismo vídeo en un mismo canal.
 - Ventana activa: **Temporada 2** (America/New_York), vídeos 091–360, tope duro de 270 (`pipeline/config.json` → `season`).
-  **Producción y TikTok: 2026-11-30 → 2027-02-27 18:00** (3/día). **YouTube: 2026-11-30 → 2027-04-13 13:00** (2/día;
+  **Producción y TikTok: 2026-11-30 → 2027-02-27 18:00** (3/día). **YouTube: 2026-11-30 → 2027-04-14 09:00** (2/día;
   extensión autorizada por Eduardo el 2026-12-01 para publicar los 270, `config.json` → `youtube_extension`).
   Las fechas salen de `python3 pipeline/daily.py season-end` (catálogo + cupos), no se escriben a mano.
-  Del 2027-02-28 al 2027-04-13 no se produce nada: solo se concilia, se mide y se programa YouTube.
+  Del 2027-02-28 al 2027-04-14 no se produce nada: solo se concilia, se mide y se programa YouTube.
   La temporada 1 (001–090, 2026-10-20 a 2026-11-18) está cerrada: no se toca.
 
 ## Temporada 2 — reglas adicionales (autorización del dueño del 2026-11-29, ver DEPENDENCIAS.md)
@@ -46,7 +46,8 @@ ejecución nunca debe crear publicaciones duplicadas.
   secuencia en orden de calendario, 2/día a las 09:00 y 13:00 (091–092 el 30-nov, 093–094 el 1-dic, 095–096 el 2-dic…),
   calculada por `daily.platform_due()`. El plan nunca propone un 3.º YouTube en un día que ya tenga 2 vivos en Buffer
   (queda en `waiting` con «cupo diario de YouTube (2) ya ocupado el …»). YouTube va por detrás de TikTok y termina el
-  **2027-04-13 13:00** (vídeo 360): la temporada sigue activa hasta entonces (extensión del 2026-12-01). Las publicaciones
+  **2027-04-14 09:00** (vídeo 360): la temporada sigue activa hasta entonces (extensión del 2026-12-01; el piloto 3D de 116 ocupa el turno de YouTube del 2026-12-16 09:00 y desplaza una posición a 123–360, `config.json` → `youtube_daily.extra_slots`).
+  La publicación del piloto (asset `CurioLab_116_3D.mp4`) no es un vídeo del calendario: la producción no la crea, no la edita y no la concilia; solo cuenta como ocupada en la cola y en el cupo de ese día. Las publicaciones
   ya confirmadas en Buffer conservan su `dueAt` (coinciden con `platform_due`; lo comprueba `test_season_ext.py`).
   La columna `youtube_publica_NY`/`tiktok_publica_NY` del calendario T2 (export) muestra la hora de cada plataforma.
 - **Cada plataforma se procesa por separado.** Si un `create_post` falla (p. ej. ese límite), `record … - failed "<mensaje>"`
@@ -77,9 +78,9 @@ paso 7 (después del push y de comprobar la copia en Drive), también si la ejec
 
 ## 1. Guarda de fechas
 `python3 pipeline/daily.py guard`
-`guard --detail` da además `phase`: `production` (hasta el 2027-02-27) o `youtube-only` (2027-02-28 → 2027-04-13: no hay
+`guard --detail` da además `phase`: `production` (hasta el 2027-02-27) o `youtube-only` (2027-02-28 → 2027-04-14: no hay
 nada que producir; `status` solo lista vídeos ya producidos a los que les falta YouTube).
-- `ENDED` (después del cierre de la ÚLTIMA plataforma, hoy 2027-04-13 según `season-end`, o con los 270 vídeos de T2
+- `ENDED` (después del cierre de la ÚLTIMA plataforma, hoy 2027-04-14 según `season-end`, o con los 270 vídeos de T2
   publicados en ambos canales): haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
   "CurioLab — producción diaria" con `update_trigger` (enabled=false), registra `daily.py log INFO "experimento finalizado"`, exporta, haz push, ejecuta `lock release` y termina con
   el mensaje "✅ CurioLab: experimento finalizado".
