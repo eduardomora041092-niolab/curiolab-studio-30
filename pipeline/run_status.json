@@ -1,5 +1,31 @@
 {
  "run_id": "f64c66",
  "started": "2026-12-13T13:38:12-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 6/10, crear 3, en espera 15",
+   "at": "2026-12-13T13:42:49-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "5 posts capturados",
+   "at": "2026-12-13T13:43:18-05:00"
+  },
+  "pre-create": {
+   "status": "PASS",
+   "msg": "ocupados 6/10, crear 3, en espera 15",
+   "at": "2026-12-13T13:47:27-05:00"
+  },
+  "scheduling": {
+   "status": "PASS",
+   "msg": "3 creados y registrados de 3 autorizados",
+   "at": "2026-12-13T13:47:55-05:00"
+  },
+  "confirm": {
+   "status": "FAIL",
+   "msg": "134 tiktok sin programar: hubo hueco tras los shareNow de 117/118 y no se creo en esta ejecucion (lo programa la siguiente); 113 youtube era falso positivo por ventana de recent (corregido en queue_editorial.py, no se recreo)",
+   "at": "2026-12-13T13:53:32-05:00"
+  }
+ }
 }

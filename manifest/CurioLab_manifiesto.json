@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-13T06:55-05:00",
+ "actualizado": "2026-12-13T13:53-05:00",
  "estados": {
-  "PUBLISHED": 116,
-  "PRODUCED": 19,
+  "PUBLISHED": 118,
+  "PRODUCED": 17,
   "PLANNED": 225
  },
  "costo_real_usd": 0,
@@ -12226,7 +12226,7 @@
    "fecha": "2026-12-08",
    "titulo": "¿Cómo late el corazón?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b16fe8dd834a62956e62a6d",
@@ -12235,10 +12235,10 @@
      "recorded": "2026-12-08T20:21:09-05:00"
     },
     "youtube": {
-     "post_id": "6b1af31b7542fe63e3b88d11",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-10T13:44:45-05:00"
+     "post_id": "6b1ee849576400542894e672",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/_3XXpCH_IkE",
+     "recorded": "2026-12-13T13:51:20-05:00"
     }
    },
    "qa": {
@@ -12395,7 +12395,7 @@
    "fecha": "2026-12-09",
    "titulo": "¿Cómo se mueven los limpiaparabrisas?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1850185c20a29e3c597609",
@@ -12404,10 +12404,10 @@
      "recorded": "2026-12-09T13:42:16-05:00"
     },
     "youtube": {
-     "post_id": "6b1b398f573182298184e3c5",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-10T18:45:22-05:00"
+     "post_id": "6b1ee851576400542894e68a",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/5BpsEZ88lUA",
+     "recorded": "2026-12-13T13:51:20-05:00"
     }
    },
    "qa": {
@@ -14475,9 +14475,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1d9658e4127730e1796f36",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-12T13:45:46-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718788350907288845",
+     "recorded": "2026-12-13T13:42:49-05:00"
     }
    },
    "qa": {
@@ -14653,9 +14653,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1d965ee4127730e1796fa7",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-12T13:45:53-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718850663249169677",
+     "recorded": "2026-12-13T13:42:49-05:00"
     }
    },
    "qa": {
@@ -15006,7 +15006,14 @@
    "titulo": "¿Cómo se sumerge un submarino?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1ee859bee0e9daaef9feee",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-13T13:47:55-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.367,
@@ -15172,7 +15179,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-133/CurioLab_133.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27367
   },
   "134": {
    "fecha": "2026-12-14",

@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-13T06:55-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-13T13:53-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 225
-- **PRODUCED**: 19
-- **PUBLISHED**: 116
+- **PRODUCED**: 17
+- **PUBLISHED**: 118
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -134,8 +134,8 @@ Actualizado: 2026-12-13T06:55-05:00 (America/New_York) · Costo real: US$0
 | 114 | 2026-12-07 | ¿Por qué un globo frotado se pega al pelo? | PUBLISHED | https://www.youtube.com/shorts/9FYN7r71fL0 | https://tiktok.com/@curiolabstudio30/video/7716701223612583181 | PASS 27.3 s -15.8 LUFS |
 | 115 | 2026-12-08 | ¿Cómo se recuesta un sillón reclinable? | PUBLISHED | https://www.youtube.com/shorts/n8KOuvdh-f8 | https://tiktok.com/@curiolabstudio30/video/7716933250404420877 | PASS 25.9 s -15.7 LUFS |
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PUBLISHED | https://www.youtube.com/shorts/VkP3-lwEgDA | https://tiktok.com/@curiolabstudio30/video/7716995414515371277 | PASS 25.8 s -15.7 LUFS |
-| 117 | 2026-12-08 | ¿Cómo late el corazón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
-| 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
+| 117 | 2026-12-08 | ¿Cómo late el corazón? | PUBLISHED | https://www.youtube.com/shorts/_3XXpCH_IkE | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
+| 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PUBLISHED | https://www.youtube.com/shorts/5BpsEZ88lUA | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
@@ -147,8 +147,8 @@ Actualizado: 2026-12-13T06:55-05:00 (America/New_York) · Costo real: US$0
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
 | 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
 | 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
-| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
-| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | — | PASS 29.0 s -15.6 LUFS |
+| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
+| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
 | 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | — | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | — | PASS 28.4 s -15.4 LUFS |
@@ -272,8 +272,8 @@ Actualizado: 2026-12-13T06:55-05:00 (America/New_York) · Costo real: US$0
 - 114 · 2026-12-07 · Ciencia · ¿Por qué un globo frotado se pega al pelo? · PUBLISHED
 - 115 · 2026-12-08 · Mecanismo · ¿Cómo se recuesta un sillón reclinable? · PUBLISHED
 - 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PUBLISHED
-- 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PRODUCED
-- 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PRODUCED
+- 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PUBLISHED
+- 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PUBLISHED
 - 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PRODUCED
 - 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PRODUCED
 - 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PRODUCED

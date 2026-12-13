@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-13T06:55:23-05:00",
+ "generated": "2026-12-13T13:51:20-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 10,
+ "occupied": 7,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 0,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 3,
-   "sent": 0,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -25,21 +25,55 @@
  "missing_info": [
   "límite diario de publicación por canal (dailyPostingLimits): ninguna herramienta MCP de Buffer lo expone; si Buffer rechaza un create_post por ese límite, se registra como failed y se detiene solo esa plataforma; YouTube se planifica con youtube_daily.max (2/día)"
  ],
- "reconciled": [],
- "create": [],
- "waiting": [
+ "reconciled": [
+  "113 youtube 6b185033a80e1f4a25ce0cf1 error",
+  "117 youtube 6b1ee849576400542894e672 sent https://www.youtube.com/shorts/_3XXpCH_IkE",
+  "118 youtube 6b1ee851576400542894e68a sent https://www.youtube.com/shorts/5BpsEZ88lUA"
+ ],
+ "create": [
   {
-   "id": "133",
-   "platform": "tiktok",
-   "dueAt": "2026-12-14T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "id": "113",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "recrear tras error",
+   "mode": "shareNow",
+   "dueAt": null,
+   "text": "¿Cómo imprime una impresora 3D?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-113/CurioLab_113.mp4",
+    "title": "CurioLab_113.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo imprime una impresora 3D?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
   },
   {
    "id": "134",
    "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-14T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
+   "text": "¿Cómo lee la música un tocadiscos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-134/CurioLab_134.mp4",
+    "title": "CurioLab_134.mp4",
+    "thumbnailOffset": 2517
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
+  }
+ ],
+ "waiting": [
   {
    "id": "135",
    "platform": "tiktok",
@@ -129,16 +163,18 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261213T065523_confirm_c5ce215f8c55/",
+   "file": "evidence/buffer/20261213T135120_confirm_2dbe1657b9dc/",
    "files": {
-    "account.json": "c1c05b126ea34b3863a449422db95e0b3b86a37c98343dd184e3dcd3e8284a81",
-    "errors.json": "c9bfb1f896f5163e3867534d311dca7d9d02b1e64f51660662aeb808319332d1",
-    "open.json": "212b2452507d9d963c32265570b7c77126d18e29d16c6f1012b8729eee7221c8",
-    "recent.json": "b700acc91685463d7460772e97ca9f814e55c9bc0c77ca749ebe9db326d75763"
+    "account.json": "4b7df15646d76c9cec716298394e4e641cf00de93025eba844b174f34316a882",
+    "errors.json": "5cceb9734d30f13bfb297c30543ec5724ea324df90b600846a71c926fafc80cf",
+    "link_6b1ee849576400542894e672.json": "174666c4d9a00edf275633537f0acb86695a2e0103c275d324a661198416ee53",
+    "link_6b1ee851576400542894e68a.json": "84ed55e0cfe9fc3f7bef10427633c02254175df4b3af22d0713392a4dd64f336",
+    "open.json": "04cb615e9085a561ae2241e39501f1143abec6dd78ced0e68acc4e1f24075398",
+    "recent.json": "9449c3f33a3756b794af3d3e68261477941b55b043bc04e1863cbf4fd8f9e86e"
    },
-   "nonce": "c5ce215f8c55",
-   "nonce_issued": "2026-12-13T06:55:13-05:00",
-   "buffer_time": "2026-12-13T06:55:19-05:00",
+   "nonce": "2dbe1657b9dc",
+   "nonce_issued": "2026-12-13T13:47:56-05:00",
+   "buffer_time": "2026-12-13T13:50:50-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -152,15 +188,48 @@
  "offered": [],
  "verified_created": [
   {
-   "id": "122",
+   "id": "117",
    "platform": "youtube",
-   "post_id": "6b1ddccfbee0e9daaeab7f46",
+   "post_id": "6b1ee849576400542894e672",
    "channelId": "6ad73b1a778b240e2f677dbf",
+   "status": "sent",
+   "dueAt_buffer": "2026-12-13T18:47:37.749Z",
+   "dueAt_plan": null,
+   "ok": true
+  },
+  {
+   "id": "118",
+   "platform": "youtube",
+   "post_id": "6b1ee851576400542894e68a",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "status": "sent",
+   "dueAt_buffer": "2026-12-13T18:47:45.884Z",
+   "dueAt_plan": null,
+   "ok": true
+  },
+  {
+   "id": "133",
+   "platform": "tiktok",
+   "post_id": "6b1ee859bee0e9daaef9feee",
+   "channelId": "6ad739bd778b240e2f677654",
    "status": "scheduled",
-   "dueAt_buffer": "2026-12-15T18:00:00.000Z",
-   "dueAt_plan": "2026-12-15T13:00:00-05:00",
+   "dueAt_buffer": "2026-12-14T14:00:00.000Z",
+   "dueAt_plan": "2026-12-14T09:00:00-05:00",
    "ok": true
   }
  ],
- "pending": []
+ "pending": [
+  {
+   "id": "113",
+   "platform": "youtube",
+   "dueAt": null,
+   "reason": "no se creó en esta ejecución"
+  },
+  {
+   "id": "134",
+   "platform": "tiktok",
+   "dueAt": "2026-12-14T13:00:00-05:00",
+   "reason": "no se creó en esta ejecución"
+  }
+ ]
 }

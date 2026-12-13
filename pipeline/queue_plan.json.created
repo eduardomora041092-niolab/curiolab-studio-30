@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-12T18:46:08-05:00",
+ "generated": "2026-12-13T13:47:26-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 8,
+ "occupied": 6,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
    "scheduled": 0,
-   "sent": 2,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,23 +28,64 @@
  "reconciled": [],
  "create": [
   {
-   "id": "122",
+   "id": "117",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-15T13:00:00-05:00",
-   "text": "¿Cómo pesa una báscula digital?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "reason": "recrear tras error",
+   "mode": "shareNow",
+   "dueAt": null,
+   "text": "¿Cómo late el corazón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-122/CurioLab_122.mp4",
-    "title": "CurioLab_122.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-117/CurioLab_117.mp4",
+    "title": "CurioLab_117.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Cómo pesa una báscula digital?",
+     "title": "¿Cómo late el corazón?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "118",
+   "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "recrear tras error",
+   "mode": "shareNow",
+   "dueAt": null,
+   "text": "¿Cómo se mueven los limpiaparabrisas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-118/CurioLab_118.mp4",
+    "title": "CurioLab_118.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo se mueven los limpiaparabrisas?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "133",
+   "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
+   "dueAt": "2026-12-14T09:00:00-05:00",
+   "text": "¿Cómo se sumerge un submarino?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-133/CurioLab_133.mp4",
+    "title": "CurioLab_133.mp4",
+    "thumbnailOffset": 3029
+   },
+   "metadata": {
+    "tiktok": {
      "isAiGenerated": true
     }
    }
@@ -52,63 +93,93 @@
  ],
  "waiting": [
   {
-   "id": "123",
-   "platform": "youtube",
-   "dueAt": "2026-12-16T09:00:00-05:00",
+   "id": "134",
+   "platform": "tiktok",
+   "dueAt": "2026-12-14T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "124",
+   "id": "135",
+   "platform": "tiktok",
+   "dueAt": "2026-12-14T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "123",
    "platform": "youtube",
    "dueAt": "2026-12-16T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "125",
+   "id": "124",
    "platform": "youtube",
    "dueAt": "2026-12-17T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "126",
+   "id": "125",
    "platform": "youtube",
    "dueAt": "2026-12-17T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "127",
+   "id": "126",
    "platform": "youtube",
    "dueAt": "2026-12-18T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "128",
+   "id": "127",
    "platform": "youtube",
    "dueAt": "2026-12-18T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "129",
+   "id": "128",
    "platform": "youtube",
    "dueAt": "2026-12-19T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "130",
+   "id": "129",
    "platform": "youtube",
    "dueAt": "2026-12-19T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "131",
+   "id": "130",
    "platform": "youtube",
    "dueAt": "2026-12-20T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "132",
+   "id": "131",
    "platform": "youtube",
    "dueAt": "2026-12-20T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "132",
+   "platform": "youtube",
+   "dueAt": "2026-12-21T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "133",
+   "platform": "youtube",
+   "dueAt": "2026-12-21T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "134",
+   "platform": "youtube",
+   "dueAt": "2026-12-22T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "135",
+   "platform": "youtube",
+   "dueAt": "2026-12-22T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   }
  ],
@@ -116,16 +187,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261212T184608_pre-create_601f55166d55/",
+   "file": "evidence/buffer/20261213T134726_pre-create_2864288ef4ec/",
    "files": {
-    "account.json": "fc8e5ecc71c8609242bf1f5dfc9d5d1aa06d72ecf465ff01ce94e69137347a18",
-    "errors.json": "24ef452603583e74d368482a0bbf44523fa56bfb7d4ed63d9c5d034e36e1a11f",
-    "open.json": "4774b7d20c734f91a2f2fe983090de14d6b5220db5bf06b99799c974399b8329",
-    "recent.json": "80efcbb65a61060a311e760fd15078ace67ba7ea80baaacd267c4c6e103e826b"
+    "account.json": "0abd0de408316dadd32e91a3da2cf9023884354e80b25c5d38b951fd7cc4dd09",
+    "errors.json": "c4cbe214cfcbc823e809f5f84e94afa80cd5a25cd7457a944b29c939c1b266ba",
+    "open.json": "369387705cf2eff3f99a0d28ec18c41a217fcbf57398e780e955765fe9579a76",
+    "recent.json": "ee398d7ab5abca0cc4990fb552ef87e7e4d13e33d7c7ab49b85b7a2f6b8574ad"
    },
-   "nonce": "601f55166d55",
-   "nonce_issued": "2026-12-12T18:43:16-05:00",
-   "buffer_time": "2026-12-12T18:43:22-05:00",
+   "nonce": "2864288ef4ec",
+   "nonce_issued": "2026-12-13T13:44:38-05:00",
+   "buffer_time": "2026-12-13T13:47:21-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -135,16 +206,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-12T18:56:08-05:00",
+ "valid_until": "2026-12-13T13:57:26-05:00",
  "offered": [
   {
-   "id": "122",
+   "id": "117",
    "platform": "youtube",
-   "offered": "2026-12-12T18:46:10-05:00",
+   "offered": "2026-12-13T13:47:27-05:00",
    "result": {
-    "post_id": "6b1ddccfbee0e9daaeab7f46",
+    "post_id": "6b1ee849576400542894e672",
+    "status": "sent",
+    "at": "2026-12-13T13:47:41-05:00"
+   }
+  },
+  {
+   "id": "118",
+   "platform": "youtube",
+   "offered": "2026-12-13T13:47:41-05:00",
+   "result": {
+    "post_id": "6b1ee851576400542894e68a",
+    "status": "sent",
+    "at": "2026-12-13T13:47:49-05:00"
+   }
+  },
+  {
+   "id": "133",
+   "platform": "tiktok",
+   "offered": "2026-12-13T13:47:49-05:00",
+   "result": {
+    "post_id": "6b1ee859bee0e9daaef9feee",
     "status": "scheduled",
-    "at": "2026-12-12T18:46:25-05:00"
+    "at": "2026-12-13T13:47:55-05:00"
    }
   }
  ]

@@ -292,6 +292,8 @@ def plan_queue(data, st, cal, now):
         live = sorted([n for n in ns if n["status"] != "error"], key=lambda n: n.get("dueAt") or "")
         if len(live) > 1: warnings.append(f"DUPLICADO {vid} {plat}: {[n['id'] for n in live]} (no se borra nada; revisar)")
         pick = next((n for n in ns if n["id"] == rec.get("post_id")), None)
+        if pick is None and not live and rec.get("status") in ("sent", "scheduled", "sending"):
+            continue  # recorded live post is older than the snapshot window: never downgrade it to an older error post
         if (pick is None or pick["status"] == "error") and live: pick = live[0]
         pick = pick or ns[-1]
         url = pick.get("externalLink") or ""
@@ -313,7 +315,9 @@ def plan_queue(data, st, cal, now):
         for plat in D.CHANNELS:
             ns = by.get((vid, plat), [])
             if any(n["status"] != "error" for n in ns): continue
-            if not ns and v["posts"].get(plat, {}).get("status") in ("sent", "scheduled", "sending"): continue  # older than window
+            rec = v["posts"].get(plat, {})
+            if rec.get("status") in ("sent", "scheduled", "sending") and rec.get("post_id") not in {n["id"] for n in ns}:
+                continue  # recorded live post older than the window (only stale error posts visible): never recreate
             nerr = sum(1 for n in ns if n["status"] == "error")
             if nerr >= 2:
                 blocked.append(f"{vid} {plat}: {nerr} intentos en error; ya se recreó una vez, no se reintenta"); continue
