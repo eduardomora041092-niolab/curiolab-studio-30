@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:43:04-05:00",
+ "updated": "2026-12-13T06:39:36-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -8,8 +8,8 @@
   "applies_from": "046"
  },
  "reasons": [
-  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 124 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
-  "R2: 13 comentarios en 236 publicaciones medidas → pregunta en el texto: no",
+  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 125 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
+  "R2: 13 comentarios en 237 publicaciones medidas → pregunta en el texto: no",
   "R3: visionado medio TikTok Mecanismo 9.1 s, Ciencia 9.2 s → categoría débil: ninguna"
  ],
  "evaluation": {
@@ -1370,10 +1370,10 @@
    "categoria": "Mecanismo",
    "slot": 1,
    "duration_s": 25.9,
-   "tt_views": 141.0,
+   "tt_views": 143.0,
    "yt_views": null,
-   "tt_avg_watch_s": 7.19,
-   "tt_retention": 0.278,
+   "tt_avg_watch_s": 7.57,
+   "tt_retention": 0.292,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1454,10 +1454,10 @@
    "categoria": "Mecanismo",
    "slot": 2,
    "duration_s": 27.2,
-   "tt_views": 187.0,
+   "tt_views": 188.0,
    "yt_views": null,
-   "tt_avg_watch_s": 9.83,
-   "tt_retention": 0.361,
+   "tt_avg_watch_s": 9.79,
+   "tt_retention": 0.36,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1478,10 +1478,10 @@
    "categoria": "Mecanismo",
    "slot": 1,
    "duration_s": 26.433,
-   "tt_views": 174.0,
+   "tt_views": 195.0,
    "yt_views": null,
-   "tt_avg_watch_s": 11.87,
-   "tt_retention": 0.449,
+   "tt_avg_watch_s": 12.7,
+   "tt_retention": 0.48,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1490,10 +1490,10 @@
    "categoria": "Mecanismo",
    "slot": 2,
    "duration_s": 25.767,
-   "tt_views": 154.0,
+   "tt_views": 168.0,
    "yt_views": null,
-   "tt_avg_watch_s": 7.83,
-   "tt_retention": 0.304,
+   "tt_avg_watch_s": 7.96,
+   "tt_retention": 0.309,
    "comments": 0.0,
    "comment_metrics": 1
   },
@@ -1502,10 +1502,22 @@
    "categoria": "Ciencia",
    "slot": 3,
    "duration_s": 25.4,
-   "tt_views": 127.0,
+   "tt_views": 212.0,
    "yt_views": null,
-   "tt_avg_watch_s": 9.2,
-   "tt_retention": 0.362,
+   "tt_avg_watch_s": 11.21,
+   "tt_retention": 0.441,
+   "comments": 0.0,
+   "comment_metrics": 1
+  },
+  {
+   "id": "127",
+   "categoria": "Mecanismo",
+   "slot": 1,
+   "duration_s": 27.767,
+   "tt_views": 153.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 8.89,
+   "tt_retention": 0.32,
    "comments": 0.0,
    "comment_metrics": 1
   }
@@ -1634,7 +1646,8 @@
   "123",
   "124",
   "125",
-  "126"
+  "126",
+  "127"
  ],
  "experiment": {
   "name": "pregunta_situada",

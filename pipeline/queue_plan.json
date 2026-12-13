@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-12T18:49:29-05:00",
+ "generated": "2026-12-13T06:55:23-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 9,
+ "occupied": 10,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
-   "sent": 2,
+   "scheduled": 2,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 3,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   }
@@ -29,63 +29,99 @@
  "create": [],
  "waiting": [
   {
-   "id": "123",
-   "platform": "youtube",
-   "dueAt": "2026-12-16T09:00:00-05:00",
+   "id": "133",
+   "platform": "tiktok",
+   "dueAt": "2026-12-14T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "124",
+   "id": "134",
+   "platform": "tiktok",
+   "dueAt": "2026-12-14T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "135",
+   "platform": "tiktok",
+   "dueAt": "2026-12-14T18:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "123",
    "platform": "youtube",
    "dueAt": "2026-12-16T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "125",
+   "id": "124",
    "platform": "youtube",
    "dueAt": "2026-12-17T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "126",
+   "id": "125",
    "platform": "youtube",
    "dueAt": "2026-12-17T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "127",
+   "id": "126",
    "platform": "youtube",
    "dueAt": "2026-12-18T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "128",
+   "id": "127",
    "platform": "youtube",
    "dueAt": "2026-12-18T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "129",
+   "id": "128",
    "platform": "youtube",
    "dueAt": "2026-12-19T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "130",
+   "id": "129",
    "platform": "youtube",
    "dueAt": "2026-12-19T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "131",
+   "id": "130",
    "platform": "youtube",
    "dueAt": "2026-12-20T09:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
-   "id": "132",
+   "id": "131",
    "platform": "youtube",
    "dueAt": "2026-12-20T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "132",
+   "platform": "youtube",
+   "dueAt": "2026-12-21T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "133",
+   "platform": "youtube",
+   "dueAt": "2026-12-21T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "134",
+   "platform": "youtube",
+   "dueAt": "2026-12-22T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "135",
+   "platform": "youtube",
+   "dueAt": "2026-12-22T13:00:00-05:00",
    "reason": "cola de Buffer llena"
   }
  ],
@@ -93,16 +129,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261212T184929_confirm_4c728dd5bb1a/",
+   "file": "evidence/buffer/20261213T065523_confirm_c5ce215f8c55/",
    "files": {
-    "account.json": "16182ce7d26e207f1a848de0f752d8dc5fc27a1957485ac739d8808b550b6c53",
-    "errors.json": "37a6f9130951e40c54843cc7c1cfffd8331929f4d973c692b4eca8d8bc1f0457",
-    "open.json": "a1a31f3368bfdc195d55256500bf4e8a382ab221a4954b1debbb19d045055ed2",
-    "recent.json": "c7eca76219f8c6f0b8e53448ae1e5484207c45fbcc376ff25daf68457a888e8a"
+    "account.json": "c1c05b126ea34b3863a449422db95e0b3b86a37c98343dd184e3dcd3e8284a81",
+    "errors.json": "c9bfb1f896f5163e3867534d311dca7d9d02b1e64f51660662aeb808319332d1",
+    "open.json": "212b2452507d9d963c32265570b7c77126d18e29d16c6f1012b8729eee7221c8",
+    "recent.json": "b700acc91685463d7460772e97ca9f814e55c9bc0c77ca749ebe9db326d75763"
    },
-   "nonce": "4c728dd5bb1a",
-   "nonce_issued": "2026-12-12T18:46:28-05:00",
-   "buffer_time": "2026-12-12T18:46:33-05:00",
+   "nonce": "c5ce215f8c55",
+   "nonce_issued": "2026-12-13T06:55:13-05:00",
+   "buffer_time": "2026-12-13T06:55:19-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,

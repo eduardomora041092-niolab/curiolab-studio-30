@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-12T20:23-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-13T06:55-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 228
-- **PRODUCED**: 16
+- **PLANNED**: 225
+- **PRODUCED**: 19
 - **PUBLISHED**: 116
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -150,6 +150,9 @@ Actualizado: 2026-12-12T20:23-05:00 (America/New_York) · Costo real: US$0
 | 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
 | 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | — | PASS 29.0 s -15.6 LUFS |
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
+| 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | — | PASS 27.367 s -15.6 LUFS |
+| 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | — | PASS 28.4 s -15.4 LUFS |
+| 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | — | PASS 28.133 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -285,9 +288,9 @@ Actualizado: 2026-12-12T20:23-05:00 (America/New_York) · Costo real: US$0
 - 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PRODUCED
 - 131 · 2026-12-13 · Mecanismo · ¿Cómo gira una rueda de la fortuna? · PRODUCED
 - 132 · 2026-12-13 · Ciencia · ¿Por qué duele la cabeza al comer helado rápido? · PRODUCED
-- 133 · 2026-12-14 · Mecanismo · ¿Cómo se sumerge un submarino? · PLANNED
-- 134 · 2026-12-14 · Mecanismo · ¿Cómo lee la música un tocadiscos? · PLANNED
-- 135 · 2026-12-14 · Ciencia · ¿Por qué se oxida el hierro? · PLANNED
+- 133 · 2026-12-14 · Mecanismo · ¿Cómo se sumerge un submarino? · PRODUCED
+- 134 · 2026-12-14 · Mecanismo · ¿Cómo lee la música un tocadiscos? · PRODUCED
+- 135 · 2026-12-14 · Ciencia · ¿Por qué se oxida el hierro? · PRODUCED
 - 136 · 2026-12-15 · Mecanismo · ¿Cómo saca un espresso una cafetera de presión? · PLANNED
 - 137 · 2026-12-15 · Mecanismo · ¿Cómo enciende la gasolina una bujía? · PLANNED
 - 138 · 2026-12-15 · Ciencia · ¿Por qué el hielo seco echa humo? · PLANNED
