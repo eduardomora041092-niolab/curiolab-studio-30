@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:47:26-05:00",
+ "generated": "2026-12-13T18:47:43-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 6,
@@ -9,15 +9,15 @@
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
    "scheduled": 0,
-   "sent": 0,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,88 +28,67 @@
  "reconciled": [],
  "create": [
   {
-   "id": "117",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "recrear tras error",
-   "mode": "shareNow",
-   "dueAt": null,
-   "text": "¿Cómo late el corazón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-117/CurioLab_117.mp4",
-    "title": "CurioLab_117.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo late el corazón?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "118",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "recrear tras error",
-   "mode": "shareNow",
-   "dueAt": null,
-   "text": "¿Cómo se mueven los limpiaparabrisas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-118/CurioLab_118.mp4",
-    "title": "CurioLab_118.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo se mueven los limpiaparabrisas?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "133",
+   "id": "134",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-14T09:00:00-05:00",
-   "text": "¿Cómo se sumerge un submarino?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-14T13:00:00-05:00",
+   "text": "¿Cómo lee la música un tocadiscos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-133/CurioLab_133.mp4",
-    "title": "CurioLab_133.mp4",
-    "thumbnailOffset": 3029
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-134/CurioLab_134.mp4",
+    "title": "CurioLab_134.mp4",
+    "thumbnailOffset": 2517
    },
    "metadata": {
     "tiktok": {
      "isAiGenerated": true
     }
    }
-  }
- ],
- "waiting": [
-  {
-   "id": "134",
-   "platform": "tiktok",
-   "dueAt": "2026-12-14T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
   },
   {
    "id": "135",
    "platform": "tiktok",
+   "channelId": "6ad739bd778b240e2f677654",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-14T18:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "text": "¿Por qué se oxida el hierro?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-135/CurioLab_135.mp4",
+    "title": "CurioLab_135.mp4",
+    "thumbnailOffset": 3349
+   },
+   "metadata": {
+    "tiktok": {
+     "isAiGenerated": true
+    }
+   }
   },
   {
    "id": "123",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-16T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
+   "text": "¿Por qué sopla el viento?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-123/CurioLab_123.mp4",
+    "title": "CurioLab_123.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Por qué sopla el viento?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  }
+ ],
+ "waiting": [
   {
    "id": "124",
    "platform": "youtube",
@@ -187,16 +166,16 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261213T134726_pre-create_2864288ef4ec/",
+   "file": "evidence/buffer/20261213T184743_pre-create_260c9d621c08/",
    "files": {
-    "account.json": "0abd0de408316dadd32e91a3da2cf9023884354e80b25c5d38b951fd7cc4dd09",
-    "errors.json": "c4cbe214cfcbc823e809f5f84e94afa80cd5a25cd7457a944b29c939c1b266ba",
-    "open.json": "369387705cf2eff3f99a0d28ec18c41a217fcbf57398e780e955765fe9579a76",
-    "recent.json": "ee398d7ab5abca0cc4990fb552ef87e7e4d13e33d7c7ab49b85b7a2f6b8574ad"
+    "account.json": "dc78637b02005190b6ee80f4626752f6463f69c78464ab68a287c271ebce02ea",
+    "errors.json": "ac90017560557158f574212c63618bfd9c6357449b142ccf772e0f13cea215a5",
+    "open.json": "0c166304d7668669f15a164397e147c3507e8b628926a4f48cb1d6f3e356034f",
+    "recent.json": "eff11991b82ef0c3b0786e5a21321e0d1468815eb72ff109f6d0b9ff6a1969ce"
    },
-   "nonce": "2864288ef4ec",
-   "nonce_issued": "2026-12-13T13:44:38-05:00",
-   "buffer_time": "2026-12-13T13:47:21-05:00",
+   "nonce": "260c9d621c08",
+   "nonce_issued": "2026-12-13T18:43:26-05:00",
+   "buffer_time": "2026-12-13T18:43:50-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -206,36 +185,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-13T13:57:26-05:00",
+ "valid_until": "2026-12-13T18:57:43-05:00",
  "offered": [
   {
-   "id": "117",
-   "platform": "youtube",
-   "offered": "2026-12-13T13:47:27-05:00",
-   "result": {
-    "post_id": "6b1ee849576400542894e672",
-    "status": "sent",
-    "at": "2026-12-13T13:47:41-05:00"
-   }
-  },
-  {
-   "id": "118",
-   "platform": "youtube",
-   "offered": "2026-12-13T13:47:41-05:00",
-   "result": {
-    "post_id": "6b1ee851576400542894e68a",
-    "status": "sent",
-    "at": "2026-12-13T13:47:49-05:00"
-   }
-  },
-  {
-   "id": "133",
+   "id": "134",
    "platform": "tiktok",
-   "offered": "2026-12-13T13:47:49-05:00",
+   "offered": "2026-12-13T18:47:45-05:00",
    "result": {
-    "post_id": "6b1ee859bee0e9daaef9feee",
+    "post_id": "6b1f2ea55764005428aa118e",
     "status": "scheduled",
-    "at": "2026-12-13T13:47:55-05:00"
+    "at": "2026-12-13T18:47:51-05:00"
+   }
+  },
+  {
+   "id": "135",
+   "platform": "tiktok",
+   "offered": "2026-12-13T18:47:51-05:00",
+   "result": {
+    "post_id": "6b1f2eab5764005428aa1197",
+    "status": "scheduled",
+    "at": "2026-12-13T18:47:57-05:00"
+   }
+  },
+  {
+   "id": "123",
+   "platform": "youtube",
+   "offered": "2026-12-13T18:47:57-05:00",
+   "result": {
+    "post_id": "6b1f2ebc4e5641fbccf0f686",
+    "status": "scheduled",
+    "at": "2026-12-13T18:48:14-05:00"
    }
   }
  ]

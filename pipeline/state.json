@@ -12892,6 +12892,12 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7717814530411220237",
      "recorded": "2026-12-10T18:42:16-05:00"
+    },
+    "youtube": {
+     "post_id": "6b1f2ebc4e5641fbccf0f686",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-13T18:48:14-05:00"
     }
    },
    "qa": {
@@ -14428,9 +14434,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1d97cc669944ad5fee4a95",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-12T13:51:58-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718927521747602702",
+     "recorded": "2026-12-13T18:43:01-05:00"
     }
    },
    "qa": {
@@ -14778,7 +14784,14 @@
   },
   "134": {
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1f2ea55764005428aa118e",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-13T18:47:51-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.4,
@@ -14944,11 +14957,19 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-134/CurioLab_134.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28400
   },
   "135": {
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1f2eab5764005428aa1197",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-13T18:47:57-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.133,
@@ -15114,7 +15135,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-135/CurioLab_135.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28133
   },
   "136": {
    "estado": "PLANNED",

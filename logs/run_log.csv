@@ -1984,3 +1984,18 @@ timestamp_local,level,message
 2026-12-13T13:51:20-05:00,ERROR,etapa confirm: FAIL 2 sin programar tras crear: 113 youtube (no se creó en esta ejecución); 134 tiktok (no se creó en esta ejecución)
 2026-12-13T13:53:32-05:00,WARN,"queue: corregido fallo de conciliacion: un post de error antiguo (errors.json sin ventana) degradaba a 'error' un post ya publicado fuera de la ventana de recent y proponia recrearlo (113 YouTube, publicado 2026-12-11 6b1c449f) => riesgo de DUPLICADO. Restaurado state 113 youtube=sent 6b1c449f; plan_queue ya no degrada ni recrea si el post registrado vivo no esta en la instantanea."
 2026-12-13T13:53:32-05:00,ERROR,"etapa confirm: FAIL 134 tiktok sin programar: hubo hueco tras los shareNow de 117/118 y no se creo en esta ejecucion (lo programa la siguiente); 113 youtube era falso positivo por ventana de recent (corregido en queue_editorial.py, no se recreo)"
+2026-12-13T18:43:02-05:00,INFO,conciliado 132 tiktok 6b1d97cc669944ad5fee4a95 sent https://tiktok.com/@curiolabstudio30/video/7718927521747602702
+2026-12-13T18:43:02-05:00,INFO,"en espera por capacidad: 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena)"
+2026-12-13T18:43:02-05:00,INFO,"etapa reconcile: PASS ocupados 6/10, crear 3, en espera 12"
+2026-12-13T18:43:04-05:00,WARN,etapa metrics: PENDING 2 capturas pendientes
+2026-12-13T18:43:11-05:00,INFO,metrics appended for 2 posts
+2026-12-13T18:43:11-05:00,INFO,etapa metrics: PASS 2 posts capturados
+2026-12-13T18:47:43-05:00,INFO,"en espera por capacidad: 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena)"
+2026-12-13T18:47:43-05:00,INFO,"etapa pre-create: PASS ocupados 6/10, crear 3, en espera 12"
+2026-12-13T18:47:51-05:00,INFO,134 tiktok 6b1f2ea55764005428aa118e scheduled 
+2026-12-13T18:47:57-05:00,INFO,135 tiktok 6b1f2eab5764005428aa1197 scheduled 
+2026-12-13T18:48:14-05:00,INFO,123 youtube 6b1f2ebc4e5641fbccf0f686 scheduled 
+2026-12-13T18:48:14-05:00,INFO,etapa scheduling: PASS 3 creados y registrados de 3 autorizados
+2026-12-13T18:51:33-05:00,INFO,"en espera por capacidad: 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena)"
+2026-12-13T18:51:33-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 12"
+2026-12-13T18:51:38-05:00,WARN,control de seguridad de la sesión bloqueó un script que construía recent.json de la instantánea pre-create a partir de la de reconcile; no se reintentó por esa vía: todas las salidas se escribieron literalmente con Write

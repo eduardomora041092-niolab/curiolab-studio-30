@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-13T13:53-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-13T18:51-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -149,7 +149,7 @@ Actualizado: 2026-12-13T13:53-05:00 (America/New_York) · Costo real: US$0
 | 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
 | 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
 | 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
-| 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | — | PASS 26.1 s -15.7 LUFS |
+| 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
 | 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | — | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | — | PASS 28.4 s -15.4 LUFS |
 | 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | — | PASS 28.133 s -15.8 LUFS |
