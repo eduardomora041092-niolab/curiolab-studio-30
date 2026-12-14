@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:40:47-05:00",
+ "updated": "2026-12-14T13:43:35-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -8,8 +8,8 @@
   "applies_from": "046"
  },
  "reasons": [
-  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 128 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
-  "R2: 14 comentarios en 242 publicaciones medidas → pregunta en el texto: no",
+  "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 129 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",
+  "R2: 14 comentarios en 245 publicaciones medidas → pregunta en el texto: no",
   "R3: visionado medio TikTok Mecanismo 9.1 s, Ciencia 9.2 s → categoría débil: ninguna"
  ],
  "evaluation": {
@@ -1347,7 +1347,7 @@
    "slot": 2,
    "duration_s": 27.3,
    "tt_views": 140.0,
-   "yt_views": 1029.0,
+   "yt_views": 1034.0,
    "tt_avg_watch_s": 7.5,
    "tt_retention": 0.275,
    "comments": 0.0,
@@ -1359,7 +1359,7 @@
    "slot": 3,
    "duration_s": 27.3,
    "tt_views": 143.0,
-   "yt_views": 1071.0,
+   "yt_views": 1072.0,
    "tt_avg_watch_s": 7.73,
    "tt_retention": 0.283,
    "comments": 1.0,
@@ -1395,11 +1395,11 @@
    "slot": 3,
    "duration_s": 26.167,
    "tt_views": 174.0,
-   "yt_views": null,
+   "yt_views": 930.0,
    "tt_avg_watch_s": 7.84,
    "tt_retention": 0.3,
    "comments": 0.0,
-   "comment_metrics": 1
+   "comment_metrics": 2
   },
   {
    "id": "118",
@@ -1407,11 +1407,11 @@
    "slot": 1,
    "duration_s": 25.867,
    "tt_views": 153.0,
-   "yt_views": null,
+   "yt_views": 419.0,
    "tt_avg_watch_s": 6.51,
    "tt_retention": 0.252,
    "comments": 0.0,
-   "comment_metrics": 1
+   "comment_metrics": 2
   },
   {
    "id": "119",
@@ -1556,6 +1556,18 @@
    "tt_retention": 0.291,
    "comments": 1.0,
    "comment_metrics": 1
+  },
+  {
+   "id": "131",
+   "categoria": "Mecanismo",
+   "slot": 2,
+   "duration_s": 29.0,
+   "tt_views": 153.0,
+   "yt_views": null,
+   "tt_avg_watch_s": 9.43,
+   "tt_retention": 0.325,
+   "comments": 0.0,
+   "comment_metrics": 1
   }
  ],
  "videos_measured": [
@@ -1686,7 +1698,8 @@
   "127",
   "128",
   "129",
-  "130"
+  "130",
+  "131"
  ],
  "experiment": {
   "name": "pregunta_situada",

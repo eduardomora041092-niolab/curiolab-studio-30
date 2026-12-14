@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T07:02-05:00",
+ "actualizado": "2026-12-14T13:59-05:00",
  "estados": {
-  "PUBLISHED": 118,
-  "PRODUCED": 20,
+  "PUBLISHED": 120,
+  "PRODUCED": 18,
   "PLANNED": 222
  },
  "costo_real_usd": 0,
@@ -12567,7 +12567,7 @@
    "fecha": "2026-12-09",
    "titulo": "¿Cómo exprime la ropa una lavadora al centrifugar?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b18501d7c0d254cb12279a0",
@@ -12576,10 +12576,10 @@
      "recorded": "2026-12-09T13:42:16-05:00"
     },
     "youtube": {
-     "post_id": "6b1c45fb8f298016c6589611",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-11T13:50:37-05:00"
+     "post_id": "6b2039e5064341bc16d90951",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/M-yPzd3RZhU",
+     "recorded": "2026-12-14T13:52:09-05:00"
     }
    },
    "qa": {
@@ -12739,7 +12739,7 @@
    "fecha": "2026-12-09",
    "titulo": "¿Por qué se tapan los oídos en un avión?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b18502392559be292917259",
@@ -12748,10 +12748,10 @@
      "recorded": "2026-12-09T18:42:03-05:00"
     },
     "youtube": {
-     "post_id": "6b1c8b26bc9ba00e323782ec",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-11T18:45:45-05:00"
+     "post_id": "6b2039edca9be59ed7c5a6f5",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/eURBao95hN0",
+     "recorded": "2026-12-14T13:52:09-05:00"
     }
    },
    "qa": {
@@ -13443,6 +13443,12 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718046466685652238",
      "recorded": "2026-12-11T13:42:12-05:00"
+    },
+    "youtube": {
+     "post_id": "6b203baec797583a60ceda31",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-14T13:55:45-05:00"
     }
    },
    "qa": {
@@ -15015,9 +15021,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1ee859bee0e9daaef9feee",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-13T13:47:55-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719159974651366670",
+     "recorded": "2026-12-14T13:43:17-05:00"
     }
    },
    "qa": {
@@ -15196,9 +15202,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b1f2ea55764005428aa118e",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-13T18:47:51-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719222120282180878",
+     "recorded": "2026-12-14T13:43:17-05:00"
     }
    },
    "qa": {
@@ -15555,7 +15561,14 @@
    "titulo": "¿Cómo saca un espresso una cafetera de presión?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2039f6064341bc16d90aa9",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-14T13:48:25-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.333,
@@ -15724,14 +15737,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-136/CurioLab_136.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27333
   },
   "137": {
    "fecha": "2026-12-15",
    "titulo": "¿Cómo enciende la gasolina una bujía?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2039feb32ad8da67004dd8",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-14T13:48:33-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.333,
@@ -15900,14 +15921,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-137/CurioLab_137.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28333
   },
   "138": {
    "fecha": "2026-12-15",
    "titulo": "¿Por qué el hielo seco echa humo?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b203ba603b886aec637e04e",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-14T13:55:37-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 26.667,
@@ -16076,7 +16105,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-138/CurioLab_138.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 26667
   },
   "139": {
    "fecha": "2026-12-16",

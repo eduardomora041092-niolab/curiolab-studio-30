@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-13T18:47:43-05:00",
+ "generated": "2026-12-14T13:55:30-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 6,
+ "occupied": 7,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 0,
-   "sent": 3,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "134",
+   "id": "138",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-14T13:00:00-05:00",
-   "text": "¿Cómo lee la música un tocadiscos?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-15T18:00:00-05:00",
+   "text": "¿Por qué el hielo seco echa humo?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-134/CurioLab_134.mp4",
-    "title": "CurioLab_134.mp4",
-    "thumbnailOffset": 2517
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-138/CurioLab_138.mp4",
+    "title": "CurioLab_138.mp4",
+    "thumbnailOffset": 2325
    },
    "metadata": {
     "tiktok": {
@@ -47,39 +47,20 @@
    }
   },
   {
-   "id": "135",
-   "platform": "tiktok",
-   "channelId": "6ad739bd778b240e2f677654",
-   "reason": "nuevo",
-   "mode": "customScheduled",
-   "dueAt": "2026-12-14T18:00:00-05:00",
-   "text": "¿Por qué se oxida el hierro?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-135/CurioLab_135.mp4",
-    "title": "CurioLab_135.mp4",
-    "thumbnailOffset": 3349
-   },
-   "metadata": {
-    "tiktok": {
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "123",
+   "id": "124",
    "platform": "youtube",
    "channelId": "6ad73b1a778b240e2f677dbf",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-16T13:00:00-05:00",
-   "text": "¿Por qué sopla el viento?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-17T09:00:00-05:00",
+   "text": "¿Cómo acerca la imagen un zoom óptico?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-123/CurioLab_123.mp4",
-    "title": "CurioLab_123.mp4"
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-124/CurioLab_124.mp4",
+    "title": "CurioLab_124.mp4"
    },
    "metadata": {
     "youtube": {
-     "title": "¿Por qué sopla el viento?",
+     "title": "¿Cómo acerca la imagen un zoom óptico?",
      "categoryId": "27",
      "privacy": "public",
      "madeForKids": false,
@@ -89,12 +70,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "124",
-   "platform": "youtube",
-   "dueAt": "2026-12-17T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
   {
    "id": "125",
    "platform": "youtube",
@@ -160,22 +135,40 @@
    "platform": "youtube",
    "dueAt": "2026-12-22T13:00:00-05:00",
    "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "136",
+   "platform": "youtube",
+   "dueAt": "2026-12-23T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "137",
+   "platform": "youtube",
+   "dueAt": "2026-12-23T13:00:00-05:00",
+   "reason": "cola de Buffer llena"
+  },
+  {
+   "id": "138",
+   "platform": "youtube",
+   "dueAt": "2026-12-24T09:00:00-05:00",
+   "reason": "cola de Buffer llena"
   }
  ],
  "blocked": [],
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261213T184743_pre-create_260c9d621c08/",
+   "file": "evidence/buffer/20261214T135530_pre-create_223556a4e18d/",
    "files": {
-    "account.json": "dc78637b02005190b6ee80f4626752f6463f69c78464ab68a287c271ebce02ea",
-    "errors.json": "ac90017560557158f574212c63618bfd9c6357449b142ccf772e0f13cea215a5",
-    "open.json": "0c166304d7668669f15a164397e147c3507e8b628926a4f48cb1d6f3e356034f",
-    "recent.json": "eff11991b82ef0c3b0786e5a21321e0d1468815eb72ff109f6d0b9ff6a1969ce"
+    "account.json": "a2ec4305a80f00c2cd2071bd3488819514dbc8e5d950b74af7477a630e99c199",
+    "errors.json": "ae88a862be4a5e83e54442d631aaf52a8e8e2299342f62096c3a6200eceab004",
+    "open.json": "b5c654fd553e856f176249d97cfcb76b196bde731a0db5b299c6f83b9447e528",
+    "recent.json": "0815034b59feea82571e851cde1e8b09d087b0239df993ec41b119a7352426a7"
    },
-   "nonce": "260c9d621c08",
-   "nonce_issued": "2026-12-13T18:43:26-05:00",
-   "buffer_time": "2026-12-13T18:43:50-05:00",
+   "nonce": "223556a4e18d",
+   "nonce_issued": "2026-12-14T13:52:14-05:00",
+   "buffer_time": "2026-12-14T13:52:19-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -185,36 +178,26 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-13T18:57:43-05:00",
+ "valid_until": "2026-12-14T14:05:30-05:00",
  "offered": [
   {
-   "id": "134",
+   "id": "138",
    "platform": "tiktok",
-   "offered": "2026-12-13T18:47:45-05:00",
+   "offered": "2026-12-14T13:55:30-05:00",
    "result": {
-    "post_id": "6b1f2ea55764005428aa118e",
+    "post_id": "6b203ba603b886aec637e04e",
     "status": "scheduled",
-    "at": "2026-12-13T18:47:51-05:00"
+    "at": "2026-12-14T13:55:37-05:00"
    }
   },
   {
-   "id": "135",
-   "platform": "tiktok",
-   "offered": "2026-12-13T18:47:51-05:00",
-   "result": {
-    "post_id": "6b1f2eab5764005428aa1197",
-    "status": "scheduled",
-    "at": "2026-12-13T18:47:57-05:00"
-   }
-  },
-  {
-   "id": "123",
+   "id": "124",
    "platform": "youtube",
-   "offered": "2026-12-13T18:47:57-05:00",
+   "offered": "2026-12-14T13:55:37-05:00",
    "result": {
-    "post_id": "6b1f2ebc4e5641fbccf0f686",
+    "post_id": "6b203baec797583a60ceda31",
     "status": "scheduled",
-    "at": "2026-12-13T18:48:14-05:00"
+    "at": "2026-12-14T13:55:45-05:00"
    }
   }
  ]

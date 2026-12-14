@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-14T07:02-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-14T13:59-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 222
-- **PRODUCED**: 20
-- **PUBLISHED**: 118
+- **PRODUCED**: 18
+- **PUBLISHED**: 120
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -136,8 +136,8 @@ Actualizado: 2026-12-14T07:02-05:00 (America/New_York) · Costo real: US$0
 | 116 | 2026-12-08 | ¿Cómo saca el jabón un dispensador de bomba? | PUBLISHED | https://www.youtube.com/shorts/VkP3-lwEgDA | https://tiktok.com/@curiolabstudio30/video/7716995414515371277 | PASS 25.8 s -15.7 LUFS |
 | 117 | 2026-12-08 | ¿Cómo late el corazón? | PUBLISHED | https://www.youtube.com/shorts/_3XXpCH_IkE | https://tiktok.com/@curiolabstudio30/video/7717072331268525325 | PASS 26.167 s -15.7 LUFS |
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PUBLISHED | https://www.youtube.com/shorts/5BpsEZ88lUA | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
-| 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
-| 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
+| 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PUBLISHED | https://www.youtube.com/shorts/M-yPzd3RZhU | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
+| 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PUBLISHED | https://www.youtube.com/shorts/eURBao95hN0 | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
@@ -150,8 +150,8 @@ Actualizado: 2026-12-14T07:02-05:00 (America/New_York) · Costo real: US$0
 | 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
 | 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
-| 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | — | PASS 27.367 s -15.6 LUFS |
-| 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | — | PASS 28.4 s -15.4 LUFS |
+| 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719159974651366670 | PASS 27.367 s -15.6 LUFS |
+| 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719222120282180878 | PASS 28.4 s -15.4 LUFS |
 | 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | — | PASS 28.133 s -15.8 LUFS |
 | 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | — | PASS 27.333 s -15.5 LUFS |
 | 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | — | PASS 28.333 s -15.6 LUFS |
@@ -277,8 +277,8 @@ Actualizado: 2026-12-14T07:02-05:00 (America/New_York) · Costo real: US$0
 - 116 · 2026-12-08 · Mecanismo · ¿Cómo saca el jabón un dispensador de bomba? · PUBLISHED
 - 117 · 2026-12-08 · Ciencia · ¿Cómo late el corazón? · PUBLISHED
 - 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PUBLISHED
-- 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PRODUCED
-- 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PRODUCED
+- 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PUBLISHED
+- 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PUBLISHED
 - 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PRODUCED
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PRODUCED
 - 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PRODUCED
