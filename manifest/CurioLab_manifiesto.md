@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-13T18:51-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-14T07:02-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 225
-- **PRODUCED**: 17
+- **PLANNED**: 222
+- **PRODUCED**: 20
 - **PUBLISHED**: 118
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -153,6 +153,9 @@ Actualizado: 2026-12-13T18:51-05:00 (America/New_York) · Costo real: US$0
 | 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | — | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | — | PASS 28.4 s -15.4 LUFS |
 | 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | — | PASS 28.133 s -15.8 LUFS |
+| 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | — | PASS 27.333 s -15.5 LUFS |
+| 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | — | PASS 28.333 s -15.6 LUFS |
+| 138 | 2026-12-15 | ¿Por qué el hielo seco echa humo? | PRODUCED | — | — | PASS 26.667 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -291,9 +294,9 @@ Actualizado: 2026-12-13T18:51-05:00 (America/New_York) · Costo real: US$0
 - 133 · 2026-12-14 · Mecanismo · ¿Cómo se sumerge un submarino? · PRODUCED
 - 134 · 2026-12-14 · Mecanismo · ¿Cómo lee la música un tocadiscos? · PRODUCED
 - 135 · 2026-12-14 · Ciencia · ¿Por qué se oxida el hierro? · PRODUCED
-- 136 · 2026-12-15 · Mecanismo · ¿Cómo saca un espresso una cafetera de presión? · PLANNED
-- 137 · 2026-12-15 · Mecanismo · ¿Cómo enciende la gasolina una bujía? · PLANNED
-- 138 · 2026-12-15 · Ciencia · ¿Por qué el hielo seco echa humo? · PLANNED
+- 136 · 2026-12-15 · Mecanismo · ¿Cómo saca un espresso una cafetera de presión? · PRODUCED
+- 137 · 2026-12-15 · Mecanismo · ¿Cómo enciende la gasolina una bujía? · PRODUCED
+- 138 · 2026-12-15 · Ciencia · ¿Por qué el hielo seco echa humo? · PRODUCED
 - 139 · 2026-12-16 · Mecanismo · ¿Por qué el lavabo tiene un tubo en forma de U? · PLANNED
 - 140 · 2026-12-16 · Mecanismo · ¿Cómo enfría un cuarto el aire acondicionado? · PLANNED
 - 141 · 2026-12-16 · Ciencia · ¿Por qué no hay sonido en el espacio? · PLANNED

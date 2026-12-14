@@ -1999,3 +1999,24 @@ timestamp_local,level,message
 2026-12-13T18:51:33-05:00,INFO,"en espera por capacidad: 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena)"
 2026-12-13T18:51:33-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 12"
 2026-12-13T18:51:38-05:00,WARN,control de seguridad de la sesión bloqueó un script que construía recent.json de la instantánea pre-create a partir de la de reconcile; no se reintentó por esa vía: todas las salidas se escribieron literalmente con Write
+2026-12-14T06:40:11-05:00,INFO,"en espera por capacidad: 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena)"
+2026-12-14T06:40:11-05:00,INFO,"etapa reconcile: PASS ocupados 9/10, crear 0, en espera 12"
+2026-12-14T06:40:14-05:00,WARN,etapa metrics: PENDING 21 capturas pendientes
+2026-12-14T06:40:18-05:00,WARN,etapa metrics: PENDING 21 capturas pendientes
+2026-12-14T06:40:43-05:00,INFO,metrics appended for 21 posts
+2026-12-14T06:40:43-05:00,INFO,etapa metrics: PASS 21 posts capturados
+2026-12-14T06:51:22-05:00,INFO,138 QA all_pass=True
+2026-12-14T06:51:22-05:00,INFO,etapa production_138: PASS 26.667 s
+2026-12-14T06:51:26-05:00,INFO,136 QA all_pass=True
+2026-12-14T06:51:26-05:00,INFO,etapa production_136: PASS 27.333 s
+2026-12-14T06:51:37-05:00,INFO,137 QA all_pass=True
+2026-12-14T06:51:37-05:00,INFO,etapa production_137: PASS 28.333 s
+2026-12-14T06:52:41-05:00,ERROR,136 public URL not verified https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-136/CurioLab_136.mp4
+2026-12-14T06:53:45-05:00,INFO,137 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-137/CurioLab_137.mp4
+2026-12-14T06:54:50-05:00,INFO,138 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-138/CurioLab_138.mp4
+2026-12-14T06:54:52-05:00,INFO,136 hosted https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-136/CurioLab_136.mp4
+2026-12-14T06:58:44-05:00,INFO,"en espera por capacidad: 136 tiktok (cola de Buffer llena), 137 tiktok (cola de Buffer llena), 138 tiktok (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena), 136 youtube (cola de Buffer llena), 137 youtube (cola de Buffer llena), 138 youtube (cola de Buffer llena)"
+2026-12-14T06:58:44-05:00,INFO,"etapa pre-create: PASS ocupados 9/10, crear 0, en espera 18"
+2026-12-14T06:58:46-05:00,INFO,etapa scheduling: PASS 0 creados y registrados de 0 autorizados
+2026-12-14T07:02:11-05:00,INFO,"en espera por capacidad: 136 tiktok (cola de Buffer llena), 137 tiktok (cola de Buffer llena), 138 tiktok (cola de Buffer llena), 124 youtube (cola de Buffer llena), 125 youtube (cola de Buffer llena), 126 youtube (cola de Buffer llena), 127 youtube (cola de Buffer llena), 128 youtube (cola de Buffer llena), 129 youtube (cola de Buffer llena), 130 youtube (cola de Buffer llena), 131 youtube (cola de Buffer llena), 132 youtube (cola de Buffer llena), 133 youtube (cola de Buffer llena), 134 youtube (cola de Buffer llena), 135 youtube (cola de Buffer llena), 136 youtube (cola de Buffer llena), 137 youtube (cola de Buffer llena), 138 youtube (cola de Buffer llena)"
+2026-12-14T07:02:11-05:00,INFO,"etapa confirm: PASS ocupados 9/10, crear 0, en espera 18"
