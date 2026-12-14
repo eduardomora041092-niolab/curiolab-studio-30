@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-14T13:59-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-14T18:43-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -152,7 +152,7 @@ Actualizado: 2026-12-14T13:59-05:00 (America/New_York) · Costo real: US$0
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
 | 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719159974651366670 | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719222120282180878 | PASS 28.4 s -15.4 LUFS |
-| 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | — | PASS 28.133 s -15.8 LUFS |
+| 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719298863269498143 | PASS 28.133 s -15.8 LUFS |
 | 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | — | PASS 27.333 s -15.5 LUFS |
 | 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | — | PASS 28.333 s -15.6 LUFS |
 | 138 | 2026-12-15 | ¿Por qué el hielo seco echa humo? | PRODUCED | — | — | PASS 26.667 s -15.7 LUFS |
