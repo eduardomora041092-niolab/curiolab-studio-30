@@ -1,5 +1,31 @@
 {
  "run_id": "529ca0",
  "started": "2026-12-15T18:38:03-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 6/10, crear 3, en espera 15",
+   "at": "2026-12-15T18:40:02-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "2 posts capturados",
+   "at": "2026-12-15T18:40:55-05:00"
+  },
+  "pre-create": {
+   "status": "PENDING",
+   "msg": "no se completó la instantánea pre-create en esta ejecución; 141 TT (16-dic 18:00) y 126 YT (18-dic 09:00) quedan para la siguiente ejecución",
+   "at": "2026-12-15T18:41:33-05:00"
+  },
+  "scheduling": {
+   "status": "FAIL",
+   "msg": "122 YT NO recreado a propósito: con el límite de Buffer de 2 YouTube en 24 h móviles (121 enviado 15-dic 18:51Z), un shareNow ahora haría fallar el piloto 3D del 16-dic 09:00 ET; requiere decisión del dueño",
+   "at": "2026-12-15T18:41:33-05:00"
+  },
+  "confirm": {
+   "status": "SKIP",
+   "msg": "sin creaciones en esta ejecución",
+   "at": "2026-12-15T18:41:33-05:00"
+  }
+ }
 }

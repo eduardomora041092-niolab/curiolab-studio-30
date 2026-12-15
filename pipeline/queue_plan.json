@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15T13:56:01-05:00",
+ "generated": "2026-12-15T18:40:02-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 7,
+ "occupied": 6,
  "free_after_plan": 0,
  "per_channel_today": [
   {
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -26,7 +26,7 @@
   "límite diario de publicación por canal (dailyPostingLimits): ninguna herramienta MCP de Buffer lo expone; si Buffer rechaza un create_post por ese límite, se registra como failed y se detiene solo esa plataforma; YouTube se planifica con youtube_daily.max (2/día)"
  ],
  "reconciled": [
-  "121 youtube 6b218c4d775bf43bef03a169 sent https://www.youtube.com/shorts/MGnOYlC5V3E"
+  "138 tiktok 6b203ba603b886aec637e04e sent https://tiktok.com/@curiolabstudio30/video/7719669994119761166"
  ],
  "create": [
   {
@@ -69,15 +69,31 @@
      "isAiGenerated": true
     }
    }
-  }
- ],
- "waiting": [
+  },
   {
    "id": "126",
    "platform": "youtube",
+   "channelId": "6ad73b1a778b240e2f677dbf",
+   "reason": "nuevo",
+   "mode": "customScheduled",
    "dueAt": "2026-12-18T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
-  },
+   "text": "¿Cómo se forman las estalactitas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "asset": {
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-126/CurioLab_126.mp4",
+    "title": "CurioLab_126.mp4"
+   },
+   "metadata": {
+    "youtube": {
+     "title": "¿Cómo se forman las estalactitas?",
+     "categoryId": "27",
+     "privacy": "public",
+     "madeForKids": false,
+     "isAiGenerated": true
+    }
+   }
+  }
+ ],
+ "waiting": [
   {
    "id": "127",
    "platform": "youtube",
@@ -173,17 +189,17 @@
  "warnings": [],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261215T135601_confirm_6390a29a9c93/",
+   "file": "evidence/buffer/20261215T184002_reconcile_1f02122b6ea4/",
    "files": {
-    "account.json": "e9456f697330ddff30c11d5515bb8057db2b1acb8988cfe745b03e4439ade673",
-    "errors.json": "27a735b55b4246b788fc4008aec8bb4b691048bf9b12df4c1e46bf0d9af7cbd9",
-    "link_6b218c4d775bf43bef03a169.json": "01395360ab64a049d834d82990faa4c285446b847e799e5544c4a4d871372b83",
-    "open.json": "730dad5dedf78e4105bf6cea08a44d3181ad677e96561fa34bb91e91824140ab",
-    "recent.json": "59f3756ce1f515e7dcbf02624a23a6c6644e1d852cf225c1cf24fddc22a39809"
+    "account.json": "5b64bd495584928afc8d3a24e69115613031f5cd47de1adb00b30df5f2c42fe5",
+    "errors.json": "284310262bdeb8bebe8295c3ec9a14f9a70cb4454f76acf3ff01293b9eb9797f",
+    "link_6b203ba603b886aec637e04e.json": "53c59a3b268def54bc976c832ec5c96612f7882ec7238d20e23b0d575c85510e",
+    "open.json": "baae949ec636d39a4cad8a5c07caf15b6f564527c6028bb042380b3f5d16b87c",
+    "recent.json": "2b91671b2e8192b4d1338055eacb27068eaf4240ecc97f347db20015cad8a50d"
    },
-   "nonce": "6390a29a9c93",
-   "nonce_issued": "2026-12-15T13:52:24-05:00",
-   "buffer_time": "2026-12-15T13:52:29-05:00",
+   "nonce": "1f02122b6ea4",
+   "nonce_issued": "2026-12-15T18:38:14-05:00",
+   "buffer_time": "2026-12-15T18:39:45-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -194,51 +210,5 @@
  ],
  "for_create": false,
  "valid_until": null,
- "offered": [],
- "verified_created": [
-  {
-   "id": "121",
-   "platform": "youtube",
-   "post_id": "6b218c4d775bf43bef03a169",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "status": "sent",
-   "dueAt_buffer": "2026-12-15T18:51:57.741Z",
-   "dueAt_plan": null,
-   "ok": true
-  },
-  {
-   "id": "139",
-   "platform": "tiktok",
-   "post_id": "6b218c5ef3e0f254b8fb6fce",
-   "channelId": "6ad739bd778b240e2f677654",
-   "status": "scheduled",
-   "dueAt_buffer": "2026-12-16T14:00:00.000Z",
-   "dueAt_plan": "2026-12-16T09:00:00-05:00",
-   "ok": true
-  },
-  {
-   "id": "140",
-   "platform": "tiktok",
-   "post_id": "6b218c6593c5b5ab8e47641b",
-   "channelId": "6ad739bd778b240e2f677654",
-   "status": "scheduled",
-   "dueAt_buffer": "2026-12-16T18:00:00.000Z",
-   "dueAt_plan": "2026-12-16T13:00:00-05:00",
-   "ok": true
-  }
- ],
- "pending": [
-  {
-   "id": "122",
-   "platform": "youtube",
-   "dueAt": null,
-   "reason": "Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
-  },
-  {
-   "id": "141",
-   "platform": "tiktok",
-   "dueAt": "2026-12-16T18:00:00-05:00",
-   "reason": "no se creó en esta ejecución"
-  }
- ]
+ "offered": []
 }
