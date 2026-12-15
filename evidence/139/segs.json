@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué el lavabo no huele a drenaje?",
+  "start": 0.0,
+  "end": 2.048
+ },
+ {
+  "i": 1,
+  "text": "Mira debajo: el tubo hace una curva en forma de U.",
+  "start": 2.298,
+  "end": 5.071
+ },
+ {
+  "i": 2,
+  "text": "Cuando el lavabo se vacía, un poco de agua se queda atrapada en la curva.",
+  "start": 5.321,
+  "end": 9.247
+ },
+ {
+  "i": 3,
+  "text": "Esa agua tapa el tubo por completo, como un tapón.",
+  "start": 9.497,
+  "end": 12.249
+ },
+ {
+  "i": 4,
+  "text": "Los gases con mal olor que suben del drenaje no pueden atravesarla.",
+  "start": 12.499,
+  "end": 16.339
+ },
+ {
+  "i": 5,
+  "text": "Cada vez que abres la llave, el agua nueva reemplaza a la vieja.",
+  "start": 16.589,
+  "end": 20.066
+ },
+ {
+  "i": 6,
+  "text": "Si no lo usas por semanas, el agua se evapora y vuelve el olor.",
+  "start": 20.316,
+  "end": 23.772
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 24.022,
+  "end": 26.689
+ }
+]

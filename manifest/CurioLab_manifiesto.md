@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-14T18:43-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-15T06:57-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 222
-- **PRODUCED**: 18
+- **PLANNED**: 219
+- **PRODUCED**: 21
 - **PUBLISHED**: 120
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -156,6 +156,9 @@ Actualizado: 2026-12-14T18:43-05:00 (America/New_York) · Costo real: US$0
 | 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | — | PASS 27.333 s -15.5 LUFS |
 | 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | — | PASS 28.333 s -15.6 LUFS |
 | 138 | 2026-12-15 | ¿Por qué el hielo seco echa humo? | PRODUCED | — | — | PASS 26.667 s -15.7 LUFS |
+| 139 | 2026-12-16 | ¿Por qué el lavabo tiene un tubo en forma de U? | PRODUCED | — | — | PASS 27.667 s -15.6 LUFS |
+| 140 | 2026-12-16 | ¿Cómo enfría un cuarto el aire acondicionado? | PRODUCED | — | — | PASS 29.367 s -15.8 LUFS |
+| 141 | 2026-12-16 | ¿Por qué no hay sonido en el espacio? | PRODUCED | — | — | PASS 29.533 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -297,9 +300,9 @@ Actualizado: 2026-12-14T18:43-05:00 (America/New_York) · Costo real: US$0
 - 136 · 2026-12-15 · Mecanismo · ¿Cómo saca un espresso una cafetera de presión? · PRODUCED
 - 137 · 2026-12-15 · Mecanismo · ¿Cómo enciende la gasolina una bujía? · PRODUCED
 - 138 · 2026-12-15 · Ciencia · ¿Por qué el hielo seco echa humo? · PRODUCED
-- 139 · 2026-12-16 · Mecanismo · ¿Por qué el lavabo tiene un tubo en forma de U? · PLANNED
-- 140 · 2026-12-16 · Mecanismo · ¿Cómo enfría un cuarto el aire acondicionado? · PLANNED
-- 141 · 2026-12-16 · Ciencia · ¿Por qué no hay sonido en el espacio? · PLANNED
+- 139 · 2026-12-16 · Mecanismo · ¿Por qué el lavabo tiene un tubo en forma de U? · PRODUCED
+- 140 · 2026-12-16 · Mecanismo · ¿Cómo enfría un cuarto el aire acondicionado? · PRODUCED
+- 141 · 2026-12-16 · Ciencia · ¿Por qué no hay sonido en el espacio? · PRODUCED
 - 142 · 2026-12-17 · Mecanismo · ¿Cómo cocina parejo un horno de convección? · PLANNED
 - 143 · 2026-12-17 · Mecanismo · ¿Cómo dispara una cámara de fotos con temporizador? · PLANNED
 - 144 · 2026-12-17 · Ciencia · ¿Por qué se pone café una manzana cortada? · PLANNED
