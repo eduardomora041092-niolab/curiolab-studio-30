@@ -1,5 +1,31 @@
 {
  "run_id": "6e1d0d",
  "started": "2026-12-15T13:38:21-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 5/10, crear 4, en espera 17",
+   "at": "2026-12-15T13:48:17-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "6 posts capturados",
+   "at": "2026-12-15T13:48:35-05:00"
+  },
+  "pre-create": {
+   "status": "PASS",
+   "msg": "ocupados 5/10, crear 4, en espera 17",
+   "at": "2026-12-15T13:51:42-05:00"
+  },
+  "scheduling": {
+   "status": "FAIL",
+   "msg": "3 creados de 4 autorizados; fallidos: 122 youtube (Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.)",
+   "at": "2026-12-15T13:52:24-05:00"
+  },
+  "confirm": {
+   "status": "FAIL",
+   "msg": "2 sin programar tras crear: 122 youtube (Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.); 141 tiktok (no se creó en esta ejecución)",
+   "at": "2026-12-15T13:56:01-05:00"
+  }
+ }
 }

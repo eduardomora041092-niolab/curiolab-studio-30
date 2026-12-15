@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-15T06:57-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-15T13:56-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 219
-- **PRODUCED**: 21
-- **PUBLISHED**: 120
+- **PRODUCED**: 20
+- **PUBLISHED**: 121
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -138,7 +138,7 @@ Actualizado: 2026-12-15T06:57-05:00 (America/New_York) · Costo real: US$0
 | 118 | 2026-12-09 | ¿Cómo se mueven los limpiaparabrisas? | PUBLISHED | https://www.youtube.com/shorts/5BpsEZ88lUA | https://tiktok.com/@curiolabstudio30/video/7717304442005048589 | PASS 25.867 s -15.8 LUFS |
 | 119 | 2026-12-09 | ¿Cómo exprime la ropa una lavadora al centrifugar? | PUBLISHED | https://www.youtube.com/shorts/M-yPzd3RZhU | https://tiktok.com/@curiolabstudio30/video/7717366779911212301 | PASS 25.167 s -15.7 LUFS |
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PUBLISHED | https://www.youtube.com/shorts/eURBao95hN0 | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
-| 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
+| 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PUBLISHED | https://www.youtube.com/shorts/MGnOYlC5V3E | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
@@ -153,8 +153,8 @@ Actualizado: 2026-12-15T06:57-05:00 (America/New_York) · Costo real: US$0
 | 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719159974651366670 | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719222120282180878 | PASS 28.4 s -15.4 LUFS |
 | 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719298863269498143 | PASS 28.133 s -15.8 LUFS |
-| 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | — | PASS 27.333 s -15.5 LUFS |
-| 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | — | PASS 28.333 s -15.6 LUFS |
+| 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719531025583328526 | PASS 27.333 s -15.5 LUFS |
+| 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719593265233661197 | PASS 28.333 s -15.6 LUFS |
 | 138 | 2026-12-15 | ¿Por qué el hielo seco echa humo? | PRODUCED | — | — | PASS 26.667 s -15.7 LUFS |
 | 139 | 2026-12-16 | ¿Por qué el lavabo tiene un tubo en forma de U? | PRODUCED | — | — | PASS 27.667 s -15.6 LUFS |
 | 140 | 2026-12-16 | ¿Cómo enfría un cuarto el aire acondicionado? | PRODUCED | — | — | PASS 29.367 s -15.8 LUFS |
@@ -282,7 +282,7 @@ Actualizado: 2026-12-15T06:57-05:00 (America/New_York) · Costo real: US$0
 - 118 · 2026-12-09 · Mecanismo · ¿Cómo se mueven los limpiaparabrisas? · PUBLISHED
 - 119 · 2026-12-09 · Mecanismo · ¿Cómo exprime la ropa una lavadora al centrifugar? · PUBLISHED
 - 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PUBLISHED
-- 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PRODUCED
+- 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PUBLISHED
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PRODUCED
 - 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PRODUCED
 - 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PRODUCED

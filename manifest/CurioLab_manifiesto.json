@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T06:57-05:00",
+ "actualizado": "2026-12-15T13:56-05:00",
  "estados": {
-  "PUBLISHED": 120,
-  "PRODUCED": 21,
+  "PUBLISHED": 121,
+  "PRODUCED": 20,
   "PLANNED": 219
  },
  "costo_real_usd": 0,
@@ -12911,7 +12911,7 @@
    "fecha": "2026-12-10",
    "titulo": "¿Cómo corta una rasuradora eléctrica?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b19471f485ba4d17f011b76",
@@ -12920,10 +12920,10 @@
      "recorded": "2026-12-10T13:41:56-05:00"
     },
     "youtube": {
-     "post_id": "6b1d97d3f30f22d706e1a193",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-12T13:52:06-05:00"
+     "post_id": "6b218c4d775bf43bef03a169",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/MGnOYlC5V3E",
+     "recorded": "2026-12-15T13:56:01-05:00"
     }
    },
    "qa": {
@@ -13096,9 +13096,10 @@
     },
     "youtube": {
      "post_id": "6b1ddccfbee0e9daaeab7f46",
-     "status": "scheduled",
+     "status": "error",
      "url": "",
-     "recorded": "2026-12-12T18:46:25-05:00"
+     "recorded": "2026-12-15T13:48:16-05:00",
+     "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
    },
    "qa": {
@@ -15570,9 +15571,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2039f6064341bc16d90aa9",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-14T13:48:25-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719531025583328526",
+     "recorded": "2026-12-15T13:48:16-05:00"
     }
    },
    "qa": {
@@ -15754,9 +15755,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2039feb32ad8da67004dd8",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-14T13:48:33-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719593265233661197",
+     "recorded": "2026-12-15T13:48:16-05:00"
     }
    },
    "qa": {
@@ -16119,7 +16120,14 @@
    "titulo": "¿Por qué el lavabo tiene un tubo en forma de U?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b218c5ef3e0f254b8fb6fce",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-15T13:52:17-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 27.667,
@@ -16291,14 +16299,22 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-139/CurioLab_139.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 27667
   },
   "140": {
    "fecha": "2026-12-16",
    "titulo": "¿Cómo enfría un cuarto el aire acondicionado?",
    "categoria": "Mecanismo",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b218c6593c5b5ab8e47641b",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-15T13:52:24-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 29.367,
@@ -16470,7 +16486,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-140/CurioLab_140.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 29367
   },
   "141": {
    "fecha": "2026-12-16",

@@ -1,41 +1,5 @@
 [
  {
-  "nonce": "4cd37e2993b7",
-  "mode": "mcp",
-  "issued": "2026-11-12T13:37:58-05:00",
-  "purpose": "reconcile",
-  "since": "2026-11-07T18:37:58Z",
-  "dir": "/tmp/curiolab_snap/reconcile_4cd37e2993b7",
-  "used": "2026-11-12T13:42:46-05:00"
- },
- {
-  "nonce": "49476d801ffa",
-  "mode": "mcp",
-  "issued": "2026-11-12T13:43:05-05:00",
-  "purpose": "pre-create",
-  "since": "2026-11-10T18:43:05Z",
-  "dir": "/tmp/curiolab_snap/pre-create_49476d801ffa",
-  "used": "2026-11-12T13:45:32-05:00"
- },
- {
-  "nonce": "8778047c72f7",
-  "mode": "mcp",
-  "issued": "2026-11-12T13:45:53-05:00",
-  "purpose": "confirm",
-  "since": "2026-11-10T18:45:53Z",
-  "dir": "/tmp/curiolab_snap/confirm_8778047c72f7",
-  "used": "2026-11-12T13:48:52-05:00"
- },
- {
-  "nonce": "71ea8bc8c6f9",
-  "mode": "mcp",
-  "issued": "2026-11-12T18:38:22-05:00",
-  "purpose": "reconcile",
-  "since": "2026-11-07T23:38:22Z",
-  "dir": "/tmp/curiolab_snap/reconcile_71ea8bc8c6f9",
-  "used": "2026-11-12T18:39:15-05:00"
- },
- {
   "nonce": "187600c7980a",
   "mode": "mcp",
   "issued": "2026-11-12T18:39:34-05:00",
@@ -1798,5 +1762,41 @@
   "since": "2026-12-13T11:57:12Z",
   "dir": "/tmp/curiolab_snap/confirm_fb4cf5a879e5",
   "used": "2026-12-15T06:57:29-05:00"
+ },
+ {
+  "nonce": "b63891a28d09",
+  "mode": "mcp",
+  "issued": "2026-12-15T13:38:30-05:00",
+  "purpose": "reconcile",
+  "since": "2026-12-10T18:38:30Z",
+  "dir": "/tmp/curiolab_snap/reconcile_b63891a28d09",
+  "used": null
+ },
+ {
+  "nonce": "7ebb05629dd4",
+  "mode": "mcp",
+  "issued": "2026-12-15T13:43:19-05:00",
+  "purpose": "reconcile",
+  "since": "2026-12-10T18:43:19Z",
+  "dir": "/tmp/curiolab_snap/reconcile_7ebb05629dd4",
+  "used": "2026-12-15T13:48:16-05:00"
+ },
+ {
+  "nonce": "8fcd0d9042d7",
+  "mode": "mcp",
+  "issued": "2026-12-15T13:48:45-05:00",
+  "purpose": "pre-create",
+  "since": "2026-12-13T18:48:45Z",
+  "dir": "/tmp/curiolab_snap/pre-create_8fcd0d9042d7",
+  "used": "2026-12-15T13:51:42-05:00"
+ },
+ {
+  "nonce": "6390a29a9c93",
+  "mode": "mcp",
+  "issued": "2026-12-15T13:52:24-05:00",
+  "purpose": "confirm",
+  "since": "2026-12-13T18:52:24Z",
+  "dir": "/tmp/curiolab_snap/confirm_6390a29a9c93",
+  "used": "2026-12-15T13:56:01-05:00"
  }
 ]
