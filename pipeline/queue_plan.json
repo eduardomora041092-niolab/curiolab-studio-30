@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-16T13:40:09-05:00",
+ "generated": "2026-12-16T18:40:10-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 7,
- "free_after_plan": 2,
+ "occupied": 6,
+ "free_after_plan": 3,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
    "scheduled": 0,
-   "sent": 0,
+   "sent": 1,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -151,20 +151,21 @@
  ],
  "blocked": [],
  "warnings": [
-  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar"
+  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar",
+  "COLISIÓN YT ['6b22ee6c7c74b730ef27ba5d', '6b203baec797583a60ceda31', '6b207efb48a3319c5506167c']: >2 YouTube en 24 h móviles (prueba en seco); no se edita nada, decide el dueño"
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261216T134009_confirm_566e4e5a81b1/",
+   "file": "evidence/buffer/20261216T184010_confirm_68fb62f17637/",
    "files": {
-    "account.json": "fa1036d8253405e3f52409d199dc99026df68e1f125427dfe87d1dff221c2cbe",
-    "errors.json": "c120c3f4f5228b7f9246dd170ba940f71b7f7dfd6e0c8730716b31b396614abc",
-    "open.json": "1691a3e1b049dd153a448eeb5bc64dc49243726cda5929a7173899b1625cca00",
-    "recent.json": "c9ad53c802479fdf1454d1625920fa2f40552e65d43982beef775cb737272eb8"
+    "account.json": "7060f6bdd0a6d7495e6935f5476344d3b10eab37da48cb0df63b6e2422d44013",
+    "errors.json": "b5445b4a853ddb82c8e43c5740f6b3888cd209d26c8328e4f787cdd9f8adb753",
+    "open.json": "50b881f4192ede334087b531a3e1cb5059cef0de279af3831f484ce41597b2c2",
+    "recent.json": "94e16c49a54f8fa64680a16128b6beec9f1e31762d733016841909ad4f57806f"
    },
-   "nonce": "566e4e5a81b1",
-   "nonce_issued": "2026-12-16T13:39:55-05:00",
-   "buffer_time": "2026-12-16T13:40:01-05:00",
+   "nonce": "68fb62f17637",
+   "nonce_issued": "2026-12-16T18:39:55-05:00",
+   "buffer_time": "2026-12-16T18:40:01-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
