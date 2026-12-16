@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:08-05:00",
+ "actualizado": "2026-12-16T13:40-05:00",
  "estados": {
   "PUBLISHED": 121,
   "PRODUCED": 23,
@@ -16123,9 +16123,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b218c5ef3e0f254b8fb6fce",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-15T13:52:17-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719902106278399245",
+     "recorded": "2026-12-16T13:39:01-05:00"
     }
    },
    "qa": {
@@ -16310,9 +16310,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b218c6593c5b5ab8e47641b",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-15T13:52:24-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719964292849716493",
+     "recorded": "2026-12-16T13:39:01-05:00"
     }
    },
    "qa": {
@@ -17061,7 +17061,14 @@
    "titulo": "¿Por qué se pone café una manzana cortada?",
    "categoria": "Ciencia",
    "estado": "PRODUCED",
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "post_id": "6b22daf8b3096f3a2211bb63",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-16T13:39:55-05:00"
+    }
+   },
    "qa": {
     "all_pass": true,
     "duration_s": 28.833,
@@ -17236,7 +17243,8 @@
     "editorial_pass": true
    },
    "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-144/CurioLab_144.mp4",
-   "errors": []
+   "errors": [],
+   "duration_ms": 28833
   },
   "145": {
    "fecha": "2026-12-18",

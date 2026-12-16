@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-16T07:08-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-16T13:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -156,8 +156,8 @@ Actualizado: 2026-12-16T07:08-05:00 (America/New_York) · Costo real: US$0
 | 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719531025583328526 | PASS 27.333 s -15.5 LUFS |
 | 137 | 2026-12-15 | ¿Cómo enciende la gasolina una bujía? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719593265233661197 | PASS 28.333 s -15.6 LUFS |
 | 138 | 2026-12-15 | ¿Por qué el hielo seco echa humo? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719669994119761166 | PASS 26.667 s -15.7 LUFS |
-| 139 | 2026-12-16 | ¿Por qué el lavabo tiene un tubo en forma de U? | PRODUCED | — | — | PASS 27.667 s -15.6 LUFS |
-| 140 | 2026-12-16 | ¿Cómo enfría un cuarto el aire acondicionado? | PRODUCED | — | — | PASS 29.367 s -15.8 LUFS |
+| 139 | 2026-12-16 | ¿Por qué el lavabo tiene un tubo en forma de U? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719902106278399245 | PASS 27.667 s -15.6 LUFS |
+| 140 | 2026-12-16 | ¿Cómo enfría un cuarto el aire acondicionado? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719964292849716493 | PASS 29.367 s -15.8 LUFS |
 | 141 | 2026-12-16 | ¿Por qué no hay sonido en el espacio? | PRODUCED | — | — | PASS 29.533 s -15.7 LUFS |
 | 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | — | PASS 28.2 s -15.6 LUFS |
 | 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | — | PASS 28.867 s -15.7 LUFS |
