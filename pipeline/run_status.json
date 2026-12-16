@@ -1,21 +1,5 @@
 {
- "run_id": "d07847",
- "started": "2026-12-15T18:58:01-05:00",
- "stages": {
-  "pre-create": {
-   "status": "PASS",
-   "msg": "ocupados 6/10, crear 3, en espera 15",
-   "at": "2026-12-15T19:39:21-05:00"
-  },
-  "scheduling": {
-   "status": "FAIL",
-   "msg": "122 YT rechazado por Buffer al crear (customScheduled 18-dic 13:30 ET): 'maximum number of posts YouTube allows in a day (1)'; sin reintento; YouTube retenido (yt_hold.json). 141 TT creado 6b21df5c582d8d7ab2966d6a; 126 YT sin intentar",
-   "at": "2026-12-15T19:47:21-05:00"
-  },
-  "confirm": {
-   "status": "PASS",
-   "msg": "verificado con list_posts fresco 19:47 ET (lectura directa, no instantánea del pipeline): 123 dueAt 2026-12-18T14:30Z, piloto 14:00Z 16-dic, 141 TT 23:00Z 16-dic; sin duplicados; 122 YT no creado",
-   "at": "2026-12-15T19:47:21-05:00"
-  }
- }
+ "run_id": "cd9d24",
+ "started": "2026-12-16T06:38:29-05:00",
+ "stages": {}
 }
