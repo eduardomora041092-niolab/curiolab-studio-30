@@ -269,6 +269,8 @@ def slot_dt(r):
     return dt.datetime.combine(dt.date.fromisoformat(r["fecha"]), dt.time.fromisoformat(D.SLOT_TIMES[r["slot"]]), D.TZ)
 
 # ---------------------------------------------------------------- queue (reconcile + capacity + plan)
+YT_HOLD = f"{D.REPO}/pipeline/yt_hold.json"
+
 def plan_queue(data, st, cal, now):
     orgs = (data.get("account") or {}).get("organizations") or []
     org = next((o for o in orgs if (o.get("id") or o.get("organizationId")) == D.ORG), orgs[0] if orgs else {})
@@ -331,10 +333,36 @@ def plan_queue(data, st, cal, now):
     for n in posts.values():
         if n["channelId"] == D.CHANNELS["youtube"] and n["status"] != "error" and n.get("dueAt"):
             d = utc(n["dueAt"]).astimezone(D.TZ).date(); yt_day[d] = yt_day.get(d, 0) + 1
+    # YouTube deferred queue (config youtube_daily.deferred_queue, owner 2026-12-15): rolling-window check over real sends
+    # and reserved slots (pilot included); YouTube never shareNow. Missing data -> nothing is written for YouTube.
+    defer = bool(D.YT_DEFER.get("enabled")); yt_events, yt_missing, yt_last = [], [], None
+    yt_hold = D.load(YT_HOLD, None) if defer else None
+    if yt_hold: warnings.append(f"YT RETENIDO desde {yt_hold['since']}: {yt_hold['msg']} — no se crea YouTube hasta revisar")
+    if defer:
+        for n in posts.values():
+            if n["channelId"] == D.CHANNELS["youtube"] and n["status"] != "error":
+                e = D.yt_event(n)
+                (yt_events.append(e) if e else yt_missing.append(n["id"]))
+        for run in D.yt_violations(yt_events):
+            warnings.append(f"COLISIÓN YT {run}: >{D.YT_DEFER.get('max_per_window', 2)} YouTube en 24 h móviles (prueba en seco); no se edita nada, decide el dueño")
+        if yt_missing: warnings.append(f"YT sin datos de hora (sentAt/dueAt): {yt_missing}; YouTube queda diferido")
     for due, _, vid, plat, why in cands:
         if lim.get(D.CHANNELS[plat], {}).get("isAtLimit") and due.date() == now.date():
             waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "límite diario del canal"}); continue
-        if plat == "youtube" and yt_max and vid >= D.YT_DAILY.get("from_id", "999") and yt_day.get(due.date(), 0) >= yt_max:
+        yt_slot = None
+        if plat == "youtube" and defer and vid >= D.YT_DEFER.get("from_id", "999"):
+            if yt_hold:
+                waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"}); continue
+            if yt_missing:
+                waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "cola diferida: faltan datos de Buffer"}); continue
+            yt_slot = D.yt_deferred_slot(max(due, yt_last or due), yt_events, now, vid)
+            if yt_slot is None:
+                waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "cola diferida: sin hueco seguro en el horizonte"}); continue
+            yt_last = yt_slot
+            if free <= 0:
+                waiting.append({"id": vid, "platform": plat, "dueAt": yt_slot.isoformat(), "reason": "cola de Buffer llena (hueco diferido previsto)"})
+                yt_events.append((yt_slot, yt_slot + dt.timedelta(minutes=D.YT_DEFER.get("jitter_min", 15)), vid)); continue
+        elif plat == "youtube" and yt_max and vid >= D.YT_DAILY.get("from_id", "999") and yt_day.get(due.date(), 0) >= yt_max:
             waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(),
                             "reason": f"cupo diario de YouTube ({yt_max}) ya ocupado el {due.date().isoformat()}"}); continue
         if free <= 0:
@@ -345,6 +373,9 @@ def plan_queue(data, st, cal, now):
                          **({"thumbnailOffset": c["tiktok_cover_offset_ms"]} if plat == "tiktok" and c.get("tiktok_cover_offset_ms") else {})}}
         item["metadata"] = ({"youtube": {"title": c["youtube_title"], "categoryId": "27", "privacy": "public", "madeForKids": False, "isAiGenerated": True}}
                             if plat == "youtube" else {"tiktok": {"isAiGenerated": True}})
+        if yt_slot is not None:   # deferred queue: always customScheduled at the safe slot, never shareNow
+            item["mode"], item["dueAt"], item["deferred_from"] = "customScheduled", yt_slot.isoformat(), due.isoformat()
+            yt_events.append((yt_slot, yt_slot + dt.timedelta(minutes=D.YT_DEFER.get("jitter_min", 15)), vid))
         create.append(item); free -= 1
         if plat == "youtube": yt_day[due.date()] = yt_day.get(due.date(), 0) + 1
     if lim:
@@ -464,6 +495,9 @@ def record_result(vid, platform, post_id, status, msg=""):
     if status == "failed":   # e.g. LimitReached: no more creates on THIS platform in this run; the other one continues
         o["result"]["msg"] = msg
         plan["stop_platforms"] = sorted(set(plan.get("stop_platforms") or []) | {platform})
+        if platform == "youtube" and D.YT_DEFER.get("enabled"):   # deferred queue: a new rejection holds YouTube writes
+            D.save(YT_HOLD, {"since": D.now_local().isoformat(timespec="seconds"), "video": vid, "msg": msg,
+                             "clear": "lo levanta el dueño (o una ejecución con su autorización) borrando pipeline/yt_hold.json"})
     D.save(PLAN, plan); return None
 
 # ---------------------------------------------------------------- editorial feedback

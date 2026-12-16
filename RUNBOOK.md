@@ -50,6 +50,21 @@ ejecución nunca debe crear publicaciones duplicadas.
   La publicación del piloto (asset `CurioLab_116_3D.mp4`) no es un vídeo del calendario: la producción no la crea, no la edita y no la concilia; solo cuenta como ocupada en la cola y en el cupo de ese día. Las publicaciones
   ya confirmadas en Buffer conservan su `dueAt` (coinciden con `platform_due`; lo comprueba `test_season_ext.py`).
   La columna `youtube_publica_NY`/`tiktok_publica_NY` del calendario T2 (export) muestra la hora de cada plataforma.
+- **Cola diferida de YouTube (autorización de Eduardo, 2026-12-15: «Aplicar cola diferida en YouTube»; `config.json` →
+  `youtube_daily.deferred_queue`, desde 122).** Buffer cuenta los YouTube en **24 h MÓVILES**, no por día natural: los
+  `shareNow` de recuperación hacían fallar las 09:00/13:00 del día siguiente (113, 115–122). Desde ahora:
+  - YouTube **nunca** usa `shareNow` (tampoco para recuperar fallos). `queue` asigna a cada YouTube pendiente, en orden
+    de calendario, el primer hueco de 15 min entre 09:00 y 20:00 ET, ≥ su `platform_due` y ≥ ahora+60 min, tal que
+    cualesquiera 3 YouTube consecutivos (enviados en `sentAt` reales; programados y reservados —piloto incluido— en
+    `[dueAt, dueAt+15 min]`) disten ≥ 24 h 15 min. TikTok no cambia.
+  - **Prueba en seco:** `queue` avisa `COLISIÓN YT [...]` si los posts ya programados violan la ventana, y
+    `python3 pipeline/daily.py yt-dryrun <dir> [POST_ID [AAAA-MM-DDTHH:MM …]]` da colisiones, candidatos y primer hueco
+    seguro sin escribir nada. Un post ya confirmado solo se mueve con autorización expresa del dueño (como el 123 el 15-dic).
+  - **Duplicados:** solo por conciliación (un vídeo con post vivo o enviado en el canal nunca se recrea); no se borra nada.
+  - **Datos ausentes o nuevo rechazo:** si falta `sentAt`/`dueAt` de algún YouTube, o un `create_post` de YouTube falla,
+    no se escribe YouTube: queda diferido. El fallo deja `pipeline/yt_hold.json` y, mientras exista, YouTube queda en
+    `waiting` («retenido tras rechazo de Buffer»); solo lo levanta el dueño (o una ejecución con su autorización).
+  - Pruebas: `python3 pipeline/test_yt_deferred.py .`
 - **Cada plataforma se procesa por separado.** Si un `create_post` falla (p. ej. ese límite), `record … - failed "<mensaje>"`
   detiene SOLO esa plataforma en este plan; `create-next` sigue ofreciendo la otra. Al final `create-next` responde `STOP`
   con los fallidos y su motivo (etapa scheduling FAIL), y en la confirmación cada publicación prevista que no esté en
@@ -238,7 +253,7 @@ reglas editoriales aplicaste.
    YouTube y luego TikTok). Lo demás queda en `waiting`
    con su motivo: no es un error, el vídeo queda producido y alojado y la siguiente ejecución lo programa. Un post en
    `error` se recrea una sola vez. El plan autoriza crear durante 10 min (`valid_until`).
-   **Horarios vencidos (política vigente, `caption()` en daily.py):** si la hora de calendario ya pasó (o faltan ≤ 5 min),
+   **Horarios vencidos (política vigente, `caption()` en daily.py; SOLO TikTok desde la cola diferida de YouTube):** si la hora de calendario ya pasó (o faltan ≤ 5 min),
    el post se crea con `shareNow`; si no, `customScheduled` a su hora; nunca antes de su hora.
    *Propuesta pendiente de aprobación del dueño (NO aplicada):* esta política puede publicar varios vídeos vencidos a la
    vez en un canal. Propuesta: como máximo un `shareNow` por canal y ejecución; los demás vencidos pasan al siguiente

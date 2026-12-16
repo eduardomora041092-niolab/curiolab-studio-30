@@ -50,7 +50,25 @@
     "sha256": "f9402aa3dbc54a782ee0262544c576589578074d00f0148c5832b9c38d7c366b"
    }
   ],
-  "note_extra": "extra_slots: publicaciones fuera del calendario 091–360 que ocupan un cupo de YouTube; platform_due desplaza una posición a todos los vídeos cuyo turno cae en ese cupo o después. No las crea ni las toca la producción diaria (el título del asset no sigue CurioLab_NNN.mp4)."
+  "note_extra": "extra_slots: publicaciones fuera del calendario 091–360 que ocupan un cupo de YouTube; platform_due desplaza una posición a todos los vídeos cuyo turno cae en ese cupo o después. No las crea ni las toca la producción diaria (el título del asset no sigue CurioLab_NNN.mp4).",
+  "deferred_queue": {
+   "enabled": true,
+   "window_hours": 24,
+   "max_per_window": 2,
+   "jitter_min": 15,
+   "margin_min": 15,
+   "grid_min": 15,
+   "hours": [
+    "09:00",
+    "20:00"
+   ],
+   "min_lead_min": 60,
+   "search_days": 30,
+   "authorized": "2026-12-15 (Eduardo, vía chat con Nio): \"Aplicar cola diferida en YouTube\" — solo CurioLab Studio 30 YouTube, sin cambiar TikTok ni gastos, sin shareNow para recuperar fallos.",
+   "why": "Buffer cuenta 2 YouTube por 24 h MÓVILES (prueba: 111 enviado 10-dic 14:04:29Z, 113 rechazado 11-dic 14:00Z; 109 enviado 09-dic 14:04:19Z, 111 aceptado 10-dic 14:04:29Z por 10 s). Recrear con shareNow a ~18:45Z hacía fallar las 09:00 y 13:00 del día siguiente (113, 115-122).",
+   "rule": "Cada YouTube nuevo o recuperado se crea con customScheduled (nunca shareNow) en el primer hueco de 15 min, entre 09:00 y 20:00 ET, >= su platform_due y >= ahora+60 min, tal que cualesquiera 3 YouTube consecutivos (enviados en sentAt; programados en [dueAt, dueAt+15 min]) separen >= 24 h 15 min. No edita posts existentes: las colisiones de posts ya programados se informan (COLISIÓN YT) para decisión del dueño. Si faltan datos (sentAt/dueAt) o falla un create_post de YouTube, no se escribe: YouTube queda diferido.",
+   "from_id": "122"
+  }
  },
  "youtube_extension": {
   "authorized": "2026-12-01 00:43 UTC (Eduardo)",

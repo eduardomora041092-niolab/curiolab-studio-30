@@ -220,6 +220,69 @@ def platform_due(vid, platform=None):
         if k >= idx: k += 1
     return dt.datetime.combine(first_day + dt.timedelta(days=k // mx), dt.time.fromisoformat(SLOT_TIMES[slots[k % mx]]), TZ)
 
+# ---------------------------------------------------------------- YouTube deferred queue (owner, 2026-12-15)
+# Buffer limits YouTube to `max_per_window` posts in any ROLLING 24 h window (not per calendar day): 113 and 115-122
+# failed because 2 sends ~24 h earlier were still inside the window. Rule: for every run of max_per_window+1 consecutive
+# YouTube posts (sent at sentAt, scheduled at [dueAt, dueAt+jitter]), last.earliest - first.latest >= window + margin.
+# A YouTube post is never shareNow: it is customScheduled at the first safe slot >= max(platform_due, now + lead).
+YT_DEFER = YT_DAILY.get("deferred_queue") or {}
+
+def yt_event(n):
+    """(earliest, latest, id) of a live YouTube post in a Buffer snapshot, or None when the data needed is missing."""
+    j = dt.timedelta(minutes=YT_DEFER.get("jitter_min", 15))
+    u = lambda s: dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    if n["status"] == "sent":
+        return (u(n["sentAt"]), u(n["sentAt"]), n["id"]) if n.get("sentAt") else None
+    return (u(n["dueAt"]), u(n["dueAt"]) + j, n["id"]) if n.get("dueAt") else None
+
+def yt_violations(events, only=None):
+    """Runs of max_per_window+1 consecutive events that could fall inside one rolling window (dry-run collision check).
+    `only`: report just the runs that contain that event id."""
+    k = YT_DEFER.get("max_per_window", 2)
+    need = dt.timedelta(hours=YT_DEFER.get("window_hours", 24), minutes=YT_DEFER.get("margin_min", 15))
+    ev = sorted(events); out = []
+    for i in range(len(ev) - k):
+        run = ev[i:i + k + 1]
+        if all(e[0] == e[1] for e in run): continue   # all already sent: history, nothing left to decide
+        if run[-1][0] - run[0][1] < need and (only is None or only in [e[2] for e in run]):
+            out.append([e[2] for e in run])
+    return out
+
+def yt_deferred_slot(earliest, events, now=None, cand_id="__new__"):
+    """First slot >= earliest (and >= now + lead), on the grid and inside the allowed local hours, that adds no collision."""
+    now = now or now_local(); grid = YT_DEFER.get("grid_min", 15)
+    t = max(earliest, now + dt.timedelta(minutes=YT_DEFER.get("min_lead_min", 60))).astimezone(TZ)
+    t = t.replace(second=0, microsecond=0); t += dt.timedelta(minutes=(-t.minute) % grid)
+    h0, h1 = (dt.time.fromisoformat(x) for x in YT_DEFER.get("hours", ["09:00", "20:00"]))
+    j = dt.timedelta(minutes=YT_DEFER.get("jitter_min", 15))
+    for _ in range(int(YT_DEFER.get("search_days", 30) * 24 * 60 / grid)):
+        if h0 <= t.time() <= h1 and not yt_violations(events + [(t, t + j, cand_id)], only=cand_id):
+            return t
+        t += dt.timedelta(minutes=grid)
+    return None
+
+def cmd_yt_dryrun(args):
+    """yt-dryrun SNAPDIR [POST_ID [LOCAL_ISO ...]] -> dry-run collision check of the YouTube queue (writes nothing).
+    With POST_ID: collisions of that scheduled post where it is, of each candidate time, and its first safe slot."""
+    import queue_editorial as QE
+    data = QE.read_snapshot([args[0]]); now = now_local(); j = dt.timedelta(minutes=YT_DEFER.get("jitter_min", 15))
+    posts = {n["id"]: n for k in ("recent", "errors", "open") for n in QE.nodes(data, k)}
+    yt = [n for n in posts.values() if n["channelId"] == CHANNELS["youtube"] and n["status"] != "error"]
+    ev = [yt_event(n) for n in yt]
+    out = {"now": now.isoformat(timespec="seconds"), "missing": [n["id"] for n, e in zip(yt, ev) if e is None],
+           "events": [[e[0].astimezone(TZ).isoformat(timespec="minutes"), e[2]] for e in sorted(x for x in ev if x)],
+           "collisions": yt_violations([e for e in ev if e])}
+    if len(args) > 1:
+        pid = args[1]; mv = posts[pid]; rest = [e for e in ev if e and e[2] != pid]
+        cur = dt.datetime.fromisoformat(mv["dueAt"].replace("Z", "+00:00"))
+        m = out["move"] = {"post_id": pid, "current": cur.astimezone(TZ).isoformat(),
+                           "current_collisions": yt_violations(rest + [(cur, cur + j, pid)], only=pid) or "OK", "candidates": {}}
+        for x in args[2:]:
+            c = dt.datetime.fromisoformat(x).replace(tzinfo=TZ)
+            m["candidates"][x] = yt_violations(rest + [(c, c + j, pid)], only=pid) or "OK"
+        s = yt_deferred_slot(cur, rest, now, pid); m["first_safe"] = s.isoformat() if s else None
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
 def caption(vid, now=None, platform=None):
     r = {x["id"]: x for x in load(CAL)}[vid]
     tags = "#CurioLab #ComoFunciona #Curiosidades #Ciencia" if r["categoria"] == "Mecanismo" else "#CurioLab #Ciencia #Curiosidades #Naturaleza"
@@ -584,6 +647,6 @@ def cmd_export(_):
 
 if __name__ == "__main__":
     {"guard": cmd_guard, "status": cmd_status, "render": cmd_render, "host": cmd_host, "caption": cmd_caption,
-     "record": cmd_record, "lock": cmd_lock, "season-end": cmd_season_end, "weekly": cmd_weekly, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "compare-arms": cmd_compare_arms, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage,
+     "record": cmd_record, "lock": cmd_lock, "season-end": cmd_season_end, "weekly": cmd_weekly, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "compare-arms": cmd_compare_arms, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage, "yt-dryrun": cmd_yt_dryrun,
      **{k: (lambda a, k=k: getattr(__import__("queue_editorial"), "cmd_" + k.replace("-", "_"))(a))
         for k in ("snapshot-query", "snapshot-links", "queue", "create-next", "editorial", "cycle")}}[sys.argv[1]](sys.argv[2:])

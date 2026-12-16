@@ -1,0 +1,6 @@
+{
+ "since": "2026-12-15T19:46:00-05:00",
+ "video": "122",
+ "msg": "Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00)",
+ "clear": "lo levanta el dueño (o una ejecución con su autorización) borrando pipeline/yt_hold.json"
+}
