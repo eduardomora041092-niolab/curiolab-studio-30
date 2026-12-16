@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-15T19:47-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-16T07:08-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 219
-- **PRODUCED**: 20
+- **PLANNED**: 216
+- **PRODUCED**: 23
 - **PUBLISHED**: 121
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -159,6 +159,9 @@ Actualizado: 2026-12-15T19:47-05:00 (America/New_York) · Costo real: US$0
 | 139 | 2026-12-16 | ¿Por qué el lavabo tiene un tubo en forma de U? | PRODUCED | — | — | PASS 27.667 s -15.6 LUFS |
 | 140 | 2026-12-16 | ¿Cómo enfría un cuarto el aire acondicionado? | PRODUCED | — | — | PASS 29.367 s -15.8 LUFS |
 | 141 | 2026-12-16 | ¿Por qué no hay sonido en el espacio? | PRODUCED | — | — | PASS 29.533 s -15.7 LUFS |
+| 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | — | PASS 28.2 s -15.6 LUFS |
+| 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | — | PASS 28.867 s -15.7 LUFS |
+| 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | — | PASS 28.833 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -303,9 +306,9 @@ Actualizado: 2026-12-15T19:47-05:00 (America/New_York) · Costo real: US$0
 - 139 · 2026-12-16 · Mecanismo · ¿Por qué el lavabo tiene un tubo en forma de U? · PRODUCED
 - 140 · 2026-12-16 · Mecanismo · ¿Cómo enfría un cuarto el aire acondicionado? · PRODUCED
 - 141 · 2026-12-16 · Ciencia · ¿Por qué no hay sonido en el espacio? · PRODUCED
-- 142 · 2026-12-17 · Mecanismo · ¿Cómo cocina parejo un horno de convección? · PLANNED
-- 143 · 2026-12-17 · Mecanismo · ¿Cómo dispara una cámara de fotos con temporizador? · PLANNED
-- 144 · 2026-12-17 · Ciencia · ¿Por qué se pone café una manzana cortada? · PLANNED
+- 142 · 2026-12-17 · Mecanismo · ¿Cómo cocina parejo un horno de convección? · PRODUCED
+- 143 · 2026-12-17 · Mecanismo · ¿Cómo dispara una cámara de fotos con temporizador? · PRODUCED
+- 144 · 2026-12-17 · Ciencia · ¿Por qué se pone café una manzana cortada? · PRODUCED
 - 145 · 2026-12-18 · Mecanismo · ¿Cómo entrega el producto una máquina expendedora? · PLANNED
 - 146 · 2026-12-18 · Mecanismo · ¿Cómo cobra un peaje sin detenerte? · PLANNED
 - 147 · 2026-12-18 · Ciencia · ¿Cómo quita la grasa el jabón? · PLANNED

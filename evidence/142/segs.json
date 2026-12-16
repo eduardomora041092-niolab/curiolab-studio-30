@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué en el horno con ventilador las galletas salen parejas?",
+  "start": 0.0,
+  "end": 3.285
+ },
+ {
+  "i": 1,
+  "text": "En un horno normal, el aire caliente sube y se queda arriba.",
+  "start": 3.535,
+  "end": 6.778
+ },
+ {
+  "i": 2,
+  "text": "Por eso unas galletas se doran más que otras.",
+  "start": 7.028,
+  "end": 9.631
+ },
+ {
+  "i": 3,
+  "text": "El horno de convección tiene un ventilador al fondo, rodeado por una resistencia.",
+  "start": 9.881,
+  "end": 14.297
+ },
+ {
+  "i": 4,
+  "text": "El ventilador mueve el aire caliente por todo el horno.",
+  "start": 14.547,
+  "end": 17.491
+ },
+ {
+  "i": 5,
+  "text": "Además, barre la capa de aire más frío que rodea la comida.",
+  "start": 17.741,
+  "end": 20.877
+ },
+ {
+  "i": 6,
+  "text": "Así el calor llega parejo y más rápido a cada galleta.",
+  "start": 21.127,
+  "end": 24.305
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 24.555,
+  "end": 27.222
+ }
+]

@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-15T13:51:42-05:00",
+ "generated": "2026-12-16T07:08:22-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
+ "occupied": 7,
  "free_after_plan": 0,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 0,
+   "scheduled": 1,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 3,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   }
@@ -28,61 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "121",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "recrear tras error",
-   "mode": "shareNow",
-   "dueAt": null,
-   "text": "¿Cómo corta una rasuradora eléctrica?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-121/CurioLab_121.mp4",
-    "title": "CurioLab_121.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo corta una rasuradora eléctrica?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "122",
-   "platform": "youtube",
-   "channelId": "6ad73b1a778b240e2f677dbf",
-   "reason": "recrear tras error",
-   "mode": "shareNow",
-   "dueAt": null,
-   "text": "¿Cómo pesa una báscula digital?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
-   "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-122/CurioLab_122.mp4",
-    "title": "CurioLab_122.mp4"
-   },
-   "metadata": {
-    "youtube": {
-     "title": "¿Cómo pesa una báscula digital?",
-     "categoryId": "27",
-     "privacy": "public",
-     "madeForKids": false,
-     "isAiGenerated": true
-    }
-   }
-  },
-  {
-   "id": "139",
+   "id": "142",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-16T09:00:00-05:00",
-   "text": "¿Por qué el lavabo tiene un tubo en forma de U?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-17T09:00:00-05:00",
+   "text": "¿Cómo cocina parejo un horno de convección?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-139/CurioLab_139.mp4",
-    "title": "CurioLab_139.mp4",
-    "thumbnailOffset": 1898
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-142/CurioLab_142.mp4",
+    "title": "CurioLab_142.mp4",
+    "thumbnailOffset": 3135
    },
    "metadata": {
     "tiktok": {
@@ -91,17 +47,17 @@
    }
   },
   {
-   "id": "140",
+   "id": "143",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-16T13:00:00-05:00",
-   "text": "¿Cómo enfría un cuarto el aire acondicionado?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-17T13:00:00-05:00",
+   "text": "¿Cómo dispara una cámara de fotos con temporizador?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-140/CurioLab_140.mp4",
-    "title": "CurioLab_140.mp4",
-    "thumbnailOffset": 3029
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-143/CurioLab_143.mp4",
+    "title": "CurioLab_143.mp4",
+    "thumbnailOffset": 2901
    },
    "metadata": {
     "tiktok": {
@@ -112,122 +68,148 @@
  ],
  "waiting": [
   {
-   "id": "141",
+   "id": "122",
+   "platform": "youtube",
+   "dueAt": "2026-12-15T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "144",
    "platform": "tiktok",
-   "dueAt": "2026-12-16T18:00:00-05:00",
+   "dueAt": "2026-12-17T18:00:00-05:00",
    "reason": "cola de Buffer llena"
   },
   {
    "id": "126",
    "platform": "youtube",
    "dueAt": "2026-12-18T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "127",
    "platform": "youtube",
    "dueAt": "2026-12-18T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "128",
    "platform": "youtube",
    "dueAt": "2026-12-19T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "129",
    "platform": "youtube",
    "dueAt": "2026-12-19T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "130",
    "platform": "youtube",
    "dueAt": "2026-12-20T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "131",
    "platform": "youtube",
    "dueAt": "2026-12-20T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "132",
    "platform": "youtube",
    "dueAt": "2026-12-21T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "133",
    "platform": "youtube",
    "dueAt": "2026-12-21T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "134",
    "platform": "youtube",
    "dueAt": "2026-12-22T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "135",
    "platform": "youtube",
    "dueAt": "2026-12-22T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "136",
    "platform": "youtube",
    "dueAt": "2026-12-23T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "137",
    "platform": "youtube",
    "dueAt": "2026-12-23T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "138",
    "platform": "youtube",
    "dueAt": "2026-12-24T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "139",
    "platform": "youtube",
    "dueAt": "2026-12-24T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "140",
    "platform": "youtube",
    "dueAt": "2026-12-25T09:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
    "id": "141",
    "platform": "youtube",
    "dueAt": "2026-12-25T13:00:00-05:00",
-   "reason": "cola de Buffer llena"
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "142",
+   "platform": "youtube",
+   "dueAt": "2026-12-26T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "143",
+   "platform": "youtube",
+   "dueAt": "2026-12-26T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "144",
+   "platform": "youtube",
+   "dueAt": "2026-12-27T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   }
  ],
  "blocked": [],
- "warnings": [],
+ "warnings": [
+  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar"
+ ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261215T135142_pre-create_8fcd0d9042d7/",
+   "file": "evidence/buffer/20261216T070822_pre-create_ed48a23e33b1/",
    "files": {
-    "account.json": "a5022a5674ae14e5d9aa45e17a3b43790fcb2f24d96ddda726c2152ccbd4b1f0",
-    "errors.json": "dafd15c75e5b58a8522333eef357b13c1259e10ffe41c0386a1822fb2ad5a1ac",
-    "open.json": "d8da22269f7bea8962fbd8fb214bca766f76c943787e3c92e554996b0cbfe208",
-    "recent.json": "a2c0051171aa0b216d36a848d78a0c617eacc167e75b8f7461e8a09cbd5d404c"
+    "account.json": "e346b38e3873ee694e825fc29ecbc3a97cb8c376e96b2706d5cb9f78979de0e3",
+    "errors.json": "0208de7101996337719cd9314749f5c9a7f0547d8554d52906b78d3a6a2bf8fb",
+    "open.json": "13e8b674e37d50cafa14cfbe4ff487ba12ca9890e284a94f83497e59fabf3a32",
+    "recent.json": "24a3766f04e8c1de9b0edb696fd7640b1fa00f7eb80d8ba25d0002eb78691882"
    },
-   "nonce": "8fcd0d9042d7",
-   "nonce_issued": "2026-12-15T13:48:45-05:00",
-   "buffer_time": "2026-12-15T13:48:50-05:00",
+   "nonce": "ed48a23e33b1",
+   "nonce_issued": "2026-12-16T07:08:10-05:00",
+   "buffer_time": "2026-12-16T07:08:17-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -237,51 +219,27 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-15T14:01:42-05:00",
+ "valid_until": "2026-12-16T07:18:22-05:00",
  "offered": [
   {
-   "id": "121",
-   "platform": "youtube",
-   "offered": "2026-12-15T13:51:42-05:00",
-   "result": {
-    "post_id": "6b218c4d775bf43bef03a169",
-    "status": "sent",
-    "at": "2026-12-15T13:52:02-05:00"
-   }
-  },
-  {
-   "id": "122",
-   "platform": "youtube",
-   "offered": "2026-12-15T13:52:02-05:00",
-   "result": {
-    "post_id": "-",
-    "status": "failed",
-    "at": "2026-12-15T13:52:10-05:00",
-    "msg": "Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
-   }
-  },
-  {
-   "id": "139",
+   "id": "142",
    "platform": "tiktok",
-   "offered": "2026-12-15T13:52:10-05:00",
+   "offered": "2026-12-16T07:08:24-05:00",
    "result": {
-    "post_id": "6b218c5ef3e0f254b8fb6fce",
+    "post_id": "6b227f3e3b90f207d6010f1c",
     "status": "scheduled",
-    "at": "2026-12-15T13:52:17-05:00"
+    "at": "2026-12-16T07:08:32-05:00"
    }
   },
   {
-   "id": "140",
+   "id": "143",
    "platform": "tiktok",
-   "offered": "2026-12-15T13:52:17-05:00",
+   "offered": "2026-12-16T07:08:32-05:00",
    "result": {
-    "post_id": "6b218c6593c5b5ab8e47641b",
+    "post_id": "6b227f44cb21e3bfd4fae2d1",
     "status": "scheduled",
-    "at": "2026-12-15T13:52:24-05:00"
+    "at": "2026-12-16T07:08:38-05:00"
    }
   }
- ],
- "stop_platforms": [
-  "youtube"
  ]
 }
