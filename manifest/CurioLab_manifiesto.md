@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-17T13:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-17T18:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -161,7 +161,7 @@ Actualizado: 2026-12-17T13:40-05:00 (America/New_York) · Costo real: US$0
 | 141 | 2026-12-16 | ¿Por qué no hay sonido en el espacio? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720040921437310222 | PASS 29.533 s -15.7 LUFS |
 | 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720273381391633678 | PASS 28.2 s -15.6 LUFS |
 | 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720335641111727373 | PASS 28.867 s -15.7 LUFS |
-| 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | — | PASS 28.833 s -15.8 LUFS |
+| 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720412116028591374 | PASS 28.833 s -15.8 LUFS |
 | 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | — | PASS 28.0 s -15.7 LUFS |
 | 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
 | 147 | 2026-12-18 | ¿Cómo quita la grasa el jabón? | PRODUCED | — | — | PASS 26.067 s -15.8 LUFS |

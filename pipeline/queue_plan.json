@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-17T13:40:18-05:00",
+ "generated": "2026-12-17T18:40:15-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 5,
- "free_after_plan": 4,
+ "occupied": 4,
+ "free_after_plan": 5,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
@@ -16,8 +16,8 @@
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -179,16 +179,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261217T134018_confirm_1796657e926b/",
+   "file": "evidence/buffer/20261217T184015_confirm_e4874dd28730/",
    "files": {
-    "account.json": "0999c6b8af0ff69bdf4888d8e6d41b1a6c2746fbcd2ac6518148f4fe192a1428",
-    "errors.json": "d296a34130e35f01839b6cb484abd03d71520431c1b2758115db7430ac65fcec",
-    "open.json": "e61bd5f93357418c99fdf4d7b334fc90a2be10b880587dda85c3d352e095eaea",
-    "recent.json": "80522f06f8e0a7454980bbdbe8f9f530a203d32fd5ac68f55566b6b54d280a0d"
+    "account.json": "c41f643d19cd689fd5cc9457a2957785b1be69b6341fe6620cbaf7b2f193ec3d",
+    "errors.json": "766c344815e8054c0c56921283334dc412ad2a7f479fb416c5516ef489081b62",
+    "open.json": "9c78f3f90f8ca12c8ab4374d691bbc3f4576c766d6d452fb2b6c7882f6908005",
+    "recent.json": "8705e26c48d6466479576c37b64298e8d554100514ad52db87367689c54f9c95"
    },
-   "nonce": "1796657e926b",
-   "nonce_issued": "2026-12-17T13:40:04-05:00",
-   "buffer_time": "2026-12-17T13:40:10-05:00",
+   "nonce": "e4874dd28730",
+   "nonce_issued": "2026-12-17T18:39:59-05:00",
+   "buffer_time": "2026-12-17T18:40:05-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
