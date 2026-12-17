@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué el agua sola no quita la grasa de tus manos?",
+  "start": 0.0,
+  "end": 2.923
+ },
+ {
+  "i": 1,
+  "text": "La grasa no se mezcla con el agua.",
+  "start": 3.173,
+  "end": 5.221
+ },
+ {
+  "i": 2,
+  "text": "El jabón tiene moléculas con dos extremos distintos.",
+  "start": 5.471,
+  "end": 8.436
+ },
+ {
+  "i": 3,
+  "text": "Una cabeza atrae el agua y una cola prefiere la grasa.",
+  "start": 8.686,
+  "end": 11.737
+ },
+ {
+  "i": 4,
+  "text": "Las colas se meten en la grasa; las cabezas quedan en el agua.",
+  "start": 11.987,
+  "end": 15.443
+ },
+ {
+  "i": 5,
+  "text": "Así rodean la gotita de grasa y forman esferas llamadas micelas.",
+  "start": 15.693,
+  "end": 19.49
+ },
+ {
+  "i": 6,
+  "text": "Al enjuagar, el agua arrastra esas esferas con la grasa.",
+  "start": 19.74,
+  "end": 22.897
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir más ciencia.",
+  "start": 23.147,
+  "end": 25.089
+ }
+]

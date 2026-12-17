@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-16T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-17T06:56-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 216
-- **PRODUCED**: 23
+- **PLANNED**: 213
+- **PRODUCED**: 26
 - **PUBLISHED**: 121
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -162,6 +162,9 @@ Actualizado: 2026-12-16T18:40-05:00 (America/New_York) · Costo real: US$0
 | 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | — | PASS 28.2 s -15.6 LUFS |
 | 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | — | PASS 28.867 s -15.7 LUFS |
 | 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | — | PASS 28.833 s -15.8 LUFS |
+| 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | — | PASS 28.0 s -15.7 LUFS |
+| 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
+| 147 | 2026-12-18 | ¿Cómo quita la grasa el jabón? | PRODUCED | — | — | PASS 26.067 s -15.8 LUFS |
 
 ## Calendario completo
 
@@ -309,9 +312,9 @@ Actualizado: 2026-12-16T18:40-05:00 (America/New_York) · Costo real: US$0
 - 142 · 2026-12-17 · Mecanismo · ¿Cómo cocina parejo un horno de convección? · PRODUCED
 - 143 · 2026-12-17 · Mecanismo · ¿Cómo dispara una cámara de fotos con temporizador? · PRODUCED
 - 144 · 2026-12-17 · Ciencia · ¿Por qué se pone café una manzana cortada? · PRODUCED
-- 145 · 2026-12-18 · Mecanismo · ¿Cómo entrega el producto una máquina expendedora? · PLANNED
-- 146 · 2026-12-18 · Mecanismo · ¿Cómo cobra un peaje sin detenerte? · PLANNED
-- 147 · 2026-12-18 · Ciencia · ¿Cómo quita la grasa el jabón? · PLANNED
+- 145 · 2026-12-18 · Mecanismo · ¿Cómo entrega el producto una máquina expendedora? · PRODUCED
+- 146 · 2026-12-18 · Mecanismo · ¿Cómo cobra un peaje sin detenerte? · PRODUCED
+- 147 · 2026-12-18 · Ciencia · ¿Cómo quita la grasa el jabón? · PRODUCED
 - 148 · 2026-12-19 · Mecanismo · ¿Cómo mide la fiebre un termómetro de oído? · PLANNED
 - 149 · 2026-12-19 · Mecanismo · ¿Cómo corta el pasto una podadora? · PLANNED
 - 150 · 2026-12-19 · Ciencia · ¿Por qué los flamencos son rosados? · PLANNED
