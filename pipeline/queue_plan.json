@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-17T06:56:31-05:00",
+ "generated": "2026-12-17T13:40:18-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 9,
- "free_after_plan": 0,
+ "occupied": 5,
+ "free_after_plan": 4,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
-   "sent": 0,
+   "scheduled": 0,
+   "sent": 1,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 3,
-   "sent": 0,
+   "scheduled": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   }
@@ -32,6 +32,12 @@
    "id": "122",
    "platform": "youtube",
    "dueAt": "2026-12-15T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "125",
+   "platform": "youtube",
+   "dueAt": "2026-12-17T13:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
@@ -169,21 +175,20 @@
  ],
  "blocked": [],
  "warnings": [
-  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar",
-  "COLISIÓN YT ['6b22ee6c7c74b730ef27ba5d', '6b203baec797583a60ceda31', '6b207efb48a3319c5506167c']: >2 YouTube en 24 h móviles (prueba en seco); no se edita nada, decide el dueño"
+  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar"
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261217T065631_confirm_7488deb24f32/",
+   "file": "evidence/buffer/20261217T134018_confirm_1796657e926b/",
    "files": {
-    "account.json": "58f504e92e0fc99dafb088a142704f6c72f9dc2f453f2b01a7472353da35c438",
-    "errors.json": "7ef8b819dde93974c89865e1c1b11258e619e4026ad9c31b5cdeee16900e18f8",
-    "open.json": "1d1bcc588e365411d859884c7ca85b5edb72a1c4c1a7fc59057dbbdbee188f4f",
-    "recent.json": "1d9b70865e528d4457f80d725d593b623cbcecd6d4304f1b903a36135ac0795a"
+    "account.json": "0999c6b8af0ff69bdf4888d8e6d41b1a6c2746fbcd2ac6518148f4fe192a1428",
+    "errors.json": "d296a34130e35f01839b6cb484abd03d71520431c1b2758115db7430ac65fcec",
+    "open.json": "e61bd5f93357418c99fdf4d7b334fc90a2be10b880587dda85c3d352e095eaea",
+    "recent.json": "80522f06f8e0a7454980bbdbe8f9f530a203d32fd5ac68f55566b6b54d280a0d"
    },
-   "nonce": "7488deb24f32",
-   "nonce_issued": "2026-12-17T06:56:16-05:00",
-   "buffer_time": "2026-12-17T06:56:23-05:00",
+   "nonce": "1796657e926b",
+   "nonce_issued": "2026-12-17T13:40:04-05:00",
+   "buffer_time": "2026-12-17T13:40:10-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,

@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-17T06:56-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-17T13:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 213
-- **PRODUCED**: 26
-- **PUBLISHED**: 121
+- **PRODUCED**: 25
+- **PUBLISHED**: 122
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -141,7 +141,7 @@ Actualizado: 2026-12-17T06:56-05:00 (America/New_York) · Costo real: US$0
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PUBLISHED | https://www.youtube.com/shorts/MGnOYlC5V3E | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
-| 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
+| 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PUBLISHED | https://www.youtube.com/shorts/mE5ix9XhuYA | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
 | 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718185669029399822 | PASS 25.4 s -15.6 LUFS |
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
@@ -159,8 +159,8 @@ Actualizado: 2026-12-17T06:56-05:00 (America/New_York) · Costo real: US$0
 | 139 | 2026-12-16 | ¿Por qué el lavabo tiene un tubo en forma de U? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719902106278399245 | PASS 27.667 s -15.6 LUFS |
 | 140 | 2026-12-16 | ¿Cómo enfría un cuarto el aire acondicionado? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719964292849716493 | PASS 29.367 s -15.8 LUFS |
 | 141 | 2026-12-16 | ¿Por qué no hay sonido en el espacio? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720040921437310222 | PASS 29.533 s -15.7 LUFS |
-| 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | — | PASS 28.2 s -15.6 LUFS |
-| 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | — | PASS 28.867 s -15.7 LUFS |
+| 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720273381391633678 | PASS 28.2 s -15.6 LUFS |
+| 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720335641111727373 | PASS 28.867 s -15.7 LUFS |
 | 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | — | PASS 28.833 s -15.8 LUFS |
 | 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | — | PASS 28.0 s -15.7 LUFS |
 | 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
@@ -291,7 +291,7 @@ Actualizado: 2026-12-17T06:56-05:00 (America/New_York) · Costo real: US$0
 - 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PUBLISHED
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PRODUCED
 - 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PRODUCED
-- 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PRODUCED
+- 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PUBLISHED
 - 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PRODUCED
 - 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PRODUCED
 - 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PRODUCED
