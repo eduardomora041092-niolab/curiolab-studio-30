@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-18T13:40:18-05:00",
+ "generated": "2026-12-18T18:39:58-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 4,
- "free_after_plan": 5,
+ "occupied": 3,
+ "free_after_plan": 6,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
    "scheduled": 0,
-   "sent": 1,
+   "sent": 2,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -185,16 +185,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261218T134018_confirm_c0c4a0849416/",
+   "file": "evidence/buffer/20261218T183958_confirm_913b5d6cdf5d/",
    "files": {
-    "account.json": "64f972f082ed447a6b8584b7ef3058db2f6c8b3408655479eedfab004751c046",
-    "errors.json": "118b63281b7c3a423b56c98e436ce86d74c745a8a062dc610985121df1145a3e",
-    "open.json": "454ff1cffe246fea637419fb74430d2dec8afb52daa1b9ab2621af72e8d6f221",
-    "recent.json": "bf6b17f8189cd954b2853d04d2ff14a46ac0a41980e98d62ed4cf7dfe3402ada"
+    "account.json": "375eb0950791c134ca2790ac980e783c55b99aaf573bd23a131205c34b8e457d",
+    "errors.json": "a15f8319376b398da475423357fa6591af043e115b314e124c44f585d0fc03ee",
+    "open.json": "e1a6e13e2271b4a35f063d82889f9fe664a25f5be6d44b349e7a57bf44e3be84",
+    "recent.json": "de317d9157cf30dc3bd531513ce2efce30962155874478e57f4b401cb02b47c0"
    },
-   "nonce": "c0c4a0849416",
-   "nonce_issued": "2026-12-18T13:40:06-05:00",
-   "buffer_time": "2026-12-18T13:40:11-05:00",
+   "nonce": "913b5d6cdf5d",
+   "nonce_issued": "2026-12-18T18:39:44-05:00",
+   "buffer_time": "2026-12-18T18:39:49-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -238,21 +238,5 @@
    "ok": true
   }
  ],
- "pending": [],
- "manual_reconciliation": {
-  "verified_at": "2026-12-18T15:51:04-05:00",
-  "source": "YouTube: lista pública de Shorts de CurioLab Studio 30",
-  "published": [
-   {
-    "id": "122",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/shorts/UT0kf-doOls"
-   },
-   {
-    "id": "126",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/shorts/hCahWBo0x00"
-   }
-  ]
- }
+ "pending": []
 }

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T13:40-05:00",
+ "actualizado": "2026-12-18T18:40-05:00",
  "estados": {
-  "PUBLISHED": 123,
-  "PRODUCED": 27,
+  "PUBLISHED": 125,
+  "PRODUCED": 25,
   "PLANNED": 210
  },
  "costo_real_usd": 0,
@@ -13086,7 +13086,7 @@
    "fecha": "2026-12-10",
    "titulo": "¿Cómo pesa una báscula digital?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b19a13e9b452ce02f657135",
@@ -13095,11 +13095,11 @@
      "recorded": "2026-12-10T13:41:56-05:00"
     },
     "youtube": {
-     "post_id": "6b1ddccfbee0e9daaeab7f46",
-     "status": "error",
-     "url": "",
-     "recorded": "2026-12-15T13:48:16-05:00",
-     "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+     "post_id": "UT0kf-doOls",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/UT0kf-doOls",
+     "recorded": "2026-12-18T15:51:04-05:00",
+     "source": "youtube_studio"
     }
    },
    "qa": {
@@ -13794,13 +13794,20 @@
    "fecha": "2026-12-11",
    "titulo": "¿Cómo se forman las estalactitas?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1af30fb77b51842b131ede",
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718185669029399822",
      "recorded": "2026-12-11T18:42:38-05:00"
+    },
+    "youtube": {
+     "post_id": "hCahWBo0x00",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/hCahWBo0x00",
+     "recorded": "2026-12-18T15:51:04-05:00",
+     "source": "youtube_studio"
     }
    },
    "qa": {
@@ -17641,9 +17648,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b23cdde71e4246966908bc9",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-17T06:56:16-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7720783159914220813",
+     "recorded": "2026-12-18T18:39:05-05:00"
     }
    },
    "qa": {
