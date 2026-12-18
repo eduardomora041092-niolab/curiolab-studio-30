@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T07:04-05:00",
+ "actualizado": "2026-12-18T13:40-05:00",
  "estados": {
-  "PUBLISHED": 122,
-  "PRODUCED": 28,
+  "PUBLISHED": 123,
+  "PRODUCED": 27,
   "PLANNED": 210
  },
  "costo_real_usd": 0,
@@ -13262,7 +13262,7 @@
    "fecha": "2026-12-10",
    "titulo": "¿Por qué sopla el viento?",
    "categoria": "Ciencia",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b19a14408e9220ac46c5ed0",
@@ -13272,9 +13272,9 @@
     },
     "youtube": {
      "post_id": "6b1f2ebc4e5641fbccf0f686",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-13T18:48:14-05:00"
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/wwci07DqqDw",
+     "recorded": "2026-12-18T13:39:25-05:00"
     }
    },
    "qa": {
@@ -17255,9 +17255,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b23cdd1b29988b5a566e2f2",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-17T06:56:04-05:00"
+     "status": "sent",
+     "url": "https://www.tiktok.com/@curiolabstudio30/video/7720644269995805965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "recorded": "2026-12-18T13:39:25-05:00"
     }
    },
    "qa": {
@@ -17448,9 +17448,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b23cdd81dcdc9d0363d9a25",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-17T06:56:10-05:00"
+     "status": "sent",
+     "url": "https://www.tiktok.com/@curiolabstudio30/video/7720706473025686815?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "recorded": "2026-12-18T13:39:25-05:00"
     }
    },
    "qa": {

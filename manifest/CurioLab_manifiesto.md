@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-18T07:04-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-18T13:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 210
-- **PRODUCED**: 28
-- **PUBLISHED**: 122
+- **PRODUCED**: 27
+- **PUBLISHED**: 123
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -140,7 +140,7 @@ Actualizado: 2026-12-18T07:04-05:00 (America/New_York) · Costo real: US$0
 | 120 | 2026-12-09 | ¿Por qué se tapan los oídos en un avión? | PUBLISHED | https://www.youtube.com/shorts/eURBao95hN0 | https://tiktok.com/@curiolabstudio30/video/7717443236675046669 | PASS 26.233 s -15.9 LUFS |
 | 121 | 2026-12-10 | ¿Cómo corta una rasuradora eléctrica? | PUBLISHED | https://www.youtube.com/shorts/MGnOYlC5V3E | https://tiktok.com/@curiolabstudio30/video/7717675700890684686 | PASS 26.1 s -15.7 LUFS |
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
-| 123 | 2026-12-10 | ¿Por qué sopla el viento? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
+| 123 | 2026-12-10 | ¿Por qué sopla el viento? | PUBLISHED | https://www.youtube.com/shorts/wwci07DqqDw | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PUBLISHED | https://www.youtube.com/shorts/mE5ix9XhuYA | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
 | 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718185669029399822 | PASS 25.4 s -15.6 LUFS |
@@ -162,8 +162,8 @@ Actualizado: 2026-12-18T07:04-05:00 (America/New_York) · Costo real: US$0
 | 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720273381391633678 | PASS 28.2 s -15.6 LUFS |
 | 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720335641111727373 | PASS 28.867 s -15.7 LUFS |
 | 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720412116028591374 | PASS 28.833 s -15.8 LUFS |
-| 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | — | PASS 28.0 s -15.7 LUFS |
-| 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
+| 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | https://www.tiktok.com/@curiolabstudio30/video/7720644269995805965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 28.0 s -15.7 LUFS |
+| 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | https://www.tiktok.com/@curiolabstudio30/video/7720706473025686815?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 28.067 s -15.6 LUFS |
 | 147 | 2026-12-18 | ¿Cómo quita la grasa el jabón? | PRODUCED | — | — | PASS 26.067 s -15.8 LUFS |
 | 148 | 2026-12-19 | ¿Cómo mide la fiebre un termómetro de oído? | PRODUCED | — | — | PASS 29.167 s -15.9 LUFS |
 | 149 | 2026-12-19 | ¿Cómo corta el pasto una podadora? | PRODUCED | — | — | PASS 29.567 s -15.8 LUFS |
@@ -293,7 +293,7 @@ Actualizado: 2026-12-18T07:04-05:00 (America/New_York) · Costo real: US$0
 - 120 · 2026-12-09 · Ciencia · ¿Por qué se tapan los oídos en un avión? · PUBLISHED
 - 121 · 2026-12-10 · Mecanismo · ¿Cómo corta una rasuradora eléctrica? · PUBLISHED
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PRODUCED
-- 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PRODUCED
+- 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PUBLISHED
 - 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PUBLISHED
 - 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PRODUCED
 - 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PRODUCED
