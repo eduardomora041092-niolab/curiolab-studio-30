@@ -29,21 +29,9 @@
  "create": [],
  "waiting": [
   {
-   "id": "122",
-   "platform": "youtube",
-   "dueAt": "2026-12-15T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
    "id": "125",
    "platform": "youtube",
    "dueAt": "2026-12-17T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "126",
-   "platform": "youtube",
-   "dueAt": "2026-12-18T09:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
@@ -250,5 +238,21 @@
    "ok": true
   }
  ],
- "pending": []
+ "pending": [],
+ "manual_reconciliation": {
+  "verified_at": "2026-12-18T15:51:04-05:00",
+  "source": "YouTube: lista pública de Shorts de CurioLab Studio 30",
+  "published": [
+   {
+    "id": "122",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/UT0kf-doOls"
+   },
+   {
+    "id": "126",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/hCahWBo0x00"
+   }
+  ]
+ }
 }
