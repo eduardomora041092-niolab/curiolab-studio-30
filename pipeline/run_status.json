@@ -1,5 +1,46 @@
 {
  "run_id": "00fd5d",
  "started": "2026-12-18T06:38:29-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 4/10, crear 0, en espera 24",
+   "at": "2026-12-18T06:39:05-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "19 posts capturados",
+   "at": "2026-12-18T06:39:31-05:00"
+  },
+  "production_148": {
+   "status": "PASS",
+   "msg": "29.167 s",
+   "at": "2026-12-18T06:47:40-05:00"
+  },
+  "production_149": {
+   "status": "PASS",
+   "msg": "29.567 s",
+   "at": "2026-12-18T06:51:34-05:00"
+  },
+  "production_150": {
+   "status": "PASS",
+   "msg": "27.133 s",
+   "at": "2026-12-18T06:55:06-05:00"
+  },
+  "pre-create": {
+   "status": "PASS",
+   "msg": "ocupados 4/10, crear 3, en espera 27",
+   "at": "2026-12-18T07:03:23-05:00"
+  },
+  "scheduling": {
+   "status": "PASS",
+   "msg": "3 creados y registrados de 3 autorizados",
+   "at": "2026-12-18T07:03:45-05:00"
+  },
+  "confirm": {
+   "status": "PASS",
+   "msg": "ocupados 7/10, crear 0, en espera 27",
+   "at": "2026-12-18T07:03:59-05:00"
+  }
+ }
 }

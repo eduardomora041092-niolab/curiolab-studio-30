@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué el pasto queda parejo después de pasar la podadora?",
+  "start": 0.0,
+  "end": 3.221
+ },
+ {
+  "i": 1,
+  "text": "Debajo de la podadora gira una cuchilla horizontal muy afilada.",
+  "start": 3.471,
+  "end": 7.077
+ },
+ {
+  "i": 2,
+  "text": "Un motor la hace girar miles de veces por minuto.",
+  "start": 7.327,
+  "end": 9.972
+ },
+ {
+  "i": 3,
+  "text": "No corta como unas tijeras: cortan las puntas de la cuchilla.",
+  "start": 10.222,
+  "end": 13.742
+ },
+ {
+  "i": 4,
+  "text": "Golpean cada hoja de pasto tan rápido que la cortan al chocar.",
+  "start": 13.992,
+  "end": 17.491
+ },
+ {
+  "i": 5,
+  "text": "La cuchilla gira siempre a la misma altura, así todo queda parejo.",
+  "start": 17.741,
+  "end": 21.453
+ },
+ {
+  "i": 6,
+  "text": "Una carcasa frena lo que sale volando y lleva los recortes a una bolsa.",
+  "start": 21.703,
+  "end": 25.671
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 25.921,
+  "end": 28.587
+ }
+]

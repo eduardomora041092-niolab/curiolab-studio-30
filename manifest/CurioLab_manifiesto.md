@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-17T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-18T07:04-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 213
-- **PRODUCED**: 25
+- **PLANNED**: 210
+- **PRODUCED**: 28
 - **PUBLISHED**: 122
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -165,6 +165,9 @@ Actualizado: 2026-12-17T18:40-05:00 (America/New_York) · Costo real: US$0
 | 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | — | PASS 28.0 s -15.7 LUFS |
 | 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | — | PASS 28.067 s -15.6 LUFS |
 | 147 | 2026-12-18 | ¿Cómo quita la grasa el jabón? | PRODUCED | — | — | PASS 26.067 s -15.8 LUFS |
+| 148 | 2026-12-19 | ¿Cómo mide la fiebre un termómetro de oído? | PRODUCED | — | — | PASS 29.167 s -15.9 LUFS |
+| 149 | 2026-12-19 | ¿Cómo corta el pasto una podadora? | PRODUCED | — | — | PASS 29.567 s -15.8 LUFS |
+| 150 | 2026-12-19 | ¿Por qué los flamencos son rosados? | PRODUCED | — | — | PASS 27.133 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -315,9 +318,9 @@ Actualizado: 2026-12-17T18:40-05:00 (America/New_York) · Costo real: US$0
 - 145 · 2026-12-18 · Mecanismo · ¿Cómo entrega el producto una máquina expendedora? · PRODUCED
 - 146 · 2026-12-18 · Mecanismo · ¿Cómo cobra un peaje sin detenerte? · PRODUCED
 - 147 · 2026-12-18 · Ciencia · ¿Cómo quita la grasa el jabón? · PRODUCED
-- 148 · 2026-12-19 · Mecanismo · ¿Cómo mide la fiebre un termómetro de oído? · PLANNED
-- 149 · 2026-12-19 · Mecanismo · ¿Cómo corta el pasto una podadora? · PLANNED
-- 150 · 2026-12-19 · Ciencia · ¿Por qué los flamencos son rosados? · PLANNED
+- 148 · 2026-12-19 · Mecanismo · ¿Cómo mide la fiebre un termómetro de oído? · PRODUCED
+- 149 · 2026-12-19 · Mecanismo · ¿Cómo corta el pasto una podadora? · PRODUCED
+- 150 · 2026-12-19 · Ciencia · ¿Por qué los flamencos son rosados? · PRODUCED
 - 151 · 2026-12-20 · Mecanismo · ¿Cómo vuela un helicóptero? · PLANNED
 - 152 · 2026-12-20 · Mecanismo · ¿Cómo alisa el pelo una plancha de cabello? · PLANNED
 - 153 · 2026-12-20 · Ciencia · ¿Por qué jadean los perros? · PLANNED

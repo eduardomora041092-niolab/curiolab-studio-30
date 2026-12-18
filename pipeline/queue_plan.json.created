@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-17T06:55:53-05:00",
+ "generated": "2026-12-18T07:03:23-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 6,
- "free_after_plan": 0,
+ "occupied": 4,
+ "free_after_plan": 2,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 2,
+   "scheduled": 1,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "145",
+   "id": "148",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-18T09:00:00-05:00",
-   "text": "¿Cómo entrega el producto una máquina expendedora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-19T09:00:00-05:00",
+   "text": "¿Cómo mide la fiebre un termómetro de oído?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-145/CurioLab_145.mp4",
-    "title": "CurioLab_145.mp4",
-    "thumbnailOffset": 2709
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-148/CurioLab_148.mp4",
+    "title": "CurioLab_148.mp4",
+    "thumbnailOffset": 3477
    },
    "metadata": {
     "tiktok": {
@@ -47,17 +47,17 @@
    }
   },
   {
-   "id": "146",
+   "id": "149",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-18T13:00:00-05:00",
-   "text": "¿Cómo cobra un peaje sin detenerte?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-19T13:00:00-05:00",
+   "text": "¿Cómo corta el pasto una podadora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-146/CurioLab_146.mp4",
-    "title": "CurioLab_146.mp4",
-    "thumbnailOffset": 2687
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-149/CurioLab_149.mp4",
+    "title": "CurioLab_149.mp4",
+    "thumbnailOffset": 3071
    },
    "metadata": {
     "tiktok": {
@@ -66,17 +66,17 @@
    }
   },
   {
-   "id": "147",
+   "id": "150",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-18T18:00:00-05:00",
-   "text": "¿Cómo quita la grasa el jabón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-19T18:00:00-05:00",
+   "text": "¿Por qué los flamencos son rosados?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-147/CurioLab_147.mp4",
-    "title": "CurioLab_147.mp4",
-    "thumbnailOffset": 2773
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-150/CurioLab_150.mp4",
+    "title": "CurioLab_150.mp4",
+    "thumbnailOffset": 3050
    },
    "metadata": {
     "tiktok": {
@@ -90,6 +90,12 @@
    "id": "122",
    "platform": "youtube",
    "dueAt": "2026-12-15T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "125",
+   "platform": "youtube",
+   "dueAt": "2026-12-17T13:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
@@ -223,25 +229,42 @@
    "platform": "youtube",
    "dueAt": "2026-12-28T13:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "148",
+   "platform": "youtube",
+   "dueAt": "2026-12-29T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "149",
+   "platform": "youtube",
+   "dueAt": "2026-12-29T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "150",
+   "platform": "youtube",
+   "dueAt": "2026-12-30T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   }
  ],
  "blocked": [],
  "warnings": [
-  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar",
-  "COLISIÓN YT ['6b22ee6c7c74b730ef27ba5d', '6b203baec797583a60ceda31', '6b207efb48a3319c5506167c']: >2 YouTube en 24 h móviles (prueba en seco); no se edita nada, decide el dueño"
+  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar"
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261217T065553_pre-create_03724567370c/",
+   "file": "evidence/buffer/20261218T070323_pre-create_3e1eb463dc2d/",
    "files": {
-    "account.json": "5af1d17810353d9e9990d4a6d62b79df22737e2b2fba9ac3cf0a8c5584cbef3e",
-    "errors.json": "adec4212d0982fe8650560ff06ba716c8f5a5e859168e25ea0681836ea611bbd",
-    "open.json": "bb199b3e2cfa67726fc7a3b093d6780c72f95233dab10221545d1279be83c6a8",
-    "recent.json": "837a2085bc16cc2e14ad406756021e0701ccb592c9d98dbfd34659b1f7b50a78"
+    "account.json": "75c958da53852bbd97cf68316ae8b5eff8effef6e6c2859b16f6863a16e902a2",
+    "errors.json": "4dfe2a3c7c2aeb90653862fb99359a6bd4726d861b946fbed9d314b94b3ce654",
+    "open.json": "03feea8318d757196d01dbd8e090ceb8b13decedfcc5d8a4e6d440ebd5fb48a3",
+    "recent.json": "ff8805f694b844f94b4f1e638e29db93f65ac7dfac15224f8013f0fd23cc702b"
    },
-   "nonce": "03724567370c",
-   "nonce_issued": "2026-12-17T06:55:38-05:00",
-   "buffer_time": "2026-12-17T06:55:44-05:00",
+   "nonce": "3e1eb463dc2d",
+   "nonce_issued": "2026-12-18T07:03:09-05:00",
+   "buffer_time": "2026-12-18T07:03:14-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -251,36 +274,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-17T07:05:53-05:00",
+ "valid_until": "2026-12-18T07:13:23-05:00",
  "offered": [
   {
-   "id": "145",
+   "id": "148",
    "platform": "tiktok",
-   "offered": "2026-12-17T06:55:55-05:00",
+   "offered": "2026-12-18T07:03:28-05:00",
    "result": {
-    "post_id": "6b23cdd1b29988b5a566e2f2",
+    "post_id": "6b252114897aab219c57f98b",
     "status": "scheduled",
-    "at": "2026-12-17T06:56:04-05:00"
+    "at": "2026-12-18T07:03:34-05:00"
    }
   },
   {
-   "id": "146",
+   "id": "149",
    "platform": "tiktok",
-   "offered": "2026-12-17T06:56:04-05:00",
+   "offered": "2026-12-18T07:03:34-05:00",
    "result": {
-    "post_id": "6b23cdd81dcdc9d0363d9a25",
+    "post_id": "6b25211a897aab219c57fbe7",
     "status": "scheduled",
-    "at": "2026-12-17T06:56:10-05:00"
+    "at": "2026-12-18T07:03:39-05:00"
    }
   },
   {
-   "id": "147",
+   "id": "150",
    "platform": "tiktok",
-   "offered": "2026-12-17T06:56:10-05:00",
+   "offered": "2026-12-18T07:03:39-05:00",
    "result": {
-    "post_id": "6b23cdde71e4246966908bc9",
+    "post_id": "6b25211f18f908a548cfb5ed",
     "status": "scheduled",
-    "at": "2026-12-17T06:56:16-05:00"
+    "at": "2026-12-18T07:03:45-05:00"
    }
   }
  ]
