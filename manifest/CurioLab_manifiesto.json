@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:40-05:00",
+ "actualizado": "2026-12-19T18:40-05:00",
  "estados": {
   "PUBLISHED": 125,
   "PRODUCED": 28,
@@ -18233,9 +18233,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b25211f18f908a548cfb5ed",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-18T07:03:45-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721154250381724942",
+     "recorded": "2026-12-19T18:39:07-05:00"
     }
    },
    "qa": {
