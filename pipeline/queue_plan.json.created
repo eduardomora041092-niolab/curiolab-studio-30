@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-18T07:03:23-05:00",
+ "generated": "2026-12-19T06:58:19-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 4,
- "free_after_plan": 2,
+ "occupied": 3,
+ "free_after_plan": 3,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
-   "scheduled": 1,
+   "scheduled": 0,
    "sent": 0,
    "limit": null,
    "isAtLimit": null
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "148",
+   "id": "151",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-19T09:00:00-05:00",
-   "text": "¿Cómo mide la fiebre un termómetro de oído?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-20T09:00:00-05:00",
+   "text": "¿Cómo vuela un helicóptero?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-148/CurioLab_148.mp4",
-    "title": "CurioLab_148.mp4",
-    "thumbnailOffset": 3477
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-151/CurioLab_151.mp4",
+    "title": "CurioLab_151.mp4",
+    "thumbnailOffset": 2666
    },
    "metadata": {
     "tiktok": {
@@ -47,17 +47,17 @@
    }
   },
   {
-   "id": "149",
+   "id": "152",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-19T13:00:00-05:00",
-   "text": "¿Cómo corta el pasto una podadora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-20T13:00:00-05:00",
+   "text": "¿Cómo alisa el pelo una plancha de cabello?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-149/CurioLab_149.mp4",
-    "title": "CurioLab_149.mp4",
-    "thumbnailOffset": 3071
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-152/CurioLab_152.mp4",
+    "title": "CurioLab_152.mp4",
+    "thumbnailOffset": 3135
    },
    "metadata": {
     "tiktok": {
@@ -66,17 +66,17 @@
    }
   },
   {
-   "id": "150",
+   "id": "153",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-19T18:00:00-05:00",
-   "text": "¿Por qué los flamencos son rosados?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-20T18:00:00-05:00",
+   "text": "¿Por qué jadean los perros?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-150/CurioLab_150.mp4",
-    "title": "CurioLab_150.mp4",
-    "thumbnailOffset": 3050
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-153/CurioLab_153.mp4",
+    "title": "CurioLab_153.mp4",
+    "thumbnailOffset": 3114
    },
    "metadata": {
     "tiktok": {
@@ -87,21 +87,9 @@
  ],
  "waiting": [
   {
-   "id": "122",
-   "platform": "youtube",
-   "dueAt": "2026-12-15T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
    "id": "125",
    "platform": "youtube",
    "dueAt": "2026-12-17T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "126",
-   "platform": "youtube",
-   "dueAt": "2026-12-18T09:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   },
   {
@@ -247,6 +235,24 @@
    "platform": "youtube",
    "dueAt": "2026-12-30T09:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "151",
+   "platform": "youtube",
+   "dueAt": "2026-12-30T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "152",
+   "platform": "youtube",
+   "dueAt": "2026-12-31T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "153",
+   "platform": "youtube",
+   "dueAt": "2026-12-31T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   }
  ],
  "blocked": [],
@@ -255,16 +261,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261218T070323_pre-create_3e1eb463dc2d/",
+   "file": "evidence/buffer/20261219T065819_pre-create_d9bdcd58d3cd/",
    "files": {
-    "account.json": "75c958da53852bbd97cf68316ae8b5eff8effef6e6c2859b16f6863a16e902a2",
-    "errors.json": "4dfe2a3c7c2aeb90653862fb99359a6bd4726d861b946fbed9d314b94b3ce654",
-    "open.json": "03feea8318d757196d01dbd8e090ceb8b13decedfcc5d8a4e6d440ebd5fb48a3",
-    "recent.json": "ff8805f694b844f94b4f1e638e29db93f65ac7dfac15224f8013f0fd23cc702b"
+    "account.json": "c45f1109aace5e6115982b9032f142e36dff0fbca7bac91407882d92b2d41936",
+    "errors.json": "ed10ec5c4def2bd9abe938cc87e821e4c2b11ead08a11d797fbd271d87cbf1d5",
+    "open.json": "c53e9c25be76fc77fd2f6c5d360d6185d9dc4196b191469f2a4ba5f3b5b1c56a",
+    "recent.json": "a1ce863281c17b72f3c7798e81ac54ee2bf93288726e4a5db8563953b68eb0d4"
    },
-   "nonce": "3e1eb463dc2d",
-   "nonce_issued": "2026-12-18T07:03:09-05:00",
-   "buffer_time": "2026-12-18T07:03:14-05:00",
+   "nonce": "d9bdcd58d3cd",
+   "nonce_issued": "2026-12-19T06:58:04-05:00",
+   "buffer_time": "2026-12-19T06:58:10-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -274,36 +280,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-18T07:13:23-05:00",
+ "valid_until": "2026-12-19T07:08:19-05:00",
  "offered": [
   {
-   "id": "148",
+   "id": "151",
    "platform": "tiktok",
-   "offered": "2026-12-18T07:03:28-05:00",
+   "offered": "2026-12-19T06:58:21-05:00",
    "result": {
-    "post_id": "6b252114897aab219c57f98b",
+    "post_id": "6b267161b69b913abbc32120",
     "status": "scheduled",
-    "at": "2026-12-18T07:03:34-05:00"
+    "at": "2026-12-19T06:58:27-05:00"
    }
   },
   {
-   "id": "149",
+   "id": "152",
    "platform": "tiktok",
-   "offered": "2026-12-18T07:03:34-05:00",
+   "offered": "2026-12-19T06:58:27-05:00",
    "result": {
-    "post_id": "6b25211a897aab219c57fbe7",
+    "post_id": "6b267167b69b913abbc32177",
     "status": "scheduled",
-    "at": "2026-12-18T07:03:39-05:00"
+    "at": "2026-12-19T06:58:33-05:00"
    }
   },
   {
-   "id": "150",
+   "id": "153",
    "platform": "tiktok",
-   "offered": "2026-12-18T07:03:39-05:00",
+   "offered": "2026-12-19T06:58:33-05:00",
    "result": {
-    "post_id": "6b25211f18f908a548cfb5ed",
+    "post_id": "6b26716ca35e6e409dc00155",
     "status": "scheduled",
-    "at": "2026-12-18T07:03:45-05:00"
+    "at": "2026-12-19T06:58:39-05:00"
    }
   }
  ]

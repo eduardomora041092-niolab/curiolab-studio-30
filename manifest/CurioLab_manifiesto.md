@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-18T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-19T06:58-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 210
-- **PRODUCED**: 25
+- **PLANNED**: 207
+- **PRODUCED**: 28
 - **PUBLISHED**: 125
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -168,6 +168,9 @@ Actualizado: 2026-12-18T18:40-05:00 (America/New_York) · Costo real: US$0
 | 148 | 2026-12-19 | ¿Cómo mide la fiebre un termómetro de oído? | PRODUCED | — | — | PASS 29.167 s -15.9 LUFS |
 | 149 | 2026-12-19 | ¿Cómo corta el pasto una podadora? | PRODUCED | — | — | PASS 29.567 s -15.8 LUFS |
 | 150 | 2026-12-19 | ¿Por qué los flamencos son rosados? | PRODUCED | — | — | PASS 27.133 s -15.7 LUFS |
+| 151 | 2026-12-20 | ¿Cómo vuela un helicóptero? | PRODUCED | — | — | PASS 26.567 s -15.9 LUFS |
+| 152 | 2026-12-20 | ¿Cómo alisa el pelo una plancha de cabello? | PRODUCED | — | — | PASS 27.033 s -15.8 LUFS |
+| 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | — | PASS 25.567 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -321,9 +324,9 @@ Actualizado: 2026-12-18T18:40-05:00 (America/New_York) · Costo real: US$0
 - 148 · 2026-12-19 · Mecanismo · ¿Cómo mide la fiebre un termómetro de oído? · PRODUCED
 - 149 · 2026-12-19 · Mecanismo · ¿Cómo corta el pasto una podadora? · PRODUCED
 - 150 · 2026-12-19 · Ciencia · ¿Por qué los flamencos son rosados? · PRODUCED
-- 151 · 2026-12-20 · Mecanismo · ¿Cómo vuela un helicóptero? · PLANNED
-- 152 · 2026-12-20 · Mecanismo · ¿Cómo alisa el pelo una plancha de cabello? · PLANNED
-- 153 · 2026-12-20 · Ciencia · ¿Por qué jadean los perros? · PLANNED
+- 151 · 2026-12-20 · Mecanismo · ¿Cómo vuela un helicóptero? · PRODUCED
+- 152 · 2026-12-20 · Mecanismo · ¿Cómo alisa el pelo una plancha de cabello? · PRODUCED
+- 153 · 2026-12-20 · Ciencia · ¿Por qué jadean los perros? · PRODUCED
 - 154 · 2026-12-21 · Mecanismo · ¿Cómo gira un cubo de colores sin desarmarse? · PLANNED
 - 155 · 2026-12-21 · Mecanismo · ¿Por qué se baja el interruptor diferencial? · PLANNED
 - 156 · 2026-12-21 · Ciencia · ¿Por qué se arruga la piel en el agua? · PLANNED
