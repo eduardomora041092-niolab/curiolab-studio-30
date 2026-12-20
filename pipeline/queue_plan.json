@@ -29,30 +29,6 @@
  "create": [],
  "waiting": [
   {
-   "id": "125",
-   "platform": "youtube",
-   "dueAt": "2026-12-17T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "127",
-   "platform": "youtube",
-   "dueAt": "2026-12-18T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "128",
-   "platform": "youtube",
-   "dueAt": "2026-12-19T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "129",
-   "platform": "youtube",
-   "dueAt": "2026-12-19T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
    "id": "130",
    "platform": "youtube",
    "dueAt": "2026-12-20T09:00:00-05:00",
@@ -274,5 +250,35 @@
    "ok": true
   }
  ],
- "pending": []
+ "pending": [],
+ "manual_reconciliation": {
+  "verified_at": "2026-12-20T20:44:45.439Z",
+  "source": "YouTube Studio · confirmaciones de programación de CurioLab Studio 30",
+  "scheduled": [
+   {
+    "id": "125",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/uYHg9rZsCvs",
+    "dueAt": "2026-12-21T15:00:00-05:00"
+   },
+   {
+    "id": "127",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/h3evQwi-a3s",
+    "dueAt": "2026-12-22T15:00:00-05:00"
+   },
+   {
+    "id": "128",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/OcjFa02ffIc",
+    "dueAt": "2026-12-23T15:00:00-05:00"
+   },
+   {
+    "id": "129",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/VWD26acYFpA",
+    "dueAt": "2026-12-24T15:00:00-05:00"
+   }
+  ]
+ }
 }
