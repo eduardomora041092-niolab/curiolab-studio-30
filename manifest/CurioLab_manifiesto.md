@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-20T06:58-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-20T13:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -168,8 +168,8 @@ Actualizado: 2026-12-20T06:58-05:00 (America/New_York) · Costo real: US$0
 | 148 | 2026-12-19 | ¿Cómo mide la fiebre un termómetro de oído? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721015426993376525 | PASS 29.167 s -15.9 LUFS |
 | 149 | 2026-12-19 | ¿Cómo corta el pasto una podadora? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721077251080539406 | PASS 29.567 s -15.8 LUFS |
 | 150 | 2026-12-19 | ¿Por qué los flamencos son rosados? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721154250381724942 | PASS 27.133 s -15.7 LUFS |
-| 151 | 2026-12-20 | ¿Cómo vuela un helicóptero? | PRODUCED | — | — | PASS 26.567 s -15.9 LUFS |
-| 152 | 2026-12-20 | ¿Cómo alisa el pelo una plancha de cabello? | PRODUCED | — | — | PASS 27.033 s -15.8 LUFS |
+| 151 | 2026-12-20 | ¿Cómo vuela un helicóptero? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721386193660677406 | PASS 26.567 s -15.9 LUFS |
+| 152 | 2026-12-20 | ¿Cómo alisa el pelo una plancha de cabello? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721448189601139981 | PASS 27.033 s -15.8 LUFS |
 | 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | — | PASS 25.567 s -15.7 LUFS |
 | 154 | 2026-12-21 | ¿Cómo gira un cubo de colores sin desarmarse? | PRODUCED | — | — | PASS 26.733 s -15.8 LUFS |
 | 155 | 2026-12-21 | ¿Por qué se baja el interruptor diferencial? | PRODUCED | — | — | PASS 29.3 s -15.7 LUFS |

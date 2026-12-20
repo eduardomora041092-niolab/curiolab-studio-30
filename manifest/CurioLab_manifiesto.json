@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:58-05:00",
+ "actualizado": "2026-12-20T13:40-05:00",
  "estados": {
   "PUBLISHED": 125,
   "PRODUCED": 31,
@@ -18429,9 +18429,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b267161b69b913abbc32120",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-19T06:58:27-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721386193660677406",
+     "recorded": "2026-12-20T13:39:12-05:00"
     }
    },
    "qa": {
@@ -18628,9 +18628,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b267167b69b913abbc32177",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-19T06:58:33-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721448189601139981",
+     "recorded": "2026-12-20T13:39:12-05:00"
     }
    },
    "qa": {
