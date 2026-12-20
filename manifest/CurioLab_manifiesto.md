@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-20T13:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-20T18:42-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -142,11 +142,11 @@ Actualizado: 2026-12-20T13:40-05:00 (America/New_York) · Costo real: US$0
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PUBLISHED | https://www.youtube.com/shorts/UT0kf-doOls | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PUBLISHED | https://www.youtube.com/shorts/wwci07DqqDw | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PUBLISHED | https://www.youtube.com/shorts/mE5ix9XhuYA | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
-| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
+| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | https://www.youtube.com/shorts/uYHg9rZsCvs | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PUBLISHED | https://www.youtube.com/shorts/hCahWBo0x00 | https://tiktok.com/@curiolabstudio30/video/7718185669029399822 | PASS 25.4 s -15.6 LUFS |
-| 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
-| 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
-| 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
+| 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | https://www.youtube.com/shorts/h3evQwi-a3s | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
+| 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | https://www.youtube.com/shorts/OcjFa02ffIc | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
+| 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | https://www.youtube.com/shorts/VWD26acYFpA | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
 | 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
 | 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
@@ -170,7 +170,7 @@ Actualizado: 2026-12-20T13:40-05:00 (America/New_York) · Costo real: US$0
 | 150 | 2026-12-19 | ¿Por qué los flamencos son rosados? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721154250381724942 | PASS 27.133 s -15.7 LUFS |
 | 151 | 2026-12-20 | ¿Cómo vuela un helicóptero? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721386193660677406 | PASS 26.567 s -15.9 LUFS |
 | 152 | 2026-12-20 | ¿Cómo alisa el pelo una plancha de cabello? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721448189601139981 | PASS 27.033 s -15.8 LUFS |
-| 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | — | PASS 25.567 s -15.7 LUFS |
+| 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721525430687108366 | PASS 25.567 s -15.7 LUFS |
 | 154 | 2026-12-21 | ¿Cómo gira un cubo de colores sin desarmarse? | PRODUCED | — | — | PASS 26.733 s -15.8 LUFS |
 | 155 | 2026-12-21 | ¿Por qué se baja el interruptor diferencial? | PRODUCED | — | — | PASS 29.3 s -15.7 LUFS |
 | 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | — | PASS 27.0 s -15.6 LUFS |

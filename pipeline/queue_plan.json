@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-20T13:40:12-05:00",
+ "generated": "2026-12-20T18:42:31-05:00",
  "limit": 10,
  "safety_margin": 1,
- "occupied": 4,
- "free_after_plan": 5,
+ "occupied": 3,
+ "free_after_plan": 6,
  "per_channel_today": [
   {
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
    "scheduled": 0,
-   "sent": 0,
+   "sent": 1,
    "limit": null,
    "isAtLimit": null
   },
   {
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
-   "scheduled": 1,
-   "sent": 2,
+   "scheduled": 0,
+   "sent": 3,
    "limit": null,
    "isAtLimit": null
   }
@@ -197,16 +197,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261220T134012_confirm_701b08c572c1/",
+   "file": "evidence/buffer/20261220T184231_confirm_2e8034b7d625/",
    "files": {
-    "account.json": "b219dda4657ad46c66a7bc06f3272bb99ac136dcb157af469ac4d78a1835ce5e",
-    "errors.json": "3f99e69331f90f582fb987b0024b451599d8528717ba461b3459b6f37dc8b404",
-    "open.json": "68c2053a744477575b585d76bcde5fa1194bb163936923affbdf33aac4eaf10c",
-    "recent.json": "786f18208885e09f3e589877587ac9532d7724fb9bce57032f9123400b6a1479"
+    "account.json": "e6c9ce88da0414d3d189c3f01fb1111ffc3d99ef829fd1a6f8500e69345b7017",
+    "errors.json": "b1d1e88cebf89157c60c660a9c53ec1270b313c6385763fefe16e8f6d46a359a",
+    "open.json": "def18794f054ae81d8153288f6406223139299215a82ed7b19309795a0d8c641",
+    "recent.json": "ecd85b76ca35c4467d36e66126d0be73e795a06e06bc722bd04107d4e069e7ea"
    },
-   "nonce": "701b08c572c1",
-   "nonce_issued": "2026-12-20T13:39:57-05:00",
-   "buffer_time": "2026-12-20T13:40:03-05:00",
+   "nonce": "2e8034b7d625",
+   "nonce_issued": "2026-12-20T18:42:18-05:00",
+   "buffer_time": "2026-12-20T18:42:24-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -250,35 +250,5 @@
    "ok": true
   }
  ],
- "pending": [],
- "manual_reconciliation": {
-  "verified_at": "2026-12-20T20:44:45.439Z",
-  "source": "YouTube Studio · confirmaciones de programación de CurioLab Studio 30",
-  "scheduled": [
-   {
-    "id": "125",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/shorts/uYHg9rZsCvs",
-    "dueAt": "2026-12-21T15:00:00-05:00"
-   },
-   {
-    "id": "127",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/shorts/h3evQwi-a3s",
-    "dueAt": "2026-12-22T15:00:00-05:00"
-   },
-   {
-    "id": "128",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/shorts/OcjFa02ffIc",
-    "dueAt": "2026-12-23T15:00:00-05:00"
-   },
-   {
-    "id": "129",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/shorts/VWD26acYFpA",
-    "dueAt": "2026-12-24T15:00:00-05:00"
-   }
-  ]
- }
+ "pending": []
 }

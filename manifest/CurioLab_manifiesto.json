@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T13:40-05:00",
+ "actualizado": "2026-12-20T18:42-05:00",
  "estados": {
   "PUBLISHED": 125,
   "PRODUCED": 31,
@@ -13624,11 +13624,19 @@
      "recorded": "2026-12-11T13:42:12-05:00"
     },
     "youtube": {
-     "post_id": "6b207efb48a3319c5506167c",
-     "status": "error",
-     "url": "",
-     "recorded": "2026-12-17T13:39:10-05:00",
-     "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+     "post_id": "uYHg9rZsCvs",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/uYHg9rZsCvs",
+     "recorded": "2026-12-20T20:44:45.439Z",
+     "dueAt": "2026-12-21T15:00:00-05:00",
+     "source": "youtube_studio",
+     "previous_buffer_error": {
+      "post_id": "6b207efb48a3319c5506167c",
+      "status": "error",
+      "url": "",
+      "recorded": "2026-12-17T13:39:10-05:00",
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+     }
     }
    },
    "qa": {
@@ -13980,6 +13988,14 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718417394938514718",
      "recorded": "2026-12-12T13:41:52-05:00"
+    },
+    "youtube": {
+     "post_id": "h3evQwi-a3s",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/h3evQwi-a3s",
+     "recorded": "2026-12-20T20:44:45.439Z",
+     "dueAt": "2026-12-22T15:00:00-05:00",
+     "source": "youtube_studio"
     }
    },
    "qa": {
@@ -14155,6 +14171,14 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718479486756359438",
      "recorded": "2026-12-12T13:41:52-05:00"
+    },
+    "youtube": {
+     "post_id": "OcjFa02ffIc",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/OcjFa02ffIc",
+     "recorded": "2026-12-20T20:44:45.439Z",
+     "dueAt": "2026-12-23T15:00:00-05:00",
+     "source": "youtube_studio"
     }
    },
    "qa": {
@@ -14330,6 +14354,14 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718556531905596685",
      "recorded": "2026-12-12T18:42:54-05:00"
+    },
+    "youtube": {
+     "post_id": "VWD26acYFpA",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/VWD26acYFpA",
+     "recorded": "2026-12-20T20:44:45.439Z",
+     "dueAt": "2026-12-24T15:00:00-05:00",
+     "source": "youtube_studio"
     }
    },
    "qa": {
@@ -18827,9 +18859,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b26716ca35e6e409dc00155",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-19T06:58:39-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721525430687108366",
+     "recorded": "2026-12-20T18:41:32-05:00"
     }
    },
    "qa": {
