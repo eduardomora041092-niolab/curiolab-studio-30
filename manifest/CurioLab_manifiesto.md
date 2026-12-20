@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-19T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-20T06:58-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 207
-- **PRODUCED**: 28
+- **PLANNED**: 204
+- **PRODUCED**: 31
 - **PUBLISHED**: 125
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -171,6 +171,9 @@ Actualizado: 2026-12-19T18:40-05:00 (America/New_York) · Costo real: US$0
 | 151 | 2026-12-20 | ¿Cómo vuela un helicóptero? | PRODUCED | — | — | PASS 26.567 s -15.9 LUFS |
 | 152 | 2026-12-20 | ¿Cómo alisa el pelo una plancha de cabello? | PRODUCED | — | — | PASS 27.033 s -15.8 LUFS |
 | 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | — | PASS 25.567 s -15.7 LUFS |
+| 154 | 2026-12-21 | ¿Cómo gira un cubo de colores sin desarmarse? | PRODUCED | — | — | PASS 26.733 s -15.8 LUFS |
+| 155 | 2026-12-21 | ¿Por qué se baja el interruptor diferencial? | PRODUCED | — | — | PASS 29.3 s -15.7 LUFS |
+| 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | — | PASS 27.0 s -15.6 LUFS |
 
 ## Calendario completo
 
@@ -327,9 +330,9 @@ Actualizado: 2026-12-19T18:40-05:00 (America/New_York) · Costo real: US$0
 - 151 · 2026-12-20 · Mecanismo · ¿Cómo vuela un helicóptero? · PRODUCED
 - 152 · 2026-12-20 · Mecanismo · ¿Cómo alisa el pelo una plancha de cabello? · PRODUCED
 - 153 · 2026-12-20 · Ciencia · ¿Por qué jadean los perros? · PRODUCED
-- 154 · 2026-12-21 · Mecanismo · ¿Cómo gira un cubo de colores sin desarmarse? · PLANNED
-- 155 · 2026-12-21 · Mecanismo · ¿Por qué se baja el interruptor diferencial? · PLANNED
-- 156 · 2026-12-21 · Ciencia · ¿Por qué se arruga la piel en el agua? · PLANNED
+- 154 · 2026-12-21 · Mecanismo · ¿Cómo gira un cubo de colores sin desarmarse? · PRODUCED
+- 155 · 2026-12-21 · Mecanismo · ¿Por qué se baja el interruptor diferencial? · PRODUCED
+- 156 · 2026-12-21 · Ciencia · ¿Por qué se arruga la piel en el agua? · PRODUCED
 - 157 · 2026-12-22 · Mecanismo · ¿Cómo se mantiene quieto un dron en el aire? · PLANNED
 - 158 · 2026-12-22 · Mecanismo · ¿Cómo hace agujeros una perforadora de papel? · PLANNED
 - 159 · 2026-12-22 · Ciencia · ¿Cómo se forman las montañas? · PLANNED
