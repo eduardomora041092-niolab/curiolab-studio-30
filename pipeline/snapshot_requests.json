@@ -1,32 +1,5 @@
 [
  {
-  "nonce": "2a2d2f12ed0d",
-  "mode": "mcp",
-  "issued": "2026-11-30T08:01:02-05:00",
-  "purpose": "confirm",
-  "since": "2026-11-28T13:01:02Z",
-  "dir": "/tmp/curiolab_snap/confirm_2a2d2f12ed0d",
-  "used": "2026-11-30T08:02:44-05:00"
- },
- {
-  "nonce": "5d1de2383983",
-  "mode": "mcp",
-  "issued": "2026-11-30T13:39:05-05:00",
-  "purpose": "reconcile",
-  "since": "2026-11-25T18:39:05Z",
-  "dir": "/tmp/curiolab_snap/reconcile_5d1de2383983",
-  "used": "2026-11-30T13:41:18-05:00"
- },
- {
-  "nonce": "b95a6f1668a2",
-  "mode": "mcp",
-  "issued": "2026-11-30T13:41:33-05:00",
-  "purpose": "pre-create",
-  "since": "2026-11-28T18:41:33Z",
-  "dir": "/tmp/curiolab_snap/pre-create_b95a6f1668a2",
-  "used": null
- },
- {
   "nonce": "894530d50fa0",
   "mode": "mcp",
   "issued": "2026-11-30T17:52:59-05:00",
@@ -1798,5 +1771,32 @@
   "since": "2026-12-19T11:57:04Z",
   "dir": "/tmp/curiolab_snap/confirm_16936ff9870e",
   "used": "2026-12-21T06:57:19-05:00"
+ },
+ {
+  "nonce": "ae4ed2e7d2e5",
+  "mode": "mcp",
+  "issued": "2026-12-21T13:38:30-05:00",
+  "purpose": "reconcile",
+  "since": "2026-12-16T18:38:30Z",
+  "dir": "/tmp/curiolab_snap/reconcile_ae4ed2e7d2e5",
+  "used": "2026-12-21T13:39:07-05:00"
+ },
+ {
+  "nonce": "b50f9f06f3d4",
+  "mode": "mcp",
+  "issued": "2026-12-21T13:39:27-05:00",
+  "purpose": "pre-create",
+  "since": "2026-12-19T18:39:27Z",
+  "dir": "/tmp/curiolab_snap/pre-create_b50f9f06f3d4",
+  "used": "2026-12-21T13:39:42-05:00"
+ },
+ {
+  "nonce": "41deac61caf5",
+  "mode": "mcp",
+  "issued": "2026-12-21T13:39:44-05:00",
+  "purpose": "confirm",
+  "since": "2026-12-19T18:39:44Z",
+  "dir": "/tmp/curiolab_snap/confirm_41deac61caf5",
+  "used": "2026-12-21T13:39:58-05:00"
  }
 ]
