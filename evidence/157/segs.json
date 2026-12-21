@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué un dron se queda quieto en el aire sin caerse?",
+  "start": 0.0,
+  "end": 2.837
+ },
+ {
+  "i": 1,
+  "text": "Sus cuatro hélices empujan el aire hacia abajo.",
+  "start": 3.087,
+  "end": 5.861
+ },
+ {
+  "i": 2,
+  "text": "El aire, a su vez, empuja al dron hacia arriba.",
+  "start": 6.111,
+  "end": 8.713
+ },
+ {
+  "i": 3,
+  "text": "Para flotar, ese empuje iguala su peso.",
+  "start": 8.963,
+  "end": 11.31
+ },
+ {
+  "i": 4,
+  "text": "Dos hélices giran al revés que las otras dos, y el dron no gira.",
+  "start": 11.56,
+  "end": 15.037
+ },
+ {
+  "i": 5,
+  "text": "Un giroscopio detecta cualquier inclinación cientos de veces por segundo.",
+  "start": 15.287,
+  "end": 19.383
+ },
+ {
+  "i": 6,
+  "text": "Y la computadora ajusta cada motor para mantenerlo nivelado.",
+  "start": 19.633,
+  "end": 23.089
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 23.339,
+  "end": 26.006
+ }
+]

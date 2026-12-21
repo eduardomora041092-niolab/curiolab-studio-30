@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:57:41-05:00",
+ "generated": "2026-12-21T06:56:43-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 3,
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "154",
+   "id": "157",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-21T09:00:00-05:00",
-   "text": "¿Cómo gira un cubo de colores sin desarmarse?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-22T09:00:00-05:00",
+   "text": "¿Cómo se mantiene quieto un dron en el aire?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-154/CurioLab_154.mp4",
-    "title": "CurioLab_154.mp4",
-    "thumbnailOffset": 2474
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-157/CurioLab_157.mp4",
+    "title": "CurioLab_157.mp4",
+    "thumbnailOffset": 2687
    },
    "metadata": {
     "tiktok": {
@@ -47,17 +47,17 @@
    }
   },
   {
-   "id": "155",
+   "id": "158",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-21T13:00:00-05:00",
-   "text": "¿Por qué se baja el interruptor diferencial?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-22T13:00:00-05:00",
+   "text": "¿Cómo hace agujeros una perforadora de papel?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-155/CurioLab_155.mp4",
-    "title": "CurioLab_155.mp4",
-    "thumbnailOffset": 3263
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-158/CurioLab_158.mp4",
+    "title": "CurioLab_158.mp4",
+    "thumbnailOffset": 3327
    },
    "metadata": {
     "tiktok": {
@@ -66,17 +66,17 @@
    }
   },
   {
-   "id": "156",
+   "id": "159",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-21T18:00:00-05:00",
-   "text": "¿Por qué se arruga la piel en el agua?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-22T18:00:00-05:00",
+   "text": "¿Cómo se forman las montañas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-156/CurioLab_156.mp4",
-    "title": "CurioLab_156.mp4",
-    "thumbnailOffset": 2943
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-159/CurioLab_159.mp4",
+    "title": "CurioLab_159.mp4",
+    "thumbnailOffset": 2858
    },
    "metadata": {
     "tiktok": {
@@ -86,30 +86,6 @@
   }
  ],
  "waiting": [
-  {
-   "id": "125",
-   "platform": "youtube",
-   "dueAt": "2026-12-17T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "127",
-   "platform": "youtube",
-   "dueAt": "2026-12-18T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "128",
-   "platform": "youtube",
-   "dueAt": "2026-12-19T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "129",
-   "platform": "youtube",
-   "dueAt": "2026-12-19T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
   {
    "id": "130",
    "platform": "youtube",
@@ -271,6 +247,24 @@
    "platform": "youtube",
    "dueAt": "2027-01-02T09:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "157",
+   "platform": "youtube",
+   "dueAt": "2027-01-02T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "158",
+   "platform": "youtube",
+   "dueAt": "2027-01-03T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "159",
+   "platform": "youtube",
+   "dueAt": "2027-01-03T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   }
  ],
  "blocked": [],
@@ -279,16 +273,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261220T065741_pre-create_7b2be7586b56/",
+   "file": "evidence/buffer/20261221T065643_pre-create_a37006706396/",
    "files": {
-    "account.json": "273156b1cbe79b7d976ce4f8e2aa4498544b1aaa7d79185da4759f4cb91a87a1",
-    "errors.json": "7faedf613de6a8c02d3041fefd5b73a5bf80f75c3dd5c94293ea654fff94e720",
-    "open.json": "f30dc8b44e158b005107cc4104b28fdd252e6edc439ecd4c68968b6413f87e01",
-    "recent.json": "0a77717c85f8201359cd2233fdc4789716a3b185a61dde584758c1632b371e97"
+    "account.json": "8add2d8c28e6645890e88ab01e8fff4a503f771474209ba443bcb1c1fdd1a0da",
+    "errors.json": "7425feb3cb906dc5a0ffa7b8179303b4566bc69696281c34a2b1505668743f3b",
+    "open.json": "2dc3f1a6fe852db3107f57394d4e315373f822f761d9bf42e7bfc482650cb65c",
+    "recent.json": "4ece0f236d8ac60814c103da4ef713e54b3bc8ee23179e0f2bbc24929859b8bf"
    },
-   "nonce": "7b2be7586b56",
-   "nonce_issued": "2026-12-20T06:57:27-05:00",
-   "buffer_time": "2026-12-20T06:57:33-05:00",
+   "nonce": "a37006706396",
+   "nonce_issued": "2026-12-21T06:56:27-05:00",
+   "buffer_time": "2026-12-21T06:56:33-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -298,36 +292,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-20T07:07:41-05:00",
+ "valid_until": "2026-12-21T07:06:43-05:00",
  "offered": [
   {
-   "id": "154",
+   "id": "157",
    "platform": "tiktok",
-   "offered": "2026-12-20T06:57:43-05:00",
+   "offered": "2026-12-21T06:56:45-05:00",
    "result": {
-    "post_id": "6b27c2bb425e7504c4a0f1c9",
+    "post_id": "6b291402ef20f70279ac10b9",
     "status": "scheduled",
-    "at": "2026-12-20T06:57:48-05:00"
+    "at": "2026-12-21T06:56:52-05:00"
    }
   },
   {
-   "id": "155",
+   "id": "158",
    "platform": "tiktok",
-   "offered": "2026-12-20T06:57:48-05:00",
+   "offered": "2026-12-21T06:56:52-05:00",
    "result": {
-    "post_id": "6b27c2c08853afb10b2bc043",
+    "post_id": "6b29140847258d916e23d560",
     "status": "scheduled",
-    "at": "2026-12-20T06:57:53-05:00"
+    "at": "2026-12-21T06:56:58-05:00"
    }
   },
   {
-   "id": "156",
+   "id": "159",
    "platform": "tiktok",
-   "offered": "2026-12-20T06:57:53-05:00",
+   "offered": "2026-12-21T06:56:58-05:00",
    "result": {
-    "post_id": "6b27c2c5cdca2b4c2a7fe573",
+    "post_id": "6b29140e30765c7d27f3ec4b",
     "status": "scheduled",
-    "at": "2026-12-20T06:57:59-05:00"
+    "at": "2026-12-21T06:57:04-05:00"
    }
   }
  ]

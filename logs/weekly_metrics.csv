@@ -11,3 +11,9 @@ week,platform,metric,value,status,source
 2026-12-07,youtube,porcentaje que decidió ver,,FALTANTE,sin export de YouTube Studio para esta semana (metrics/youtube_studio/2026-12-07.json); Buffer no da esta métrica
 2026-12-07,tiktok,vistas,3924,OK,Buffer
 2026-12-07,tiktok,proporcion_media_vista_mediana,0.34,OK,Buffer
+2026-12-14,youtube,vistas,6803,OK,Buffer
+2026-12-14,youtube,suscriptores ganados,,FALTANTE,sin export de YouTube Studio para esta semana (metrics/youtube_studio/2026-12-14.json); Buffer no da esta métrica
+2026-12-14,youtube,porcentaje medio visto,,FALTANTE,sin export de YouTube Studio para esta semana (metrics/youtube_studio/2026-12-14.json); Buffer no da esta métrica
+2026-12-14,youtube,porcentaje que decidió ver,,FALTANTE,sin export de YouTube Studio para esta semana (metrics/youtube_studio/2026-12-14.json); Buffer no da esta métrica
+2026-12-14,tiktok,vistas,4056,OK,Buffer
+2026-12-14,tiktok,proporcion_media_vista_mediana,0.34,OK,Buffer

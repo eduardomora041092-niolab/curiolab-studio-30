@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-20T18:42-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-21T06:57-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 204
-- **PRODUCED**: 31
+- **PLANNED**: 201
+- **PRODUCED**: 34
 - **PUBLISHED**: 125
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -174,6 +174,9 @@ Actualizado: 2026-12-20T18:42-05:00 (America/New_York) · Costo real: US$0
 | 154 | 2026-12-21 | ¿Cómo gira un cubo de colores sin desarmarse? | PRODUCED | — | — | PASS 26.733 s -15.8 LUFS |
 | 155 | 2026-12-21 | ¿Por qué se baja el interruptor diferencial? | PRODUCED | — | — | PASS 29.3 s -15.7 LUFS |
 | 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | — | PASS 27.0 s -15.6 LUFS |
+| 157 | 2026-12-22 | ¿Cómo se mantiene quieto un dron en el aire? | PRODUCED | — | — | PASS 27.0 s -15.8 LUFS |
+| 158 | 2026-12-22 | ¿Cómo hace agujeros una perforadora de papel? | PRODUCED | — | — | PASS 26.467 s -15.9 LUFS |
+| 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | — | PASS 26.0 s -15.6 LUFS |
 
 ## Calendario completo
 
@@ -333,9 +336,9 @@ Actualizado: 2026-12-20T18:42-05:00 (America/New_York) · Costo real: US$0
 - 154 · 2026-12-21 · Mecanismo · ¿Cómo gira un cubo de colores sin desarmarse? · PRODUCED
 - 155 · 2026-12-21 · Mecanismo · ¿Por qué se baja el interruptor diferencial? · PRODUCED
 - 156 · 2026-12-21 · Ciencia · ¿Por qué se arruga la piel en el agua? · PRODUCED
-- 157 · 2026-12-22 · Mecanismo · ¿Cómo se mantiene quieto un dron en el aire? · PLANNED
-- 158 · 2026-12-22 · Mecanismo · ¿Cómo hace agujeros una perforadora de papel? · PLANNED
-- 159 · 2026-12-22 · Ciencia · ¿Cómo se forman las montañas? · PLANNED
+- 157 · 2026-12-22 · Mecanismo · ¿Cómo se mantiene quieto un dron en el aire? · PRODUCED
+- 158 · 2026-12-22 · Mecanismo · ¿Cómo hace agujeros una perforadora de papel? · PRODUCED
+- 159 · 2026-12-22 · Ciencia · ¿Cómo se forman las montañas? · PRODUCED
 - 160 · 2026-12-23 · Mecanismo · ¿Cómo sopla un ventilador sin aspas? · PLANNED
 - 161 · 2026-12-23 · Mecanismo · ¿Cómo limpia el aire un purificador? · PLANNED
 - 162 · 2026-12-23 · Ciencia · ¿Por qué el diamante es tan duro? · PLANNED
