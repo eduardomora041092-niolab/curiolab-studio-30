@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-21T13:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-21T18:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -173,7 +173,7 @@ Actualizado: 2026-12-21T13:40-05:00 (America/New_York) · Costo real: US$0
 | 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721525430687108366 | PASS 25.567 s -15.7 LUFS |
 | 154 | 2026-12-21 | ¿Cómo gira un cubo de colores sin desarmarse? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721757723439713550 | PASS 26.733 s -15.8 LUFS |
 | 155 | 2026-12-21 | ¿Por qué se baja el interruptor diferencial? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721820020350799118 | PASS 29.3 s -15.7 LUFS |
-| 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | — | PASS 27.0 s -15.6 LUFS |
+| 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721896558119193869 | PASS 27.0 s -15.6 LUFS |
 | 157 | 2026-12-22 | ¿Cómo se mantiene quieto un dron en el aire? | PRODUCED | — | — | PASS 27.0 s -15.8 LUFS |
 | 158 | 2026-12-22 | ¿Cómo hace agujeros una perforadora de papel? | PRODUCED | — | — | PASS 26.467 s -15.9 LUFS |
 | 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | — | PASS 26.0 s -15.6 LUFS |
