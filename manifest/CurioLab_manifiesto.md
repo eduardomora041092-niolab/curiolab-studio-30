@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-22T13:41-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-22T18:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -176,7 +176,7 @@ Actualizado: 2026-12-22T13:41-05:00 (America/New_York) · Costo real: US$0
 | 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721896558119193869 | PASS 27.0 s -15.6 LUFS |
 | 157 | 2026-12-22 | ¿Cómo se mantiene quieto un dron en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722128682243935501 | PASS 27.0 s -15.8 LUFS |
 | 158 | 2026-12-22 | ¿Cómo hace agujeros una perforadora de papel? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722190804541902093 | PASS 26.467 s -15.9 LUFS |
-| 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | — | PASS 26.0 s -15.6 LUFS |
+| 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722267602134895885 | PASS 26.0 s -15.6 LUFS |
 | 160 | 2026-12-23 | ¿Cómo sopla un ventilador sin aspas? | PRODUCED | — | — | PASS 26.033 s -15.5 LUFS |
 | 161 | 2026-12-23 | ¿Cómo limpia el aire un purificador? | PRODUCED | — | — | PASS 29.433 s -15.6 LUFS |
 | 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
