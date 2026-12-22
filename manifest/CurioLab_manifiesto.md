@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-21T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-22T07:07-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 201
-- **PRODUCED**: 34
+- **PLANNED**: 198
+- **PRODUCED**: 37
 - **PUBLISHED**: 125
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -177,6 +177,9 @@ Actualizado: 2026-12-21T18:40-05:00 (America/New_York) · Costo real: US$0
 | 157 | 2026-12-22 | ¿Cómo se mantiene quieto un dron en el aire? | PRODUCED | — | — | PASS 27.0 s -15.8 LUFS |
 | 158 | 2026-12-22 | ¿Cómo hace agujeros una perforadora de papel? | PRODUCED | — | — | PASS 26.467 s -15.9 LUFS |
 | 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | — | PASS 26.0 s -15.6 LUFS |
+| 160 | 2026-12-23 | ¿Cómo sopla un ventilador sin aspas? | PRODUCED | — | — | PASS 26.033 s -15.5 LUFS |
+| 161 | 2026-12-23 | ¿Cómo limpia el aire un purificador? | PRODUCED | — | — | PASS 29.433 s -15.6 LUFS |
+| 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
 
 ## Calendario completo
 
@@ -339,9 +342,9 @@ Actualizado: 2026-12-21T18:40-05:00 (America/New_York) · Costo real: US$0
 - 157 · 2026-12-22 · Mecanismo · ¿Cómo se mantiene quieto un dron en el aire? · PRODUCED
 - 158 · 2026-12-22 · Mecanismo · ¿Cómo hace agujeros una perforadora de papel? · PRODUCED
 - 159 · 2026-12-22 · Ciencia · ¿Cómo se forman las montañas? · PRODUCED
-- 160 · 2026-12-23 · Mecanismo · ¿Cómo sopla un ventilador sin aspas? · PLANNED
-- 161 · 2026-12-23 · Mecanismo · ¿Cómo limpia el aire un purificador? · PLANNED
-- 162 · 2026-12-23 · Ciencia · ¿Por qué el diamante es tan duro? · PLANNED
+- 160 · 2026-12-23 · Mecanismo · ¿Cómo sopla un ventilador sin aspas? · PRODUCED
+- 161 · 2026-12-23 · Mecanismo · ¿Cómo limpia el aire un purificador? · PRODUCED
+- 162 · 2026-12-23 · Ciencia · ¿Por qué el diamante es tan duro? · PRODUCED
 - 163 · 2026-12-24 · Mecanismo · ¿Cómo baja escaleras un resorte de juguete? · PLANNED
 - 164 · 2026-12-24 · Mecanismo · ¿Cómo se cierra un broche de presión? · PLANNED
 - 165 · 2026-12-24 · Ciencia · ¿Por qué parece haber agua en la carretera caliente? · PLANNED
