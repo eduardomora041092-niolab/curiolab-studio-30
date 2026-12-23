@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-23T13:39-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-23T18:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -179,7 +179,7 @@ Actualizado: 2026-12-23T13:39-05:00 (America/New_York) · Costo real: US$0
 | 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722267602134895885 | PASS 26.0 s -15.6 LUFS |
 | 160 | 2026-12-23 | ¿Cómo sopla un ventilador sin aspas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722499706214960397 | PASS 26.033 s -15.5 LUFS |
 | 161 | 2026-12-23 | ¿Cómo limpia el aire un purificador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722561905952410893 | PASS 29.433 s -15.6 LUFS |
-| 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
+| 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722638664886488333 | PASS 27.2 s -15.6 LUFS |
 | 163 | 2026-12-24 | ¿Cómo baja escaleras un resorte de juguete? | PRODUCED | — | — | PASS 28.367 s -15.7 LUFS |
 | 164 | 2026-12-24 | ¿Cómo se cierra un broche de presión? | PRODUCED | — | — | PASS 26.4 s -15.8 LUFS |
 | 165 | 2026-12-24 | ¿Por qué parece haber agua en la carretera caliente? | PRODUCED | — | — | PASS 25.433 s -15.7 LUFS |
