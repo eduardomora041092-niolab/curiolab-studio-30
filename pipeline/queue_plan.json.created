@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:07:14-05:00",
+ "generated": "2026-12-23T07:00:03-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 3,
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "160",
+   "id": "163",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-23T09:00:00-05:00",
-   "text": "¿Cómo sopla un ventilador sin aspas?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-24T09:00:00-05:00",
+   "text": "¿Cómo baja escaleras un resorte de juguete?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-160/CurioLab_160.mp4",
-    "title": "CurioLab_160.mp4",
-    "thumbnailOffset": 3007
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-163/CurioLab_163.mp4",
+    "title": "CurioLab_163.mp4",
+    "thumbnailOffset": 3050
    },
    "metadata": {
     "tiktok": {
@@ -47,17 +47,17 @@
    }
   },
   {
-   "id": "161",
+   "id": "164",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-23T13:00:00-05:00",
-   "text": "¿Cómo limpia el aire un purificador?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-24T13:00:00-05:00",
+   "text": "¿Cómo se cierra un broche de presión?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-161/CurioLab_161.mp4",
-    "title": "CurioLab_161.mp4",
-    "thumbnailOffset": 2645
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-164/CurioLab_164.mp4",
+    "title": "CurioLab_164.mp4",
+    "thumbnailOffset": 2709
    },
    "metadata": {
     "tiktok": {
@@ -66,17 +66,17 @@
    }
   },
   {
-   "id": "162",
+   "id": "165",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-23T18:00:00-05:00",
-   "text": "¿Por qué el diamante es tan duro?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-24T18:00:00-05:00",
+   "text": "¿Por qué parece haber agua en la carretera caliente?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-162/CurioLab_162.mp4",
-    "title": "CurioLab_162.mp4",
-    "thumbnailOffset": 2751
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-165/CurioLab_165.mp4",
+    "title": "CurioLab_165.mp4",
+    "thumbnailOffset": 2666
    },
    "metadata": {
     "tiktok": {
@@ -283,6 +283,24 @@
    "platform": "youtube",
    "dueAt": "2027-01-05T09:00:00-05:00",
    "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "163",
+   "platform": "youtube",
+   "dueAt": "2027-01-05T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "164",
+   "platform": "youtube",
+   "dueAt": "2027-01-06T09:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+  },
+  {
+   "id": "165",
+   "platform": "youtube",
+   "dueAt": "2027-01-06T13:00:00-05:00",
+   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
   }
  ],
  "blocked": [],
@@ -291,16 +309,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261222T070714_pre-create_bd2195639ab5/",
+   "file": "evidence/buffer/20261223T070003_pre-create_3e219b2cade0/",
    "files": {
-    "account.json": "5d2404d0f4388e84dc139686dea214e652d9889b501384f6b1c7de40dbc5ae9b",
-    "errors.json": "1d663816b9ea0e8ab86a6d6b99dce71b7daa591ae4b12bd40b4700bb9e8cb8fa",
-    "open.json": "2a24b7131a4c4e4d53b21d60651e0df276c6e0c8db296d26c10f357b05379c35",
-    "recent.json": "dfc81d6f38fcbfb23925479488dba507381f767b91a8c47f2f1649d69d174fe8"
+    "account.json": "ddcf2f7e683eb280abde62debe75a18d316d36614916dfe0e86a32d66204790f",
+    "errors.json": "ee958ce2e823bff9f5a5b003ab87a0692a6d67a490b6a764b72508c704dd86d7",
+    "open.json": "9b0ecb007793ff0dd90b7b0df643ea9593e57b5cb6f9bf19f3c75fe469026b66",
+    "recent.json": "55aa2f3ff905c2dd17d21b8770e4d33ae88c586bcb27fb91b26610a6ffce0157"
    },
-   "nonce": "bd2195639ab5",
-   "nonce_issued": "2026-12-22T07:06:58-05:00",
-   "buffer_time": "2026-12-22T07:07:06-05:00",
+   "nonce": "3e219b2cade0",
+   "nonce_issued": "2026-12-23T06:59:49-05:00",
+   "buffer_time": "2026-12-23T06:59:55-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -310,36 +328,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-22T07:17:14-05:00",
+ "valid_until": "2026-12-23T07:10:03-05:00",
  "offered": [
   {
-   "id": "160",
+   "id": "163",
    "platform": "tiktok",
-   "offered": "2026-12-22T07:07:16-05:00",
+   "offered": "2026-12-23T07:00:05-05:00",
    "result": {
-    "post_id": "6b2a67f8f8057d7efacc7954",
+    "post_id": "6b2bb7cf62c30aa416a493fb",
     "status": "scheduled",
-    "at": "2026-12-22T07:07:22-05:00"
+    "at": "2026-12-23T07:00:23-05:00"
    }
   },
   {
-   "id": "161",
+   "id": "164",
    "platform": "tiktok",
-   "offered": "2026-12-22T07:07:22-05:00",
+   "offered": "2026-12-23T07:00:23-05:00",
    "result": {
-    "post_id": "6b2a67fe567320170e751434",
+    "post_id": "6b2bb7ec62c30aa416a4c2f7",
     "status": "scheduled",
-    "at": "2026-12-22T07:07:28-05:00"
+    "at": "2026-12-23T07:00:49-05:00"
    }
   },
   {
-   "id": "162",
+   "id": "165",
    "platform": "tiktok",
-   "offered": "2026-12-22T07:07:28-05:00",
+   "offered": "2026-12-23T07:00:49-05:00",
    "result": {
-    "post_id": "6b2a6804567320170e7517db",
+    "post_id": "6b2bb7fe08c4107d98271685",
     "status": "scheduled",
-    "at": "2026-12-22T07:07:35-05:00"
+    "at": "2026-12-23T07:01:07-05:00"
    }
   }
  ]

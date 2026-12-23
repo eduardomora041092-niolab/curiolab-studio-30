@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-22T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-23T07:01-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 198
-- **PRODUCED**: 37
+- **PLANNED**: 195
+- **PRODUCED**: 40
 - **PUBLISHED**: 125
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -180,6 +180,9 @@ Actualizado: 2026-12-22T18:40-05:00 (America/New_York) · Costo real: US$0
 | 160 | 2026-12-23 | ¿Cómo sopla un ventilador sin aspas? | PRODUCED | — | — | PASS 26.033 s -15.5 LUFS |
 | 161 | 2026-12-23 | ¿Cómo limpia el aire un purificador? | PRODUCED | — | — | PASS 29.433 s -15.6 LUFS |
 | 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | — | PASS 27.2 s -15.6 LUFS |
+| 163 | 2026-12-24 | ¿Cómo baja escaleras un resorte de juguete? | PRODUCED | — | — | PASS 28.367 s -15.7 LUFS |
+| 164 | 2026-12-24 | ¿Cómo se cierra un broche de presión? | PRODUCED | — | — | PASS 26.4 s -15.8 LUFS |
+| 165 | 2026-12-24 | ¿Por qué parece haber agua en la carretera caliente? | PRODUCED | — | — | PASS 25.433 s -15.7 LUFS |
 
 ## Calendario completo
 
@@ -345,9 +348,9 @@ Actualizado: 2026-12-22T18:40-05:00 (America/New_York) · Costo real: US$0
 - 160 · 2026-12-23 · Mecanismo · ¿Cómo sopla un ventilador sin aspas? · PRODUCED
 - 161 · 2026-12-23 · Mecanismo · ¿Cómo limpia el aire un purificador? · PRODUCED
 - 162 · 2026-12-23 · Ciencia · ¿Por qué el diamante es tan duro? · PRODUCED
-- 163 · 2026-12-24 · Mecanismo · ¿Cómo baja escaleras un resorte de juguete? · PLANNED
-- 164 · 2026-12-24 · Mecanismo · ¿Cómo se cierra un broche de presión? · PLANNED
-- 165 · 2026-12-24 · Ciencia · ¿Por qué parece haber agua en la carretera caliente? · PLANNED
+- 163 · 2026-12-24 · Mecanismo · ¿Cómo baja escaleras un resorte de juguete? · PRODUCED
+- 164 · 2026-12-24 · Mecanismo · ¿Cómo se cierra un broche de presión? · PRODUCED
+- 165 · 2026-12-24 · Ciencia · ¿Por qué parece haber agua en la carretera caliente? · PRODUCED
 - 166 · 2026-12-25 · Mecanismo · ¿Cómo mide la presión un tensiómetro? · PLANNED
 - 167 · 2026-12-25 · Mecanismo · ¿Cómo limpia el agua un filtro de carbón? · PLANNED
 - 168 · 2026-12-25 · Ciencia · ¿Por qué los girasoles jóvenes siguen al Sol? · PLANNED

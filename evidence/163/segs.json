@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué un resorte de juguete baja solo por las escaleras?",
+  "start": 0.0,
+  "end": 3.2
+ },
+ {
+  "i": 1,
+  "text": "Lo empujas y la parte de arriba cae hacia el escalón de abajo.",
+  "start": 3.45,
+  "end": 6.821
+ },
+ {
+  "i": 2,
+  "text": "La gravedad tira de ese extremo y el resorte se estira.",
+  "start": 7.071,
+  "end": 10.121
+ },
+ {
+  "i": 3,
+  "text": "Al estirarse, las espiras guardan energía como un elástico tenso.",
+  "start": 10.371,
+  "end": 14.062
+ },
+ {
+  "i": 4,
+  "text": "Luego las espiras pasan, una tras otra, al escalón de abajo.",
+  "start": 14.312,
+  "end": 17.832
+ },
+ {
+  "i": 5,
+  "text": "El impulso levanta el extremo de atrás y lo voltea.",
+  "start": 18.082,
+  "end": 21.005
+ },
+ {
+  "i": 6,
+  "text": "Bajar cada escalón le da energía para el siguiente paso.",
+  "start": 21.255,
+  "end": 24.455
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 24.705,
+  "end": 27.371
+ }
+]
