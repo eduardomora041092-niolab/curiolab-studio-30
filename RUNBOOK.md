@@ -18,6 +18,16 @@ ejecución nunca debe crear publicaciones duplicadas.
   Del 2027-02-28 al 2027-04-14 no se produce nada: solo se concilia, se mide y se programa YouTube.
   La temporada 1 (001–090, 2026-10-20 a 2026-11-18) está cerrada: no se toca.
 
+## Ruta vigente YouTube Studio nativo (aprobación explícita 2026-12-24)
+- Eduardo autorizó «Sí, migrar y corregir CurioLab»: migrar 130–168 en lotes de máximo dos estrenos diarios y continuar exclusivamente por YouTube Studio; Buffer automatiza SOLO TikTok. La regla histórica de Buffer que sigue debajo NO autoriza crear ningún YouTube. Conserva `pipeline/yt_hold.json` intacto; ya no se pide borrarlo. `config.json → youtube_studio.enabled` bloquea todo create/record de YouTube por Buffer, incluso si alguien retira el hold.
+- Las lecturas de Buffer siguen incluidas para conservar evidencia y detectar duplicados, errores o publicaciones antiguas; un post con fuente `youtube_studio` no se sustituye por errores/IDs de Buffer. No editar ni borrar los posts existentes. La producción y los horarios de TikTok no cambian.
+- `python3 pipeline/daily.py studio-plan`: lista propuesta (NO evidencia de Studio ni autorización para subir sin conciliar). Los 39 vídeos iniciales 130–168 ya producidos; después se usa el mismo circuito para los siguientes. Máximo estrenos 2/día NY, desde el 25-dic, a las 09:00 y 13:00 cuando estén libres, respetando el orden y nunca antes de la fecha de calendario original. Si un lote no se puede subir, dejar pendiente; no intentar otro método para evadir límites de YouTube. La fecha de fin histórica del calendario no es una promesa de publicación; después de esa fecha se continúa en fase YouTube hasta confirmar las publicaciones, sin producción adicional.
+- El operador con sesión de Studio verifica el canal **UCZUR4lHvbewJMwZYoeEHUww**, título exacto del catálogo, archivos originales aprobados por QA y ausencia de copias existentes en Studio/Buffer. Debe confirmar todos los horarios del día (incluidos vídeos ajenos al catálogo). Un conflicto o una subida incierta implica detenerse y buscar el ID existente; nunca reintentar a ciegas. Claude no tiene conector de Studio verificado: si no tiene acceso nativo no debe hacer la subida ni simularla; informa «YouTube Studio: pendiente de operador» y sigue con TikTok.
+- Para registrar el resultado real, prepara un archivo JSON con una lista de observaciones después de consultar Studio. Campos exactos: `id` (catálogo), `youtube_id` (ID real de 11 caracteres), `channel_id`, `title` (título exacto), `source: "YouTube Studio"`, `verified_at` (ISO con zona), `status: "scheduled"` si Studio confirma Programado y `scheduled_at` (ISO con zona), o `status: "sent"` SOLO si Studio confirma Público. Para Público agrega `published_at` si conoces hora exacta o `published_date` si solo conoces fecha. No inventar hora si no aparece. Si la fecha programada vence, no se cambia a Público por calendario: verificar el mismo ID de Studio. Los IDs nativos existentes anteriores a 130 solo se pueden conciliar con el mismo ID.
+- Ejecuta `python3 pipeline/daily.py studio-record ARCHIVO.json` con candado propio de la ejecución, o en un commit no concurrente tras comprobar que no exista candado de otra ejecución. El importador valida todo antes de escribir, conserva la evidencia del operador byte por byte bajo `evidence/youtube_studio/`, protege contra IDs duplicados y no modifica TikTok. El JSON documenta una observación humana/operativa; NO es una respuesta de API. Archiva también las capturas reales de Studio cuando las tengas. Una fecha pasada por sí sola no es evidencia. Después, revisa `studio-plan` y guarda cambios mediante commit/push con protección contra concurrencia.
+- Métricas semanales de YouTube: el dato Buffer es cobertura parcial desde la migración. No declarar total de canal a partir de Buffer. Usar export real YouTube Studio con período exacto; si falta, indicar FALTANTE. No sustituir métricas de YouTube por TikTok. En cierre de ejecución, distinguir «Buffer/TikTok COMPLETO» de «YouTube Studio: nº pendientes, nº programados sin verificar, nº confirmados públicos»; no equiparar la finalización de Buffer con la de YouTube.
+- Pruebas locales: `python3 pipeline/test_studio_direct.py .` (fixtures ficticios, nunca evidencia de producción).
+
 ## Temporada 2 — reglas adicionales (autorización del dueño del 2026-11-29, ver DEPENDENCIAS.md)
 - **Voz latino neutra:** cada `template/videos/vNNN.py` desde 091 declara `LANG = "es-419"` (Kokoro con fonética
   latinoamericana, seseo). Con `"es"` sonaba como en España (θ). El QA editorial falla si falta.
@@ -36,7 +46,7 @@ ejecución nunca debe crear publicaciones duplicadas.
   ser null (≥ 10 vídeos por brazo medidos en TikTok a ~72 h, previsto ~2026-12-13): escribe en `pipeline/editorial.json`
   `experiment.decision` (con la salida completa) y `rules.hook_type` = "situada" si la decisión es "B"; si es
   "sin diferencia", deja "situada" y márcalo como HIPÓTESIS no confirmada. Anótalo en `logs/editorial_log.md`.
-  Desde 121 se usa `rules.hook_type`. Un cambio editorial NUEVO solo se introduce después de esa decisión, de uno en uno,
+  Desde 121 se usa `rules.hook_type`. El resultado registrado del 10-dic es «sin diferencia», y la regla situada sigue como HIPÓTESIS, no confirmada. `daily.py editorial` conserva la clave y la decisión existente al recalcular, sin reabrirla. Un cambio editorial NUEVO solo se introduce después de esa decisión, de uno en uno,
   con su ficha (dato que lo respalda o HIPÓTESIS + métrica) en editorial_log.md; nunca dos a la vez.
 - **Métricas de YouTube que faltan:** Buffer no da «decidió ver» ni «porcentaje medio visto»; anótalo así en cada
   informe. No uses TikTok como sustituto de esas métricas de YouTube.
@@ -95,8 +105,7 @@ paso 7 (después del push y de comprobar la copia en Drive), también si la ejec
 `python3 pipeline/daily.py guard`
 `guard --detail` da además `phase`: `production` (hasta el 2027-02-27) o `youtube-only` (2027-02-28 → 2027-04-14: no hay
 nada que producir; `status` solo lista vídeos ya producidos a los que les falta YouTube).
-- `ENDED` (después del cierre de la ÚLTIMA plataforma, hoy 2027-04-14 según `season-end`, o con los 270 vídeos de T2
-  publicados en ambos canales): haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
+- `ENDED` (con ruta Studio, solo al confirmar los 270 vídeos de T2 publicados en ambos canales; en modo histórico también al pasar el cierre indicado por `season-end`): haz antes los pasos 2 y 3 (conciliación y métricas finales), desactiva la tarea programada
   "CurioLab — producción diaria" con `update_trigger` (enabled=false), registra `daily.py log INFO "experimento finalizado"`, exporta, haz push, ejecuta `lock release` y termina con
   el mensaje "✅ CurioLab: experimento finalizado".
 - `WAITING`: no hagas nada más que `lock release` y termina.
@@ -168,7 +177,7 @@ informe semanal, qué dijo cada skill. Sin esa línea, la vigilancia lo marca co
      `subscribersGained`, `averageViewPercentage`, `filters` `creatorContentType==shorts`) y `vidiq_channel_analytics_extended`
      report `shorts_stayed_to_watch` (startDate = lunes, endDate = lunes siguiente). Guarda las respuestas COMPLETAS en
      `metrics/youtube_studio/<lunes>.raw.json` y los totales en `metrics/youtube_studio/<lunes>.json` con
-     `{"source": "...", "retrieved_at": "...", "channel": {"subscribersGained": n, "averageViewPercentage": n, "stayedToWatchPct": n}}`
+     `{"source": "...", "retrieved_at": "...", "channel": {"views": n, "subscribersGained": n, "averageViewPercentage": n, "stayedToWatchPct": n}}`
      copiando los valores tal cual (null si no vienen; nunca calcules «decidió ver» a partir de otros campos).
      Si el canal no aparece, o los créditos no están autorizados, o el informe pide la extensión del navegador, NO
      lo intentes de otra forma: esas métricas quedan FALTANTE con el motivo exacto.

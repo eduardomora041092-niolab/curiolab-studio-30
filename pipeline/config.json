@@ -83,5 +83,18 @@
   "studio_dir": "metrics/youtube_studio",
   "vidiq_credits_authorized": false,
   "note": "Vistas de YouTube y TikTok salen de Buffer (metrics.csv). Suscriptores ganados, porcentaje medio visto y 'decidió ver' (stayed-to-watch) de YouTube SOLO salen de YouTube Studio/Analytics: vía vidIQ (canal de CurioLab autorizado en vidIQ + 5 créditos por llamada, requiere vidiq_credits_authorized=true) o un export de Studio guardado en studio_dir/<lunes>.json. Sin eso se marcan FALTANTE con el motivo."
+ },
+ "youtube_studio": {
+  "enabled": true,
+  "channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+  "from_id": "130",
+  "start_date": "2026-12-25",
+  "max_daily": 2,
+  "slots": [
+   "09:00",
+   "13:00"
+  ],
+  "authorized": "2026-12-24: Eduardo — Sí, migrar y corregir CurioLab",
+  "note": "YouTube Studio nativo; Buffer solo TikTok. Mantener yt_hold.json histórico; no crear YouTube por Buffer aunque se retire el hold."
  }
 }

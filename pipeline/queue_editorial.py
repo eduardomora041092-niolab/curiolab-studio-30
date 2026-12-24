@@ -32,7 +32,7 @@ SNAP_DIR = f"{D.REPO}/evidence/buffer"                    # raw Buffer responses
 FRESH_MIN = 10             # a snapshot used to create posts must come from a query issued <= 10 min ago
 PLATFORM_OF = {v: k for k, v in D.CHANNELS.items()}
 DEFAULT_RULES = {"target_max_s": 33.0, "hook_max_words": 12, "caption_cta": False, "weak_category": None,
-                 "applies_from": None}
+                 "applies_from": None, "hook_type": None}
 
 # ---------------------------------------------------------------- Buffer snapshot via MCP tools (default since 2026-10-29)
 # The Buffer connector has no execute_query (verified 2026-10-29: tools = get_account, list_channels, get_channel,
@@ -292,6 +292,11 @@ def plan_queue(data, st, cal, now):
     for (vid, plat), ns in sorted(by.items()):
         v = st["videos"][vid]; rec = v["posts"].get(plat, {})
         live = sorted([n for n in ns if n["status"] != "error"], key=lambda n: n.get("dueAt") or "")
+        if plat == "youtube" and rec.get("source") == "youtube_studio":
+            if live:
+                warnings.append(f"DUPLICADO {vid} youtube: Studio {rec.get('post_id')} y Buffer {[n['id'] for n in live]} (no se edita nada; revisar)")
+            # Native Studio evidence is authoritative. Never substitute a Buffer ID or downgrade to its errors.
+            continue
         if len(live) > 1: warnings.append(f"DUPLICADO {vid} {plat}: {[n['id'] for n in live]} (no se borra nada; revisar)")
         pick = next((n for n in ns if n["id"] == rec.get("post_id")), None)
         if pick is None and not live and rec.get("status") in ("sent", "scheduled", "sending"):
@@ -320,6 +325,9 @@ def plan_queue(data, st, cal, now):
             rec = v["posts"].get(plat, {})
             if rec.get("status") in ("sent", "scheduled", "sending") and rec.get("post_id") not in {n["id"] for n in ns}:
                 continue  # recorded live post older than the window (only stale error posts visible): never recreate
+            if plat == "youtube" and D.STUDIO.get("enabled"):
+                cands.append((D.platform_due(vid, plat), 0, vid, plat, "YouTube Studio"))
+                continue
             nerr = sum(1 for n in ns if n["status"] == "error")
             if nerr >= 2:
                 blocked.append(f"{vid} {plat}: {nerr} intentos en error; ya se recreó una vez, no se reintenta"); continue
@@ -337,8 +345,10 @@ def plan_queue(data, st, cal, now):
     # and reserved slots (pilot included); YouTube never shareNow. Missing data -> nothing is written for YouTube.
     defer = bool(D.YT_DEFER.get("enabled")); yt_events, yt_missing, yt_last = [], [], None
     yt_hold = D.load(YT_HOLD, None) if defer else None
-    if yt_hold: warnings.append(f"YT RETENIDO desde {yt_hold['since']}: {yt_hold['msg']} — no se crea YouTube hasta revisar")
-    if defer:
+    if D.STUDIO.get("enabled"):
+        warnings.append("YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.")
+    elif yt_hold: warnings.append(f"YT RETENIDO desde {yt_hold['since']}: {yt_hold['msg']} — no se crea YouTube hasta revisar")
+    if defer and not D.STUDIO.get("enabled"):
         for n in posts.values():
             if n["channelId"] == D.CHANNELS["youtube"] and n["status"] != "error":
                 e = D.yt_event(n)
@@ -347,6 +357,9 @@ def plan_queue(data, st, cal, now):
             warnings.append(f"COLISIÓN YT {run}: >{D.YT_DEFER.get('max_per_window', 2)} YouTube en 24 h móviles (prueba en seco); no se edita nada, decide el dueño")
         if yt_missing: warnings.append(f"YT sin datos de hora (sentAt/dueAt): {yt_missing}; YouTube queda diferido")
     for due, _, vid, plat, why in cands:
+        if plat == "youtube" and D.STUDIO.get("enabled"):
+            waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(),
+                            "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"}); continue
         if lim.get(D.CHANNELS[plat], {}).get("isAtLimit") and due.date() == now.date():
             waiting.append({"id": vid, "platform": plat, "dueAt": due.isoformat(), "reason": "límite diario del canal"}); continue
         yt_slot = None
@@ -457,6 +470,8 @@ def cmd_create_next(_):
     plan = D.load(PLAN, {}) or {}; now = D.now_local(); st = D.state()
     if not plan.get("for_create"):
         print("REFUSED: el plan no autoriza crear; ejecuta snapshot-query pre-create + execute_query + queue --for-create"); sys.exit(5)
+    if D.STUDIO.get("enabled") and any(c["platform"] == "youtube" for c in plan.get("create", [])):
+        print("REFUSED: plan antiguo incluye YouTube; Studio nativo habilitado. Renueva instantánea de Buffer."); sys.exit(5)
     if now > dt.datetime.fromisoformat(plan["valid_until"]):
         print(f"STALE: plan caducado ({plan['valid_until']}); consulta Buffer de nuevo"); sys.exit(5)
     stopped = set(plan.get("stop_platforms") or [])
@@ -534,6 +549,10 @@ def experiment_active(prev, nxt):
 
 def compute_rules(rows, prev, nxt):
     rules = dict(DEFAULT_RULES); rules.update({k: v for k, v in (prev.get("rules") or {}).items() if k in rules})
+    # The recorded experiment decision is authoritative; do not treat "sin diferencia" as success.
+    decision = (prev.get("experiment") or {}).get("decision") or {}
+    if decision.get("hook_type_set") in ("situada", "definitoria"):
+        rules["hook_type"] = decision["hook_type_set"]
     if experiment_active(prev, nxt):   # one change at a time: R1–R3 stay frozen while the experiment runs
         ex = prev["experiment"]
         return rules, [f"Reglas R1–R3 congeladas por el experimento '{ex['name']}' ({ex['applies_from']}–{ex['freeze_until']})"], {}

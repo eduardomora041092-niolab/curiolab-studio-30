@@ -73,3 +73,6 @@
 - Salida completa guardada en `pipeline/editorial.json` → `experiment.decision`.
 - Nota técnica: `daily.py editorial` solo conserva en `rules` las claves de DEFAULT_RULES, así que `hook_type` puede desaparecer en el próximo recálculo; `season2_check` usa B (situada) por defecto cuando falta, así que el comportamiento es el mismo.
 - Desde ahora pueden salir de la cola las propuestas semanales, de una en una (la primera de la cola, con su ficha y `applies_from`).
+
+## 2026-12-24 — persistencia de la decisión del 10-dic
+- Se conserva la decisión original sin recalcular su evidencia: **sin diferencia**, regla situada, HIPÓTESIS no confirmada. El error técnico que descartaba rules.hook_type al recalcular se corrigió; sin cambio editorial nuevo ni modificación retroactiva.

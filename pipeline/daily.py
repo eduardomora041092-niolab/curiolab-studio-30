@@ -90,8 +90,16 @@ def season_end():
         last = max(dues)
         out[plat] = {"videos": len(ids), "first": min(dues).isoformat(), "last": last.isoformat(),
                      "last_id": ids[dues.index(last)], "per_day": (YT_DAILY.get("max") if plat == "youtube" else 3)}
+    if STUDIO.get("enabled"):
+        cfg = STUDIO
+        n = sum(1 for k in ids if k >= cfg["from_id"])
+        day = dt.date.fromisoformat(cfg["start_date"]) + dt.timedelta(days=(n-1) // cfg["max_daily"])
+        out["youtube"]["studio_target_last"] = dt.datetime.combine(day, dt.time.fromisoformat(cfg["slots"][(n-1) % cfg["max_daily"]]), TZ).isoformat()
+        out["youtube"]["studio_target_note"] = "proyección con 2/día; fechas reales en Studio, puede retrasarse"
     out["production_end"] = END.isoformat()
     out["season_end"] = max(dt.datetime.fromisoformat(out[p]["last"]) for p in CHANNELS).date().isoformat()
+    if STUDIO.get("enabled"):
+        out["season_end"] = max(out["season_end"], out["youtube"]["studio_target_last"][:10])
     return out
 
 def cmd_season_end(_):
@@ -105,7 +113,7 @@ def cmd_guard(args):
     ids = [k for k in st["videos"] if in_season(k)]
     done = bool(ids) and all(st["videos"][k]["estado"] == "PUBLISHED" for k in ids)
     last = dt.date.fromisoformat(season_end()["season_end"])
-    verdict = "ENDED" if today > last or done else ("WAITING" if today < START else "ACTIVE")
+    verdict = "ENDED" if done or (today > last and not STUDIO.get("enabled")) else ("WAITING" if today < START else "ACTIVE")
     if args and args[0] == "--detail":
         phase = "production" if today <= END else "youtube-only"
         print(json.dumps({"verdict": verdict, "phase": phase if verdict == "ACTIVE" else None, "today": today.isoformat(),
@@ -133,7 +141,7 @@ def cmd_status(args):
         out.append({"id": vid, "fecha": r["fecha"], "slot": r["slot"], "titulo": r["titulo"], "categoria": r["categoria"],
                     "gancho": r["gancho"], "concepto_visual": r["concepto_visual"], "estado": v["estado"],
                     "brazo": r.get("brazo"), "tipo_gancho": r.get("tipo_gancho"), "ficha": {k: r.get(k) for k in ("cambio", "respaldo", "evidencia", "metrica")},
-                    "needs": [n for n, c in (("spec", not spec), ("render", not (mp4 and v["qa"] and v["qa"]["all_pass"])),
+                    "needs": [n for n, c in (("spec", not spec), ("render", not ((mp4 or v.get("media_url")) and v["qa"] and v["qa"]["all_pass"])),
                                              ("host", not v["media_url"]), ("publish", True)) if c],
                     "missing_platforms": missing, "overdue": dt.date.fromisoformat(r["fecha"]) < day})
     ed = load(f"{REPO}/pipeline/editorial.json", {}) or {}
@@ -195,6 +203,8 @@ def cmd_host(args):
         log("ERROR", f"{vid} public URL not verified {url}"); print("FAILED " + url); sys.exit(1)
 
 CTA_LINE = "¿Qué objeto o fenómeno quieres que expliquemos? Te leemos en comentarios."
+
+STUDIO = (load(CONFIG_PATH, {}) or {}).get("youtube_studio") or {}
 
 YT_DAILY = ((json.load(open(CONFIG_PATH)).get("youtube_daily") or {}) if os.path.exists(CONFIG_PATH) else {})
 
@@ -310,7 +320,10 @@ def cmd_caption(args):
 def cmd_record(args):
     """record ID PLATFORM POST_ID STATUS [URL]; after a failed create_post: record ID PLATFORM - failed "MESSAGE"."""
     import queue_editorial as QE
-    vid, platform, post_id, status = args[:4]; url = args[4] if len(args) > 4 else ""
+    vid, platform, post_id, status = args[:4];
+    if platform == "youtube" and STUDIO.get("enabled"):
+        print("REFUSED: YouTube Studio nativo; usa studio-record para evidencia verificada."); sys.exit(5)
+    url = args[4] if len(args) > 4 else ""
     warn = QE.record_result(vid, platform, post_id, status, url if status == "failed" else "")
     if warn: log("WARN", warn); print(f"WARN {warn}")
     if status == "failed":
@@ -577,10 +590,19 @@ def cmd_weekly(args):
                       "proporción media vista, mediana (solo TikTok; NO sustituye a YouTube)": round(med, 3) if med is not None else None,
                       "n_videos_proporcion": len(prop)},
            "per_video_views_latest": per_video}
+    if STUDIO.get("enabled") and b.date() > dt.date.fromisoformat(STUDIO["start_date"]):
+        res["youtube"]["cobertura"] = "PARCIAL: Buffer no recibe métricas de publicaciones nativas"
+        sv = ((studio or {}).get("channel") or {}).get("views")
+        res["youtube"]["vistas (YouTube Studio)"] = {"value": sv, "status": "OK" if sv is not None else "FALTANTE",
+                                                   "source": (studio or {}).get("source", "YouTube Studio")}
     os.makedirs(os.path.dirname(out_md), exist_ok=True)
     L = [f"# CurioLab — seguimiento semanal {monday} → {(b - dt.timedelta(days=1)).date().isoformat()} (America/New_York)", "",
          "| Plataforma | Métrica | Valor | Estado / fuente |", "|---|---|---|---|",
          f"| YouTube | vistas en la semana | {res['youtube']['vistas (Buffer)']} | Buffer (capturas de metrics.csv) |"]
+    if "cobertura" in res["youtube"]:
+        L[-1] += " Cobertura parcial desde la migración."
+        x = res["youtube"]["vistas (YouTube Studio)"]
+        L.append(f"| YouTube | vistas totales de la semana | {x['value'] if x['value'] is not None else '—'} | {x['status']}: {x['source']} |")
     for label in (l for _, l in YT_FIELDS):
         x = yt[label]; L.append(f"| YouTube | {label} | {x['value'] if x['value'] is not None else '—'} | "
                                 + (x['status'] + ': ' + x['reason'] if x['status'] == 'FALTANTE' else 'OK: ' + x['source']) + " |")
@@ -593,7 +615,10 @@ def cmd_weekly(args):
     with open(wp, "a", newline="") as fh:
         w = csv.writer(fh)
         if new: w.writerow(["week", "platform", "metric", "value", "status", "source"])
-        w.writerow([monday, "youtube", "vistas", res["youtube"]["vistas (Buffer)"], "OK", "Buffer"])
+        w.writerow([monday, "youtube", "vistas", res["youtube"]["vistas (Buffer)"], "PARCIAL" if "cobertura" in res["youtube"] else "OK", "Buffer"])
+        if "cobertura" in res["youtube"]:
+            x = res["youtube"]["vistas (YouTube Studio)"]
+            w.writerow([monday, "youtube", "vistas_totales_studio", x["value"] if x["value"] is not None else "", x["status"], x["source"]])
         for label in (l for _, l in YT_FIELDS):
             x = yt[label]; w.writerow([monday, "youtube", label, x["value"] if x["value"] is not None else "", x["status"], x.get("source") or x.get("reason")])
         w.writerow([monday, "tiktok", "vistas", res["tiktok"]["vistas (Buffer)"], "OK", "Buffer"])
@@ -609,7 +634,8 @@ def cmd_export(_):
         v = st["videos"][r["id"]]; r["estado"] = v["estado"]
         r["youtube_url"] = v["posts"].get("youtube", {}).get("url", "")
         r["tiktok_url"] = v["posts"].get("tiktok", {}).get("url", "")
-        r["buffer_post_ids"] = "; ".join(f"{p}:{x['post_id']}" for p, x in v["posts"].items())
+        r["buffer_post_ids"] = "; ".join(f"{p}:{x['post_id']}" for p, x in v["posts"].items() if x.get("source") != "youtube_studio")
+        r["youtube_studio_id"] = v["posts"].get("youtube", {}).get("post_id", "") if v["posts"].get("youtube", {}).get("source") == "youtube_studio" else ""
         r["archivo"] = v.get("media_url") or ""
         if v["estado"] == "PUBLISHED": r["notas"] = ""
     with open(f"{REPO}/calendar/CurioLab_calendario_90.csv", "w", newline="", encoding="utf-8-sig") as fh:
@@ -618,7 +644,12 @@ def cmd_export(_):
     t2 = [r for r in cal if r.get("temporada") == 2]
     for r in t2:   # per-platform publish time (America/New_York): TikTok 3/day on the calendar slot, YouTube 2/day sequence
         for plat, col in (("tiktok", "tiktok_publica_NY"), ("youtube", "youtube_publica_NY")):
-            r[col] = platform_due(r["id"], plat).strftime("%Y-%m-%d %H:%M")
+            rec = st["videos"][r["id"]]["posts"].get(plat, {})
+            if plat == "youtube" and rec.get("source") == "youtube_studio":
+                actual = rec.get("published_at") or rec.get("dueAt")
+                r[col] = dt.datetime.fromisoformat(rec["published_at"]).astimezone(TZ).strftime("%Y-%m-%d %H:%M") if rec.get("published_at") else rec.get("published_date") or (dt.datetime.fromisoformat(actual).astimezone(TZ).strftime("%Y-%m-%d %H:%M") if actual else "")
+            else:
+                r[col] = platform_due(r["id"], plat).strftime("%Y-%m-%d %H:%M")
     if t2:
         with open(f"{REPO}/calendar/CurioLab_T2_calendario_270.csv", "w", newline="", encoding="utf-8-sig") as fh:
             w = csv.DictWriter(fh, fieldnames=list(t2[0].keys()), restval=""); w.writeheader(); w.writerows(t2)
@@ -631,6 +662,8 @@ def cmd_export(_):
           f"- Producción: hasta {se['production_end']} (calendario 091–360)",
           f"- TikTok (3/día): {se['tiktok']['first'][:16]} → {se['tiktok']['last'][:16]} ({se['tiktok']['videos']} vídeos)",
           f"- YouTube (2/día, extensión 2026-12-01): {se['youtube']['first'][:16]} → {se['youtube']['last'][:16]} ({se['youtube']['videos']} vídeos)"]
+    if STUDIO.get("enabled"):
+        L.append(f"- YouTube Studio nativo: objetivo proyectado {se['youtube']['studio_target_last'][:16]}, sujeto a confirmación real (2/día).")
     L += ["", "## Vídeos con actividad", "", "| ID | Fecha | Título | Estado | YouTube | TikTok | QA |", "|---|---|---|---|---|---|---|"]
     for r in cal:
         v = st["videos"][r["id"]]
@@ -647,6 +680,8 @@ def cmd_export(_):
 
 if __name__ == "__main__":
     {"guard": cmd_guard, "status": cmd_status, "render": cmd_render, "host": cmd_host, "caption": cmd_caption,
+     "studio-record": lambda a: __import__("studio_direct").cmd_record(a),
+     "studio-plan": lambda a: __import__("studio_direct").cmd_plan(a),
      "record": cmd_record, "lock": cmd_lock, "season-end": cmd_season_end, "weekly": cmd_weekly, "metrics-due": cmd_metrics_due, "compare": cmd_compare, "compare-arms": cmd_compare_arms, "metrics": cmd_metrics, "log": cmd_log, "export": cmd_export, "stage": cmd_stage, "yt-dryrun": cmd_yt_dryrun,
      **{k: (lambda a, k=k: getattr(__import__("queue_editorial"), "cmd_" + k.replace("-", "_"))(a))
         for k in ("snapshot-query", "snapshot-links", "queue", "create-next", "editorial", "cycle")}}[sys.argv[1]](sys.argv[2:])

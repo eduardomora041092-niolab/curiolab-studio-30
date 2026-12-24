@@ -5,7 +5,8 @@
   "hook_max_words": 12,
   "caption_cta": false,
   "weak_category": null,
-  "applies_from": "046"
+  "applies_from": "046",
+  "hook_type": "situada"
  },
  "reasons": [
   "R1: proporción media vista (visionado medio / duración) mediana TikTok 34% en 160 vídeos (umbral 40 %/50 %) → duración máx 33 s, gancho ≤ 12 palabras",

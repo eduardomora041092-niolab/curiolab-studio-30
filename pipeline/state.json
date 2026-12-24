@@ -13233,7 +13233,7 @@
    "duration_ms": 26433
   },
   "125": {
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1af309200229e2e5b2c33d",
@@ -13243,11 +13243,14 @@
     },
     "youtube": {
      "post_id": "uYHg9rZsCvs",
-     "status": "scheduled",
-     "url": "https://www.youtube.com/shorts/uYHg9rZsCvs",
-     "recorded": "2026-12-20T20:44:45.439Z",
-     "dueAt": "2026-12-21T15:00:00-05:00",
      "source": "youtube_studio",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/uYHg9rZsCvs",
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "published_date": "2026-12-21",
+     "dueAt": "2026-12-21T15:00:00-05:00",
      "previous_buffer_error": {
       "post_id": "6b207efb48a3319c5506167c",
       "status": "error",
@@ -13593,7 +13596,7 @@
    "duration_ms": 25400
   },
   "127": {
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1c44a7493a6639d48cdf26",
@@ -13603,11 +13606,14 @@
     },
     "youtube": {
      "post_id": "h3evQwi-a3s",
-     "status": "scheduled",
+     "source": "youtube_studio",
+     "status": "sent",
      "url": "https://www.youtube.com/shorts/h3evQwi-a3s",
-     "recorded": "2026-12-20T20:44:45.439Z",
-     "dueAt": "2026-12-22T15:00:00-05:00",
-     "source": "youtube_studio"
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "published_date": "2026-12-22",
+     "dueAt": "2026-12-22T15:00:00-05:00"
     }
    },
    "qa": {
@@ -13773,7 +13779,7 @@
    "duration_ms": 27767
   },
   "128": {
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1c44ada005c256b608a486",
@@ -13783,11 +13789,14 @@
     },
     "youtube": {
      "post_id": "OcjFa02ffIc",
-     "status": "scheduled",
+     "source": "youtube_studio",
+     "status": "sent",
      "url": "https://www.youtube.com/shorts/OcjFa02ffIc",
-     "recorded": "2026-12-20T20:44:45.439Z",
-     "dueAt": "2026-12-23T15:00:00-05:00",
-     "source": "youtube_studio"
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "published_date": "2026-12-23",
+     "dueAt": "2026-12-23T15:00:00-05:00"
     }
    },
    "qa": {
@@ -13953,7 +13962,7 @@
    "duration_ms": 27500
   },
   "129": {
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1c44b28f298016c658339f",
@@ -13963,11 +13972,14 @@
     },
     "youtube": {
      "post_id": "VWD26acYFpA",
-     "status": "scheduled",
+     "source": "youtube_studio",
+     "status": "sent",
      "url": "https://www.youtube.com/shorts/VWD26acYFpA",
-     "recorded": "2026-12-20T20:44:45.439Z",
-     "dueAt": "2026-12-24T15:00:00-05:00",
-     "source": "youtube_studio"
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "published_date": "2026-12-24",
+     "dueAt": "2026-12-24T15:00:00-05:00"
     }
    },
    "qa": {
@@ -14140,6 +14152,16 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718788350907288845",
      "recorded": "2026-12-13T13:42:49-05:00"
+    },
+    "youtube": {
+     "post_id": "HMqu7_iga9c",
+     "source": "youtube_studio",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/HMqu7_iga9c",
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "dueAt": "2026-12-25T09:00:00-05:00"
     }
    },
    "qa": {
@@ -14315,6 +14337,16 @@
      "status": "sent",
      "url": "https://tiktok.com/@curiolabstudio30/video/7718850663249169677",
      "recorded": "2026-12-13T13:42:49-05:00"
+    },
+    "youtube": {
+     "post_id": "qHSecDzaTM4",
+     "source": "youtube_studio",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/qHSecDzaTM4",
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "dueAt": "2026-12-25T13:00:00-05:00"
     }
    },
    "qa": {
