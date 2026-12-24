@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué los girasoles jóvenes giran mirando al Sol durante el día?",
+  "start": 0.0,
+  "end": 3.648
+ },
+ {
+  "i": 1,
+  "text": "Al amanecer, la planta joven mira hacia el este.",
+  "start": 3.898,
+  "end": 6.543
+ },
+ {
+  "i": 2,
+  "text": "De día, el lado este del tallo crece más rápido.",
+  "start": 6.793,
+  "end": 9.652
+ },
+ {
+  "i": 3,
+  "text": "Así el tallo se dobla hacia el oeste, siguiendo al Sol.",
+  "start": 9.902,
+  "end": 12.761
+ },
+ {
+  "i": 4,
+  "text": "De noche crece más el lado oeste y vuelve al este.",
+  "start": 13.011,
+  "end": 15.933
+ },
+ {
+  "i": 5,
+  "text": "Un reloj interno de la planta marca ese ritmo.",
+  "start": 16.183,
+  "end": 19.042
+ },
+ {
+  "i": 6,
+  "text": "De adulta, se queda mirando al este y recibe más insectos.",
+  "start": 19.292,
+  "end": 22.556
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir más ciencia.",
+  "start": 22.806,
+  "end": 24.747
+ }
+]

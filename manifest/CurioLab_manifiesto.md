@@ -1,11 +1,11 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-23T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-24T07:02-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 195
-- **PRODUCED**: 40
+- **PLANNED**: 192
+- **PRODUCED**: 43
 - **PUBLISHED**: 125
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
@@ -183,6 +183,9 @@ Actualizado: 2026-12-23T18:40-05:00 (America/New_York) · Costo real: US$0
 | 163 | 2026-12-24 | ¿Cómo baja escaleras un resorte de juguete? | PRODUCED | — | — | PASS 28.367 s -15.7 LUFS |
 | 164 | 2026-12-24 | ¿Cómo se cierra un broche de presión? | PRODUCED | — | — | PASS 26.4 s -15.8 LUFS |
 | 165 | 2026-12-24 | ¿Por qué parece haber agua en la carretera caliente? | PRODUCED | — | — | PASS 25.433 s -15.7 LUFS |
+| 166 | 2026-12-25 | ¿Cómo mide la presión un tensiómetro? | PRODUCED | — | — | PASS 26.733 s -15.6 LUFS |
+| 167 | 2026-12-25 | ¿Cómo limpia el agua un filtro de carbón? | PRODUCED | — | — | PASS 27.367 s -15.7 LUFS |
+| 168 | 2026-12-25 | ¿Por qué los girasoles jóvenes siguen al Sol? | PRODUCED | — | — | PASS 25.733 s -15.5 LUFS |
 
 ## Calendario completo
 
@@ -351,9 +354,9 @@ Actualizado: 2026-12-23T18:40-05:00 (America/New_York) · Costo real: US$0
 - 163 · 2026-12-24 · Mecanismo · ¿Cómo baja escaleras un resorte de juguete? · PRODUCED
 - 164 · 2026-12-24 · Mecanismo · ¿Cómo se cierra un broche de presión? · PRODUCED
 - 165 · 2026-12-24 · Ciencia · ¿Por qué parece haber agua en la carretera caliente? · PRODUCED
-- 166 · 2026-12-25 · Mecanismo · ¿Cómo mide la presión un tensiómetro? · PLANNED
-- 167 · 2026-12-25 · Mecanismo · ¿Cómo limpia el agua un filtro de carbón? · PLANNED
-- 168 · 2026-12-25 · Ciencia · ¿Por qué los girasoles jóvenes siguen al Sol? · PLANNED
+- 166 · 2026-12-25 · Mecanismo · ¿Cómo mide la presión un tensiómetro? · PRODUCED
+- 167 · 2026-12-25 · Mecanismo · ¿Cómo limpia el agua un filtro de carbón? · PRODUCED
+- 168 · 2026-12-25 · Ciencia · ¿Por qué los girasoles jóvenes siguen al Sol? · PRODUCED
 - 169 · 2026-12-26 · Mecanismo · ¿Cómo copia una hoja una fotocopiadora? · PLANNED
 - 170 · 2026-12-26 · Mecanismo · ¿Cómo se abre la tapa deportiva de una botella? · PLANNED
 - 171 · 2026-12-26 · Ciencia · ¿Cómo sube el agua hasta la punta de un árbol? · PLANNED

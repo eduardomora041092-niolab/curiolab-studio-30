@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué el agua sabe mejor después de pasar por el filtro?",
+  "start": 0.0,
+  "end": 3.136
+ },
+ {
+  "i": 1,
+  "text": "Dentro del filtro hay carbón activado, lleno de poros diminutos.",
+  "start": 3.386,
+  "end": 7.034
+ },
+ {
+  "i": 2,
+  "text": "Esos poros le dan muchísima superficie por dentro.",
+  "start": 7.284,
+  "end": 10.228
+ },
+ {
+  "i": 3,
+  "text": "Al pasar el agua, muchas sustancias se pegan a esa superficie.",
+  "start": 10.478,
+  "end": 14.083
+ },
+ {
+  "i": 4,
+  "text": "Así quita el cloro y lo que da mal olor y sabor.",
+  "start": 14.333,
+  "end": 17.128
+ },
+ {
+  "i": 5,
+  "text": "Pero no elimina bacterias ni los minerales del agua dura.",
+  "start": 17.378,
+  "end": 20.429
+ },
+ {
+  "i": 6,
+  "text": "Cuando sus poros se llenan, hay que cambiar el filtro.",
+  "start": 20.679,
+  "end": 23.452
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 23.702,
+  "end": 26.369
+ }
+]

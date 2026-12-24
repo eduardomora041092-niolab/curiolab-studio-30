@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué el brazalete del tensiómetro te aprieta y luego se afloja?",
+  "start": 0.0,
+  "end": 3.584
+ },
+ {
+  "i": 1,
+  "text": "Primero se infla hasta apretar la arteria del brazo.",
+  "start": 3.834,
+  "end": 6.906
+ },
+ {
+  "i": 2,
+  "text": "Así la sangre deja de pasar por un momento.",
+  "start": 7.156,
+  "end": 9.716
+ },
+ {
+  "i": 3,
+  "text": "Luego una válvula suelta el aire poco a poco.",
+  "start": 9.966,
+  "end": 12.547
+ },
+ {
+  "i": 4,
+  "text": "Con cada latido, la sangre vuelve a empujar la arteria.",
+  "start": 12.797,
+  "end": 15.827
+ },
+ {
+  "i": 5,
+  "text": "Esos empujones hacen subir y bajar la presión del brazalete.",
+  "start": 16.077,
+  "end": 19.725
+ },
+ {
+  "i": 6,
+  "text": "Un sensor mide esos pulsos y calcula tu presión.",
+  "start": 19.975,
+  "end": 22.833
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 23.083,
+  "end": 25.75
+ }
+]
