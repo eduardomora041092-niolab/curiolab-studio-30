@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-24T13:41-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-24T18:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
@@ -182,7 +182,7 @@ Actualizado: 2026-12-24T13:41-05:00 (America/New_York) · Costo real: US$0
 | 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722638664886488333 | PASS 27.2 s -15.6 LUFS |
 | 163 | 2026-12-24 | ¿Cómo baja escaleras un resorte de juguete? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722870904786521357 | PASS 28.367 s -15.7 LUFS |
 | 164 | 2026-12-24 | ¿Cómo se cierra un broche de presión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722932999347604749 | PASS 26.4 s -15.8 LUFS |
-| 165 | 2026-12-24 | ¿Por qué parece haber agua en la carretera caliente? | PRODUCED | — | — | PASS 25.433 s -15.7 LUFS |
+| 165 | 2026-12-24 | ¿Por qué parece haber agua en la carretera caliente? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7723009734885838093 | PASS 25.433 s -15.7 LUFS |
 | 166 | 2026-12-25 | ¿Cómo mide la presión un tensiómetro? | PRODUCED | — | — | PASS 26.733 s -15.6 LUFS |
 | 167 | 2026-12-25 | ¿Cómo limpia el agua un filtro de carbón? | PRODUCED | — | — | PASS 27.367 s -15.7 LUFS |
 | 168 | 2026-12-25 | ¿Por qué los girasoles jóvenes siguen al Sol? | PRODUCED | — | — | PASS 25.733 s -15.5 LUFS |
