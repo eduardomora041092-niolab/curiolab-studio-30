@@ -1,31 +1,5 @@
 {
- "run_id": "5d5fa8",
- "started": "2026-12-23T18:38:18-05:00",
- "stages": {
-  "reconcile": {
-   "status": "PASS",
-   "msg": "ocupados 3/10, crear 0, en espera 36",
-   "at": "2026-12-23T18:39:11-05:00"
-  },
-  "metrics": {
-   "status": "PASS",
-   "msg": "2 posts capturados",
-   "at": "2026-12-23T18:39:29-05:00"
-  },
-  "pre-create": {
-   "status": "PASS",
-   "msg": "ocupados 3/10, crear 0, en espera 36",
-   "at": "2026-12-23T18:39:55-05:00"
-  },
-  "scheduling": {
-   "status": "PASS",
-   "msg": "0 creados y registrados de 0 autorizados",
-   "at": "2026-12-23T18:39:55-05:00"
-  },
-  "confirm": {
-   "status": "PASS",
-   "msg": "ocupados 3/10, crear 0, en espera 36",
-   "at": "2026-12-23T18:40:19-05:00"
-  }
- }
+ "run_id": "50e9df",
+ "started": "2026-12-24T06:38:33-05:00",
+ "stages": {}
 }
