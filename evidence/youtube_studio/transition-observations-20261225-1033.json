@@ -1,0 +1,117 @@
+{
+ "source": "Nio, reporte tras inspección de Studio y Buffer; no respuesta API",
+ "verified_at": "2026-12-25T10:33:44-06:00",
+ "cancellations": {
+  "youtube": [
+   {
+    "id": "131",
+    "youtube_id": "qHSecDzaTM4",
+    "status": "private",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "YouTube Studio, Privado y no programado; observado por Nio"
+   },
+   {
+    "id": "132",
+    "youtube_id": "UYnQVCb70lA",
+    "status": "private",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "YouTube Studio, Privado y no programado; observado por Nio"
+   },
+   {
+    "id": "133",
+    "youtube_id": "H50BLEvVdl8",
+    "status": "private",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "YouTube Studio, Privado y no programado; observado por Nio"
+   }
+  ],
+  "tiktok": [
+   {
+    "id": "167",
+    "buffer_post_id": "6b2d09a9f3f624c49fdbf5d5",
+    "status": "draft",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer Drafts, observado por Nio"
+   },
+   {
+    "id": "168",
+    "buffer_post_id": "6b2d09affbf01ead730e41c0",
+    "status": "draft",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer Drafts, observado por Nio"
+   },
+   {
+    "id": "169",
+    "buffer_post_id": "6b2e5bc92b0a871074cbba7b",
+    "status": "draft",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer Drafts, observado por Nio"
+   },
+   {
+    "id": "170",
+    "buffer_post_id": "6b2e5bd06a8dfd2bf7c1cc6a",
+    "status": "draft",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer Drafts, observado por Nio"
+   },
+   {
+    "id": "171",
+    "buffer_post_id": "6b2e5bd8b153ef714d254faa",
+    "status": "draft",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer Drafts, observado por Nio"
+   }
+  ],
+  "youtube_buffer": {
+   "status": "historical_errors_only",
+   "count": 11,
+   "scheduled": 0,
+   "verified_at": "2026-12-25T10:33:44-06:00"
+  },
+  "tiktok_queue_after_old_cancellations": {
+   "scheduled": 0,
+   "verified_at": "2026-12-25T10:33:44-06:00",
+   "note": "Antes de registrar el nuevo lote"
+  },
+  "tiktok_166": {
+   "status": "unverified",
+   "note": "No se alteró sin verificación específica."
+  }
+ },
+ "new_observations": [
+  {
+   "id": "180",
+   "title": "¿Por qué un lápiz parece quebrado dentro del agua? | Profe Curi 3D",
+   "proposed_at": "2026-12-26T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "9GPKILJvYDw",
+    "scheduled_at": "2026-12-26T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "YouTube Studio, modal y lista verificados por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-26T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer, tarjeta de programación confirmada por Nio",
+    "post_id": null
+   }
+  },
+  {
+   "id": "182",
+   "title": "¿Cómo encuentra metal un detector de metales?",
+   "proposed_at": "2026-12-27T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-27T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:33:44-06:00",
+    "source": "Buffer, tarjeta de programación confirmada por Nio",
+    "post_id": null
+   }
+  }
+ ]
+}
