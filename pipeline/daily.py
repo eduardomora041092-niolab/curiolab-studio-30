@@ -39,6 +39,8 @@ CHANNELS = {"youtube": "6ad73b1a778b240e2f677dbf", "tiktok": "6ad739bd778b240e2f
 ORG = "6ad737f3bb7377f2534a518d"
 SLOT_TIMES = {1: "09:00", 2: "13:00", 3: "18:00"}   # local publish times per daily slot
 CONFIG = f"{REPO}/pipeline/config.json"
+TRANSITION = (json.load(open(CONFIG_PATH)).get("transition_3d") or {}) if os.path.exists(CONFIG_PATH) else {}
+
 MAX_NEW_PER_RUN = 3   # at most 3 new videos (one calendar day) produced per run
 
 def now_local():
@@ -124,6 +126,8 @@ def published_platforms(v):
     return sorted(p for p, x in v["posts"].items() if x.get("status") in ("sent", "scheduled", "sending"))
 
 def cmd_status(args):
+    if TRANSITION.get("enabled"):
+        print(json.dumps({"pending": [], "transition": "3D: catálogo anterior archivado; no generar ni programar voces, imágenes o vídeos."}, ensure_ascii=False)); return
     # default: everything due through TOMORROW (one day of production slack); publishing respects the Buffer limit
     day = dt.date.fromisoformat(args[1]) if len(args) > 1 and args[0] in ("--date", "--through") else now_local().date() + dt.timedelta(days=1)
     cal = {r["id"]: r for r in load(CAL)}; st = state(); out = []
@@ -679,6 +683,8 @@ def cmd_export(_):
     print(counts)
 
 if __name__ == "__main__":
+    if TRANSITION.get("enabled") and sys.argv[1] in ("render", "host", "record", "create-next"):
+        print("REFUSED: transición 3D; no crear, renderizar, alojar o registrar nuevos posts del catálogo anterior"); sys.exit(5)
     {"guard": cmd_guard, "status": cmd_status, "render": cmd_render, "host": cmd_host, "caption": cmd_caption,
      "studio-record": lambda a: __import__("studio_direct").cmd_record(a),
      "studio-plan": lambda a: __import__("studio_direct").cmd_plan(a),

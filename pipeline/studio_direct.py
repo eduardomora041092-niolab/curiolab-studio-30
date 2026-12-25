@@ -64,6 +64,8 @@ def pending(st, cal, now):
             occupied.add(t)
             return t
     result = []
+    if D.TRANSITION.get("enabled"):
+        return result  # legacy native queue archived; no uploads proposed
     for vid, r in sorted(cal.items()):
         if not (cfg["from_id"] <= vid <= D.LAST_ID):
             continue

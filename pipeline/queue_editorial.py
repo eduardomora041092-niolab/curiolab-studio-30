@@ -332,6 +332,10 @@ def plan_queue(data, st, cal, now):
             if nerr >= 2:
                 blocked.append(f"{vid} {plat}: {nerr} intentos en error; ya se recreó una vez, no se reintenta"); continue
             cands.append((D.platform_due(vid, plat), 0 if plat == "youtube" else 1, vid, plat, "recrear tras error" if nerr else "nuevo"))
+    if D.TRANSITION.get("enabled"):
+        cands = []  # owner retired the legacy catalogue; reconcile only
+        blocked = []  # old failed jobs are archived, not retried
+        warnings.append("TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.")
     cands.sort()
     lim = {l["channelId"]: l for l in data.get("limits") or []}
     create, waiting = [], []
@@ -464,6 +468,8 @@ def cmd_queue(args):
     print(json.dumps(plan, ensure_ascii=False, indent=1))
 
 def cmd_create_next(_):
+    if D.TRANSITION.get("enabled"):
+        print("REFUSED: cola antigua archivada por transición 3D"); sys.exit(5)
     """create-next -> the next post to create from an authorised, still-valid plan, one at a time. Refuses while the
     previously offered item has not been recorded (`record ... <post_id> <status>` or `record ... - failed`), never
     offers an item twice and never offers an item whose (video, channel) already has a live post in state."""

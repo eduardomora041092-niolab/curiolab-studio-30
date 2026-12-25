@@ -96,5 +96,21 @@
   ],
   "authorized": "2026-12-24: Eduardo — Sí, migrar y corregir CurioLab",
   "note": "YouTube Studio nativo; Buffer solo TikTok. Mantener yt_hold.json histórico; no crear YouTube por Buffer aunque se retire el hold."
+ },
+ "transition_3d": {
+  "enabled": true,
+  "mode": "hold_legacy",
+  "legacy_catalog": {
+   "first_id": "091",
+   "last_id": "360"
+  },
+  "authorized": "2026-12-25: Eduardo — cancelar la cola anterior no publicada, conservar publicados y material, iniciar un 3D diario en ambas plataformas",
+  "new_batch": {
+   "status": "pending_verification",
+   "tentative_start": "2026-12-26",
+   "max_daily_per_platform": 1,
+   "assets": []
+  },
+  "note": "No producir, alojar ni crear publicaciones de catálogo antiguo; conservar historial y archivar pendientes. Solo conciliación de publicaciones existentes. La nueva cola usa activos 3D aprobados y verificaciones nativas."
  }
 }

@@ -5,6 +5,14 @@ siempre después de una hora de publicación (09:00, 13:00, 18:00) para verifica
 mismo RUNBOOK; producen solo lo que falte y programan solo lo que quepa en la cola. Todo es idempotente: repetir la
 ejecución nunca debe crear publicaciones duplicadas.
 
+## PRIORIDAD ABSOLUTA — transición 3D (autorización Eduardo 25-dic-2026)
+
+La instrucción posterior sustituye todos los calendarios, colas y órdenes de producción antiguas; no se eliminan archivos ni publicaciones públicas. `pipeline/config.json → transition_3d.enabled` es el bloqueo permanente del catálogo anterior.
+- Si enabled=true, **no crear, mover, publicar, renderizar ni alojar ningún vídeo 091–360 del calendario antiguo**. No usar Buffer para YouTube, no rellenar huecos antiguos, no reactivar retenciones, no regenerar. No gastar créditos ni generar material nuevo en esta fase.
+- Antes de seguir el paso 0 o producir, leer la configuración; si transición activa, usar una ejecución de solo lectura: verificación de posts existentes y métricas (sin borrar ni alterar publicaciones), reportar que el catálogo está archivado y tomar nota de cualquier cancelación o publicación observada. No intentar publicar por ningún conector en esta fase. El operador Nio programa siete piezas 3D ya aprobadas, una por plataforma al día, con IDs/fechas verificados; espera las confirmaciones en el registro de transición.
+- Mantener acceso a todo el historial y medios existentes. Los borradores y publicaciones anteriores no aprobados quedan fuera del plan. El archivo `pipeline/legacy_backlog_20261225.json` conserva la foto del estado observado en el repo al momento de autorización, NO confirma cancelación real ni publicación posterior.
+- Cuando se complete la cola aprobada, preparar únicamente fichas de temas nuevos (idea, mecanismo real, fuentes contrastables, gancho, planos 3D con Profe Curi E, QA, no duplicados). No render ni voz ni vídeo ni subida sin una autorización posterior y explícita. Nunca volver al formato/plazos antiguos.
+
 ## Alcance y prohibiciones
 - Proyecto exclusivo: CurioLab Studio 30. Organización de Buffer `6ad737f3bb7377f2534a518d`.
   Canales: YouTube `6ad73b1a778b240e2f677dbf` y TikTok `6ad739bd778b240e2f677654`.

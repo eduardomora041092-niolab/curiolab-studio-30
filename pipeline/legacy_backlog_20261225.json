@@ -1,0 +1,1726 @@
+{
+ "captured_from_commit": "ee44a8b15a63d58a5f37c007c4ab6ae6563d5477",
+ "note": "Archivo del catálogo anterior no publicado en ambas plataformas; no implica cancelación.",
+ "videos": {
+  "130": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-130/CurioLab_130.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1d9658e4127730e1796f36",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718788350907288845",
+     "recorded": "2026-12-13T13:42:49-05:00"
+    },
+    "youtube": {
+     "post_id": "HMqu7_iga9c",
+     "source": "youtube_studio",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/HMqu7_iga9c",
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "dueAt": "2026-12-25T09:00:00-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "131": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-131/CurioLab_131.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1d965ee4127730e1796fa7",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718850663249169677",
+     "recorded": "2026-12-13T13:42:49-05:00"
+    },
+    "youtube": {
+     "post_id": "qHSecDzaTM4",
+     "source": "youtube_studio",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/qHSecDzaTM4",
+     "recorded": "2026-12-24T18:49:57-05:00",
+     "verified_at": "2026-12-24T18:49:57-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "dueAt": "2026-12-25T13:00:00-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "132": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-132/CurioLab_132.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1d97cc669944ad5fee4a95",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7718927521747602702",
+     "recorded": "2026-12-13T18:43:01-05:00"
+    },
+    "youtube": {
+     "post_id": "UYnQVCb70lA",
+     "source": "youtube_studio",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/UYnQVCb70lA",
+     "recorded": "2026-12-24T18:52:13-05:00",
+     "verified_at": "2026-12-24T18:52:13-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "dueAt": "2026-12-26T09:00:00-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "133": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-133/CurioLab_133.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1ee859bee0e9daaef9feee",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719159974651366670",
+     "recorded": "2026-12-14T13:43:17-05:00"
+    },
+    "youtube": {
+     "post_id": "H50BLEvVdl8",
+     "source": "youtube_studio",
+     "status": "scheduled",
+     "url": "https://www.youtube.com/shorts/H50BLEvVdl8",
+     "recorded": "2026-12-24T18:52:13-05:00",
+     "verified_at": "2026-12-24T18:52:13-05:00",
+     "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
+     "dueAt": "2026-12-26T13:00:00-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "134": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-134/CurioLab_134.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1f2ea55764005428aa118e",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719222120282180878",
+     "recorded": "2026-12-14T13:43:17-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "135": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-135/CurioLab_135.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b1f2eab5764005428aa1197",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719298863269498143",
+     "recorded": "2026-12-14T18:40:06-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "136": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-136/CurioLab_136.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2039f6064341bc16d90aa9",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719531025583328526",
+     "recorded": "2026-12-15T13:48:16-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "137": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-137/CurioLab_137.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2039feb32ad8da67004dd8",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719593265233661197",
+     "recorded": "2026-12-15T13:48:16-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "138": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-138/CurioLab_138.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b203ba603b886aec637e04e",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719669994119761166",
+     "recorded": "2026-12-15T18:40:02-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "139": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-139/CurioLab_139.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b218c5ef3e0f254b8fb6fce",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719902106278399245",
+     "recorded": "2026-12-16T13:39:01-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "140": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-140/CurioLab_140.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b218c6593c5b5ab8e47641b",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7719964292849716493",
+     "recorded": "2026-12-16T13:39:01-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "141": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-141/CurioLab_141.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b21df5c582d8d7ab2966d6a",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7720040921437310222",
+     "recorded": "2026-12-16T18:39:23-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "142": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-142/CurioLab_142.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b227f3e3b90f207d6010f1c",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7720273381391633678",
+     "recorded": "2026-12-17T13:39:10-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "143": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-143/CurioLab_143.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b227f44cb21e3bfd4fae2d1",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7720335641111727373",
+     "recorded": "2026-12-17T13:39:10-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "144": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-144/CurioLab_144.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b22daf8b3096f3a2211bb63",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7720412116028591374",
+     "recorded": "2026-12-17T18:39:12-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "145": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-145/CurioLab_145.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b23cdd1b29988b5a566e2f2",
+     "status": "sent",
+     "url": "https://www.tiktok.com/@curiolabstudio30/video/7720644269995805965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "recorded": "2026-12-18T13:39:25-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "146": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-146/CurioLab_146.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b23cdd81dcdc9d0363d9a25",
+     "status": "sent",
+     "url": "https://www.tiktok.com/@curiolabstudio30/video/7720706473025686815?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "recorded": "2026-12-18T13:39:25-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "147": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-147/CurioLab_147.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b23cdde71e4246966908bc9",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7720783159914220813",
+     "recorded": "2026-12-18T18:39:05-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "148": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-148/CurioLab_148.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b252114897aab219c57f98b",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721015426993376525",
+     "recorded": "2026-12-19T13:39:03-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "149": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-149/CurioLab_149.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b25211a897aab219c57fbe7",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721077251080539406",
+     "recorded": "2026-12-19T13:39:03-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "150": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-150/CurioLab_150.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b25211f18f908a548cfb5ed",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721154250381724942",
+     "recorded": "2026-12-19T18:39:07-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "151": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-151/CurioLab_151.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b267161b69b913abbc32120",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721386193660677406",
+     "recorded": "2026-12-20T13:39:12-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "152": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-152/CurioLab_152.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b267167b69b913abbc32177",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721448189601139981",
+     "recorded": "2026-12-20T13:39:12-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "153": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-153/CurioLab_153.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b26716ca35e6e409dc00155",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721525430687108366",
+     "recorded": "2026-12-20T18:41:32-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "154": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-154/CurioLab_154.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b27c2bb425e7504c4a0f1c9",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721757723439713550",
+     "recorded": "2026-12-21T13:39:07-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "155": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-155/CurioLab_155.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b27c2c08853afb10b2bc043",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721820020350799118",
+     "recorded": "2026-12-21T13:39:07-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "156": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-156/CurioLab_156.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b27c2c5cdca2b4c2a7fe573",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7721896558119193869",
+     "recorded": "2026-12-21T18:38:59-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "157": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-157/CurioLab_157.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b291402ef20f70279ac10b9",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722128682243935501",
+     "recorded": "2026-12-22T13:39:38-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "158": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-158/CurioLab_158.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b29140847258d916e23d560",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722190804541902093",
+     "recorded": "2026-12-22T13:39:38-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "159": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-159/CurioLab_159.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b29140e30765c7d27f3ec4b",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722267602134895885",
+     "recorded": "2026-12-22T18:39:10-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "160": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-160/CurioLab_160.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2a67f8f8057d7efacc7954",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722499706214960397",
+     "recorded": "2026-12-23T13:38:42-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "161": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-161/CurioLab_161.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2a67fe567320170e751434",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722561905952410893",
+     "recorded": "2026-12-23T13:38:42-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "162": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-162/CurioLab_162.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2a6804567320170e7517db",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722638664886488333",
+     "recorded": "2026-12-23T18:39:11-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "163": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-163/CurioLab_163.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2bb7cf62c30aa416a493fb",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722870904786521357",
+     "recorded": "2026-12-24T13:39:53-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "164": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-164/CurioLab_164.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2bb7ec62c30aa416a4c2f7",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7722932999347604749",
+     "recorded": "2026-12-24T13:39:53-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "165": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-165/CurioLab_165.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2bb7fe08c4107d98271685",
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7723009734885838093",
+     "recorded": "2026-12-24T18:39:01-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "166": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-166/CurioLab_166.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2d09a2a67e7d5caa8df59e",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-24T07:01:41-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "167": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-167/CurioLab_167.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2d09a9f3f624c49fdbf5d5",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-24T07:01:47-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "168": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-168/CurioLab_168.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2d09affbf01ead730e41c0",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-24T07:01:53-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "169": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-169/CurioLab_169.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2e5bc92b0a871074cbba7b",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-25T07:04:28-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "170": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-170/CurioLab_170.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2e5bd06a8dfd2bf7c1cc6a",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-25T07:04:35-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "171": {
+   "estado": "PRODUCED",
+   "media_url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-171/CurioLab_171.mp4",
+   "posts": {
+    "tiktok": {
+     "post_id": "6b2e5bd8b153ef714d254faa",
+     "status": "scheduled",
+     "url": "",
+     "recorded": "2026-12-25T07:04:43-05:00"
+    }
+   },
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "172": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "173": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "174": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "175": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "176": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "177": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "178": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "179": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "180": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "181": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "182": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "183": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "184": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "185": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "186": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "187": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "188": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "189": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "190": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "191": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "192": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "193": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "194": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "195": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "196": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "197": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "198": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "199": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "200": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "201": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "202": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "203": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "204": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "205": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "206": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "207": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "208": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "209": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "210": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "211": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "212": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "213": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "214": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "215": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "216": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "217": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "218": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "219": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "220": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "221": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "222": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "223": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "224": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "225": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "226": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "227": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "228": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "229": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "230": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "231": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "232": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "233": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "234": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "235": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "236": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "237": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "238": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "239": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "240": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "241": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "242": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "243": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "244": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "245": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "246": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "247": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "248": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "249": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "250": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "251": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "252": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "253": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "254": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "255": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "256": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "257": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "258": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "259": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "260": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "261": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "262": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "263": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "264": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "265": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "266": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "267": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "268": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "269": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "270": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "271": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "272": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "273": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "274": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "275": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "276": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "277": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "278": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "279": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "280": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "281": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "282": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "283": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "284": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "285": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "286": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "287": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "288": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "289": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "290": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "291": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "292": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "293": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "294": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "295": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "296": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "297": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "298": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "299": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "300": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "301": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "302": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "303": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "304": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "305": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "306": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "307": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "308": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "309": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "310": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "311": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "312": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "313": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "314": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "315": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "316": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "317": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "318": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "319": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "320": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "321": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "322": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "323": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "324": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "325": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "326": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "327": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "328": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "329": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "330": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "331": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "332": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "333": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "334": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "335": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "336": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "337": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "338": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "339": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "340": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "341": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "342": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "343": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "344": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "345": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "346": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "347": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "348": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "349": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "350": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "351": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "352": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "353": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "354": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "355": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "356": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "357": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "358": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "359": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  },
+  "360": {
+   "estado": "PLANNED",
+   "media_url": null,
+   "posts": {},
+   "disposition": "archivado del plan anterior; status real pendiente de conciliación si no estaba sent"
+  }
+ }
+}
