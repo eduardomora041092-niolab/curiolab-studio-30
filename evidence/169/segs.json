@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "¿Por qué tu copia sale calientita de la fotocopiadora?",
+  "start": 0.0,
+  "end": 2.88
+ },
+ {
+  "i": 1,
+  "text": "Adentro gira un tambor con carga eléctrica estática.",
+  "start": 3.13,
+  "end": 6.074
+ },
+ {
+  "i": 2,
+  "text": "Una lámpara ilumina tu hoja, y lo blanco refleja la luz.",
+  "start": 6.324,
+  "end": 9.375
+ },
+ {
+  "i": 3,
+  "text": "Donde llega esa luz, el tambor pierde su carga.",
+  "start": 9.625,
+  "end": 12.377
+ },
+ {
+  "i": 4,
+  "text": "Las letras oscuras dejan zonas cargadas, y ahí se pega el tóner.",
+  "start": 12.627,
+  "end": 16.339
+ },
+ {
+  "i": 5,
+  "text": "Luego la hoja nueva, con más carga, atrae el tóner del tambor.",
+  "start": 16.589,
+  "end": 20.045
+ },
+ {
+  "i": 6,
+  "text": "Al final, rodillos calientes derriten el tóner: por eso sale calientita.",
+  "start": 20.295,
+  "end": 24.348
+ },
+ {
+  "i": 7,
+  "text": "Sígueme para descubrir cómo funcionan más cosas.",
+  "start": 24.598,
+  "end": 27.265
+ }
+]

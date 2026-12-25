@@ -1,18 +1,19 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-24T18:40-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
-- **PLANNED**: 192
-- **PRODUCED**: 43
-- **PUBLISHED**: 125
+- **PLANNED**: 189
+- **PRODUCED**: 42
+- **PUBLISHED**: 129
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
 - Producción: hasta 2027-02-27 (calendario 091–360)
 - TikTok (3/día): 2026-11-30T09:00 → 2027-02-27T18:00 (270 vídeos)
 - YouTube (2/día, extensión 2026-12-01): 2026-11-30T09:00 → 2027-04-14T09:00 (270 vídeos)
+- YouTube Studio nativo: objetivo proyectado 2027-04-19T09:00, sujeto a confirmación real (2/día).
 
 ## Vídeos con actividad
 
@@ -142,15 +143,15 @@ Actualizado: 2026-12-24T18:40-05:00 (America/New_York) · Costo real: US$0
 | 122 | 2026-12-10 | ¿Cómo pesa una báscula digital? | PUBLISHED | https://www.youtube.com/shorts/UT0kf-doOls | https://tiktok.com/@curiolabstudio30/video/7717737618724752654 | PASS 27.2 s -15.6 LUFS |
 | 123 | 2026-12-10 | ¿Por qué sopla el viento? | PUBLISHED | https://www.youtube.com/shorts/wwci07DqqDw | https://tiktok.com/@curiolabstudio30/video/7717814530411220237 | PASS 26.933 s -15.4 LUFS |
 | 124 | 2026-12-11 | ¿Cómo acerca la imagen un zoom óptico? | PUBLISHED | https://www.youtube.com/shorts/mE5ix9XhuYA | https://tiktok.com/@curiolabstudio30/video/7718046466685652238 | PASS 26.433 s -15.8 LUFS |
-| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PRODUCED | https://www.youtube.com/shorts/uYHg9rZsCvs | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
+| 125 | 2026-12-11 | ¿Cómo se sostiene un avión en el aire? | PUBLISHED | https://www.youtube.com/shorts/uYHg9rZsCvs | https://tiktok.com/@curiolabstudio30/video/7718108735889034510 | PASS 25.767 s -15.5 LUFS |
 | 126 | 2026-12-11 | ¿Cómo se forman las estalactitas? | PUBLISHED | https://www.youtube.com/shorts/hCahWBo0x00 | https://tiktok.com/@curiolabstudio30/video/7718185669029399822 | PASS 25.4 s -15.6 LUFS |
-| 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PRODUCED | https://www.youtube.com/shorts/h3evQwi-a3s | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
-| 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PRODUCED | https://www.youtube.com/shorts/OcjFa02ffIc | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
-| 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PRODUCED | https://www.youtube.com/shorts/VWD26acYFpA | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
-| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
-| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
-| 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
-| 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719159974651366670 | PASS 27.367 s -15.6 LUFS |
+| 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PUBLISHED | https://www.youtube.com/shorts/h3evQwi-a3s | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
+| 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PUBLISHED | https://www.youtube.com/shorts/OcjFa02ffIc | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
+| 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PUBLISHED | https://www.youtube.com/shorts/VWD26acYFpA | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
+| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | https://www.youtube.com/shorts/HMqu7_iga9c | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
+| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | https://www.youtube.com/shorts/qHSecDzaTM4 | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
+| 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | https://www.youtube.com/shorts/UYnQVCb70lA | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
+| 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | https://www.youtube.com/shorts/H50BLEvVdl8 | https://tiktok.com/@curiolabstudio30/video/7719159974651366670 | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719222120282180878 | PASS 28.4 s -15.4 LUFS |
 | 135 | 2026-12-14 | ¿Por qué se oxida el hierro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719298863269498143 | PASS 28.133 s -15.8 LUFS |
 | 136 | 2026-12-15 | ¿Cómo saca un espresso una cafetera de presión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719531025583328526 | PASS 27.333 s -15.5 LUFS |
@@ -186,6 +187,9 @@ Actualizado: 2026-12-24T18:40-05:00 (America/New_York) · Costo real: US$0
 | 166 | 2026-12-25 | ¿Cómo mide la presión un tensiómetro? | PRODUCED | — | — | PASS 26.733 s -15.6 LUFS |
 | 167 | 2026-12-25 | ¿Cómo limpia el agua un filtro de carbón? | PRODUCED | — | — | PASS 27.367 s -15.7 LUFS |
 | 168 | 2026-12-25 | ¿Por qué los girasoles jóvenes siguen al Sol? | PRODUCED | — | — | PASS 25.733 s -15.5 LUFS |
+| 169 | 2026-12-26 | ¿Cómo copia una hoja una fotocopiadora? | PRODUCED | — | — | PASS 28.233 s -15.8 LUFS |
+| 170 | 2026-12-26 | ¿Cómo se abre la tapa deportiva de una botella? | PRODUCED | — | — | PASS 27.267 s -15.7 LUFS |
+| 171 | 2026-12-26 | ¿Cómo sube el agua hasta la punta de un árbol? | PRODUCED | — | — | PASS 26.1 s -15.5 LUFS |
 
 ## Calendario completo
 
@@ -313,11 +317,11 @@ Actualizado: 2026-12-24T18:40-05:00 (America/New_York) · Costo real: US$0
 - 122 · 2026-12-10 · Mecanismo · ¿Cómo pesa una báscula digital? · PUBLISHED
 - 123 · 2026-12-10 · Ciencia · ¿Por qué sopla el viento? · PUBLISHED
 - 124 · 2026-12-11 · Mecanismo · ¿Cómo acerca la imagen un zoom óptico? · PUBLISHED
-- 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PRODUCED
+- 125 · 2026-12-11 · Mecanismo · ¿Cómo se sostiene un avión en el aire? · PUBLISHED
 - 126 · 2026-12-11 · Ciencia · ¿Cómo se forman las estalactitas? · PUBLISHED
-- 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PRODUCED
-- 128 · 2026-12-12 · Mecanismo · ¿Cómo avanza un carrito de juguete a fricción? · PRODUCED
-- 129 · 2026-12-12 · Ciencia · ¿Por qué flotan los astronautas? · PRODUCED
+- 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PUBLISHED
+- 128 · 2026-12-12 · Mecanismo · ¿Cómo avanza un carrito de juguete a fricción? · PUBLISHED
+- 129 · 2026-12-12 · Ciencia · ¿Por qué flotan los astronautas? · PUBLISHED
 - 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PRODUCED
 - 131 · 2026-12-13 · Mecanismo · ¿Cómo gira una rueda de la fortuna? · PRODUCED
 - 132 · 2026-12-13 · Ciencia · ¿Por qué duele la cabeza al comer helado rápido? · PRODUCED
@@ -357,9 +361,9 @@ Actualizado: 2026-12-24T18:40-05:00 (America/New_York) · Costo real: US$0
 - 166 · 2026-12-25 · Mecanismo · ¿Cómo mide la presión un tensiómetro? · PRODUCED
 - 167 · 2026-12-25 · Mecanismo · ¿Cómo limpia el agua un filtro de carbón? · PRODUCED
 - 168 · 2026-12-25 · Ciencia · ¿Por qué los girasoles jóvenes siguen al Sol? · PRODUCED
-- 169 · 2026-12-26 · Mecanismo · ¿Cómo copia una hoja una fotocopiadora? · PLANNED
-- 170 · 2026-12-26 · Mecanismo · ¿Cómo se abre la tapa deportiva de una botella? · PLANNED
-- 171 · 2026-12-26 · Ciencia · ¿Cómo sube el agua hasta la punta de un árbol? · PLANNED
+- 169 · 2026-12-26 · Mecanismo · ¿Cómo copia una hoja una fotocopiadora? · PRODUCED
+- 170 · 2026-12-26 · Mecanismo · ¿Cómo se abre la tapa deportiva de una botella? · PRODUCED
+- 171 · 2026-12-26 · Ciencia · ¿Cómo sube el agua hasta la punta de un árbol? · PRODUCED
 - 172 · 2026-12-27 · Mecanismo · ¿Cómo ayuda una polea a levantar peso? · PLANNED
 - 173 · 2026-12-27 · Mecanismo · ¿Cómo suena un silbato? · PLANNED
 - 174 · 2026-12-27 · Ciencia · ¿Por qué la Luna se ve más grande en el horizonte? · PLANNED

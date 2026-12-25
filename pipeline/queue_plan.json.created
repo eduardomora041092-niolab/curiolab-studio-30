@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:01:32-05:00",
+ "generated": "2026-12-25T07:04:16-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 3,
@@ -28,17 +28,17 @@
  "reconciled": [],
  "create": [
   {
-   "id": "166",
+   "id": "169",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-25T09:00:00-05:00",
-   "text": "¿Cómo mide la presión un tensiómetro?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-26T09:00:00-05:00",
+   "text": "¿Cómo copia una hoja una fotocopiadora?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-166/CurioLab_166.mp4",
-    "title": "CurioLab_166.mp4",
-    "thumbnailOffset": 3434
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-169/CurioLab_169.mp4",
+    "title": "CurioLab_169.mp4",
+    "thumbnailOffset": 2730
    },
    "metadata": {
     "tiktok": {
@@ -47,17 +47,17 @@
    }
   },
   {
-   "id": "167",
+   "id": "170",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-25T13:00:00-05:00",
-   "text": "¿Cómo limpia el agua un filtro de carbón?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
+   "dueAt": "2026-12-26T13:00:00-05:00",
+   "text": "¿Cómo se abre la tapa deportiva de una botella?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #ComoFunciona #Curiosidades #Ciencia #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-167/CurioLab_167.mp4",
-    "title": "CurioLab_167.mp4",
-    "thumbnailOffset": 2986
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-170/CurioLab_170.mp4",
+    "title": "CurioLab_170.mp4",
+    "thumbnailOffset": 3050
    },
    "metadata": {
     "tiktok": {
@@ -66,17 +66,17 @@
    }
   },
   {
-   "id": "168",
+   "id": "171",
    "platform": "tiktok",
    "channelId": "6ad739bd778b240e2f677654",
    "reason": "nuevo",
    "mode": "customScheduled",
-   "dueAt": "2026-12-25T18:00:00-05:00",
-   "text": "¿Por qué los girasoles jóvenes siguen al Sol?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
+   "dueAt": "2026-12-26T18:00:00-05:00",
+   "text": "¿Cómo sube el agua hasta la punta de un árbol?\n\nExplicado en menos de 35 segundos.\n\n#CurioLab #Ciencia #Curiosidades #Naturaleza #Shorts",
    "asset": {
-    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-168/CurioLab_168.mp4",
-    "title": "CurioLab_168.mp4",
-    "thumbnailOffset": 3498
+    "url": "https://raw.githubusercontent.com/eduardomora041092-niolab/curiolab-studio-30/media-171/CurioLab_171.mp4",
+    "title": "CurioLab_171.mp4",
+    "thumbnailOffset": 2666
    },
    "metadata": {
     "tiktok": {
@@ -87,256 +87,250 @@
  ],
  "waiting": [
   {
-   "id": "130",
-   "platform": "youtube",
-   "dueAt": "2026-12-20T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "131",
-   "platform": "youtube",
-   "dueAt": "2026-12-20T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "132",
-   "platform": "youtube",
-   "dueAt": "2026-12-21T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
-   "id": "133",
-   "platform": "youtube",
-   "dueAt": "2026-12-21T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
-  },
-  {
    "id": "134",
    "platform": "youtube",
    "dueAt": "2026-12-22T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "135",
    "platform": "youtube",
    "dueAt": "2026-12-22T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "136",
    "platform": "youtube",
    "dueAt": "2026-12-23T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "137",
    "platform": "youtube",
    "dueAt": "2026-12-23T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "138",
    "platform": "youtube",
    "dueAt": "2026-12-24T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "139",
    "platform": "youtube",
    "dueAt": "2026-12-24T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "140",
    "platform": "youtube",
    "dueAt": "2026-12-25T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "141",
    "platform": "youtube",
    "dueAt": "2026-12-25T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "142",
    "platform": "youtube",
    "dueAt": "2026-12-26T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "143",
    "platform": "youtube",
    "dueAt": "2026-12-26T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "144",
    "platform": "youtube",
    "dueAt": "2026-12-27T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "145",
    "platform": "youtube",
    "dueAt": "2026-12-27T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "146",
    "platform": "youtube",
    "dueAt": "2026-12-28T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "147",
    "platform": "youtube",
    "dueAt": "2026-12-28T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "148",
    "platform": "youtube",
    "dueAt": "2026-12-29T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "149",
    "platform": "youtube",
    "dueAt": "2026-12-29T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "150",
    "platform": "youtube",
    "dueAt": "2026-12-30T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "151",
    "platform": "youtube",
    "dueAt": "2026-12-30T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "152",
    "platform": "youtube",
    "dueAt": "2026-12-31T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "153",
    "platform": "youtube",
    "dueAt": "2026-12-31T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "154",
    "platform": "youtube",
    "dueAt": "2027-01-01T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "155",
    "platform": "youtube",
    "dueAt": "2027-01-01T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "156",
    "platform": "youtube",
    "dueAt": "2027-01-02T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "157",
    "platform": "youtube",
    "dueAt": "2027-01-02T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "158",
    "platform": "youtube",
    "dueAt": "2027-01-03T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "159",
    "platform": "youtube",
    "dueAt": "2027-01-03T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "160",
    "platform": "youtube",
    "dueAt": "2027-01-04T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "161",
    "platform": "youtube",
    "dueAt": "2027-01-04T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "162",
    "platform": "youtube",
    "dueAt": "2027-01-05T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "163",
    "platform": "youtube",
    "dueAt": "2027-01-05T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "164",
    "platform": "youtube",
    "dueAt": "2027-01-06T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "165",
    "platform": "youtube",
    "dueAt": "2027-01-06T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "166",
    "platform": "youtube",
    "dueAt": "2027-01-07T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "167",
    "platform": "youtube",
    "dueAt": "2027-01-07T13:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   },
   {
    "id": "168",
    "platform": "youtube",
    "dueAt": "2027-01-08T09:00:00-05:00",
-   "reason": "cola diferida: YouTube retenido tras rechazo de Buffer"
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
+  },
+  {
+   "id": "169",
+   "platform": "youtube",
+   "dueAt": "2027-01-08T13:00:00-05:00",
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
+  },
+  {
+   "id": "170",
+   "platform": "youtube",
+   "dueAt": "2027-01-09T09:00:00-05:00",
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
+  },
+  {
+   "id": "171",
+   "platform": "youtube",
+   "dueAt": "2027-01-09T13:00:00-05:00",
+   "reason": "YouTube Studio nativo: pendiente de operador; Buffer no publica YouTube"
   }
  ],
  "blocked": [],
  "warnings": [
-  "YT RETENIDO desde 2026-12-15T19:46:00-05:00: Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). (create_post customScheduled 2026-12-18T13:30-05:00) — no se crea YouTube hasta revisar"
+  "YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica."
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261224T070132_pre-create_c3aa986ce62d/",
+   "file": "evidence/buffer/20261225T070416_pre-create_ee933dd7ac7b/",
    "files": {
-    "account.json": "2061cd377997efb82edb1a9b844fc2d3fba3cedcc41092eb03043f7756f9b0e1",
-    "errors.json": "55ea9e4836bcfd736bcc64aab86efc03bddd0501e2727156545e24029074dca5",
-    "open.json": "0917638eaebae780d3cff80f6952bc48fe8a9d14f4ae8fd6b737de2e68421e3a",
-    "recent.json": "267861cba760a7e8fafde2896fa9ebf471a10b7a488655c083aa203da329e0db"
+    "account.json": "00a1c35f341de8fb1b4983ed5d2f1d8b23f08359f924055cd67623ba92e594dc",
+    "errors.json": "cd662246f1ff0150cf32588db4d1638b0a8a90d8a2599f16f6bbdb6378b522c5",
+    "open.json": "a0381d530c0f1787bd317646160d11f229137809fad55240024d0bedda87f012",
+    "recent.json": "faecfdabeccfe54b656bd397fc69ef0379ca44c6b4d5d02ca0b7c4af6a5e9a58"
    },
-   "nonce": "c3aa986ce62d",
-   "nonce_issued": "2026-12-24T07:01:11-05:00",
-   "buffer_time": "2026-12-24T07:01:21-05:00",
+   "nonce": "ee933dd7ac7b",
+   "nonce_issued": "2026-12-25T07:03:59-05:00",
+   "buffer_time": "2026-12-25T07:04:06-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
@@ -346,36 +340,36 @@
   }
  ],
  "for_create": true,
- "valid_until": "2026-12-24T07:11:32-05:00",
+ "valid_until": "2026-12-25T07:14:16-05:00",
  "offered": [
   {
-   "id": "166",
+   "id": "169",
    "platform": "tiktok",
-   "offered": "2026-12-24T07:01:34-05:00",
+   "offered": "2026-12-25T07:04:20-05:00",
    "result": {
-    "post_id": "6b2d09a2a67e7d5caa8df59e",
+    "post_id": "6b2e5bc92b0a871074cbba7b",
     "status": "scheduled",
-    "at": "2026-12-24T07:01:41-05:00"
+    "at": "2026-12-25T07:04:28-05:00"
    }
   },
   {
-   "id": "167",
+   "id": "170",
    "platform": "tiktok",
-   "offered": "2026-12-24T07:01:41-05:00",
+   "offered": "2026-12-25T07:04:28-05:00",
    "result": {
-    "post_id": "6b2d09a9f3f624c49fdbf5d5",
+    "post_id": "6b2e5bd06a8dfd2bf7c1cc6a",
     "status": "scheduled",
-    "at": "2026-12-24T07:01:47-05:00"
+    "at": "2026-12-25T07:04:35-05:00"
    }
   },
   {
-   "id": "168",
+   "id": "171",
    "platform": "tiktok",
-   "offered": "2026-12-24T07:01:47-05:00",
+   "offered": "2026-12-25T07:04:35-05:00",
    "result": {
-    "post_id": "6b2d09affbf01ead730e41c0",
+    "post_id": "6b2e5bd8b153ef714d254faa",
     "status": "scheduled",
-    "at": "2026-12-24T07:01:53-05:00"
+    "at": "2026-12-25T07:04:43-05:00"
    }
   }
  ]
