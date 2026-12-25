@@ -1,12 +1,12 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-25T13:40-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
 - **PLANNED**: 189
-- **PRODUCED**: 42
-- **PUBLISHED**: 129
+- **PRODUCED**: 41
+- **PUBLISHED**: 130
 
 ## Cierre de la temporada 2 por plataforma (America/New_York)
 
@@ -29,7 +29,7 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 | 008 | 2026-10-22 | ¿Cómo funciona la cisterna del inodoro? | PUBLISHED | https://www.youtube.com/shorts/5QS_mlGWUD0 | https://www.tiktok.com/@curiolabstudio30/video/7699538967401630990?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 26.833 s -15.6 LUFS |
 | 009 | 2026-10-22 | ¿Cómo se forma un arcoíris? | PUBLISHED | https://www.youtube.com/shorts/3nWoO3ciUlw | https://www.tiktok.com/@curiolabstudio30/video/7699615680085200141?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 27.3 s -15.6 LUFS |
 | 010 | 2026-10-23 | ¿Cómo enfría un refrigerador? | PUBLISHED | https://www.youtube.com/shorts/i_6Acz7NYTI | https://www.tiktok.com/@curiolabstudio30/video/7699848059139706125?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 29.3 s -15.6 LUFS |
-| 011 | 2026-10-23 | ¿Cómo calienta un microondas? | PUBLISHED | https://www.youtube.com/shorts/WBy_WeWPF_g | https://www.tiktok.com/@curiolabstudio30/video/7699909761600392461?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 30.0 s -15.6 LUFS |
+| 011 | 2026-10-23 | ¿Cómo calienta un microondas? | PUBLISHED | https://www.youtube.com/shorts/WBy_WeWPF_g | https://www.tiktok.com/@curiolabstudio30/video/7699909761600392461?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 30 s -15.6 LUFS |
 | 012 | 2026-10-23 | ¿Por qué vemos el rayo antes de oír el trueno? | PUBLISHED | https://www.youtube.com/shorts/792Qct9EJfc | https://www.tiktok.com/@curiolabstudio30/video/7699986626692287758?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 28.2 s -15.6 LUFS |
 | 013 | 2026-10-24 | ¿Cómo sabe la tostadora cuándo parar? | PUBLISHED | https://www.youtube.com/shorts/S9nviugc2xo | https://tiktok.com/@curiolabstudio30/video/7700218824834026766 | PASS 27.7 s -15.8 LUFS |
 | 014 | 2026-10-24 | ¿Cómo dobla una grapa la grapadora? | PUBLISHED | https://www.youtube.com/shorts/wNDJi7KvkrA | https://tiktok.com/@curiolabstudio30/video/7700280754672061710 | PASS 26.733 s -15.7 LUFS |
@@ -50,9 +50,9 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 | 029 | 2026-10-29 | ¿Cómo sabe la pantalla dónde la tocas? | PUBLISHED | https://www.youtube.com/shorts/ktUXMy-xxp4 | https://tiktok.com/@curiolabstudio30/video/7702135932345994510 | PASS 26.767 s -15.6 LUFS |
 | 030 | 2026-10-29 | ¿Por qué burbujea un refresco? | PUBLISHED | https://www.youtube.com/shorts/iKMw1fYs3vU | https://tiktok.com/@curiolabstudio30/video/7702213160354237709 | PASS 26.867 s -15.7 LUFS |
 | 031 | 2026-10-30 | ¿Cómo convierte un altavoz electricidad en sonido? | PUBLISHED | https://www.youtube.com/shorts/zdcVongAq5Y | https://tiktok.com/@curiolabstudio30/video/7702445729326861581 | PASS 26.533 s -15.7 LUFS |
-| 032 | 2026-10-30 | ¿Cómo convierte un micrófono tu voz en electricidad? | PUBLISHED | https://www.youtube.com/shorts/0OmauDx70Fw | https://tiktok.com/@curiolabstudio30/video/7702507361008618765 | PASS 27.0 s -15.7 LUFS |
-| 033 | 2026-10-30 | ¿Por qué crece el pan? | PUBLISHED | https://www.youtube.com/shorts/JJCPt2jfrE8 | https://tiktok.com/@curiolabstudio30/video/7702584209243753741 | PASS 26.0 s -15.6 LUFS |
-| 034 | 2026-10-31 | ¿Cómo gira un motor eléctrico? | PUBLISHED | https://www.youtube.com/shorts/J00f75hs5uo | https://tiktok.com/@curiolabstudio30/video/7702816417913015566 | PASS 26.867 s -16.0 LUFS |
+| 032 | 2026-10-30 | ¿Cómo convierte un micrófono tu voz en electricidad? | PUBLISHED | https://www.youtube.com/shorts/0OmauDx70Fw | https://tiktok.com/@curiolabstudio30/video/7702507361008618765 | PASS 27 s -15.7 LUFS |
+| 033 | 2026-10-30 | ¿Por qué crece el pan? | PUBLISHED | https://www.youtube.com/shorts/JJCPt2jfrE8 | https://tiktok.com/@curiolabstudio30/video/7702584209243753741 | PASS 26 s -15.6 LUFS |
+| 034 | 2026-10-31 | ¿Cómo gira un motor eléctrico? | PUBLISHED | https://www.youtube.com/shorts/J00f75hs5uo | https://tiktok.com/@curiolabstudio30/video/7702816417913015566 | PASS 26.867 s -16 LUFS |
 | 035 | 2026-10-31 | ¿Cómo genera luz la dinamo de una bicicleta? | PUBLISHED | https://www.youtube.com/shorts/ACLeL6OIgZo | https://tiktok.com/@curiolabstudio30/video/7702878287953005837 | PASS 26.3 s -15.7 LUFS |
 | 036 | 2026-10-31 | ¿Por qué se empaña el espejo del baño? | PUBLISHED | https://www.youtube.com/shorts/Su85cu1zWoY | https://tiktok.com/@curiolabstudio30/video/7702955267486387469 | PASS 26.433 s -15.7 LUFS |
 | 037 | 2026-11-01 | ¿Cómo produce luz un LED? | PUBLISHED | https://www.youtube.com/shorts/ij63P7_wDwM | https://tiktok.com/@curiolabstudio30/video/7703202965070368014 | PASS 26.333 s -15.9 LUFS |
@@ -106,7 +106,7 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 | 085 | 2026-11-17 | ¿Cómo funciona un secador de pelo? | PUBLISHED | — | — | PASS 28.067 s -15.7 LUFS |
 | 086 | 2026-11-17 | ¿Cómo aspira una aspiradora? | PUBLISHED | — | — | PASS 25.233 s -15.6 LUFS |
 | 087 | 2026-11-17 | ¿Cómo flota un barco de acero? | PUBLISHED | — | — | PASS 25.933 s -15.5 LUFS |
-| 088 | 2026-11-18 | ¿Cómo funciona una tecla de teclado mecánico? | PUBLISHED | — | — | PASS 29.0 s -15.7 LUFS |
+| 088 | 2026-11-18 | ¿Cómo funciona una tecla de teclado mecánico? | PUBLISHED | — | — | PASS 29 s -15.7 LUFS |
 | 089 | 2026-11-18 | ¿Cómo se ajusta una llave inglesa? | PUBLISHED | — | — | PASS 27.9 s -15.7 LUFS |
 | 090 | 2026-11-18 | ¿Cómo trepa un gecko por el cristal? | PUBLISHED | — | — | PASS 28.667 s -15.7 LUFS |
 | 091 | 2026-11-30 | ¿Cómo se cierra el velcro? | PUBLISHED | https://www.youtube.com/shorts/te8JtGDSVw0 | https://tiktok.com/@curiolabstudio30/video/7713964636776828173 | PASS 28.067 s -15.8 LUFS |
@@ -148,8 +148,8 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 | 127 | 2026-12-12 | ¿Cómo lee tu huella el celular? | PUBLISHED | https://www.youtube.com/shorts/h3evQwi-a3s | https://tiktok.com/@curiolabstudio30/video/7718417394938514718 | PASS 27.767 s -15.6 LUFS |
 | 128 | 2026-12-12 | ¿Cómo avanza un carrito de juguete a fricción? | PUBLISHED | https://www.youtube.com/shorts/OcjFa02ffIc | https://tiktok.com/@curiolabstudio30/video/7718479486756359438 | PASS 27.5 s -15.8 LUFS |
 | 129 | 2026-12-12 | ¿Por qué flotan los astronautas? | PUBLISHED | https://www.youtube.com/shorts/VWD26acYFpA | https://tiktok.com/@curiolabstudio30/video/7718556531905596685 | PASS 28.1 s -15.7 LUFS |
-| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PRODUCED | https://www.youtube.com/shorts/HMqu7_iga9c | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
-| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | https://www.youtube.com/shorts/qHSecDzaTM4 | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29.0 s -15.6 LUFS |
+| 130 | 2026-12-13 | ¿Cómo hace vapor una plancha? | PUBLISHED | https://www.youtube.com/shorts/HMqu7_iga9c | https://tiktok.com/@curiolabstudio30/video/7718788350907288845 | PASS 28.067 s -15.6 LUFS |
+| 131 | 2026-12-13 | ¿Cómo gira una rueda de la fortuna? | PRODUCED | https://www.youtube.com/shorts/qHSecDzaTM4 | https://tiktok.com/@curiolabstudio30/video/7718850663249169677 | PASS 29 s -15.6 LUFS |
 | 132 | 2026-12-13 | ¿Por qué duele la cabeza al comer helado rápido? | PRODUCED | https://www.youtube.com/shorts/UYnQVCb70lA | https://tiktok.com/@curiolabstudio30/video/7718927521747602702 | PASS 26.1 s -15.7 LUFS |
 | 133 | 2026-12-14 | ¿Cómo se sumerge un submarino? | PRODUCED | https://www.youtube.com/shorts/H50BLEvVdl8 | https://tiktok.com/@curiolabstudio30/video/7719159974651366670 | PASS 27.367 s -15.6 LUFS |
 | 134 | 2026-12-14 | ¿Cómo lee la música un tocadiscos? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7719222120282180878 | PASS 28.4 s -15.4 LUFS |
@@ -163,7 +163,7 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 | 142 | 2026-12-17 | ¿Cómo cocina parejo un horno de convección? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720273381391633678 | PASS 28.2 s -15.6 LUFS |
 | 143 | 2026-12-17 | ¿Cómo dispara una cámara de fotos con temporizador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720335641111727373 | PASS 28.867 s -15.7 LUFS |
 | 144 | 2026-12-17 | ¿Por qué se pone café una manzana cortada? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720412116028591374 | PASS 28.833 s -15.8 LUFS |
-| 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | https://www.tiktok.com/@curiolabstudio30/video/7720644269995805965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 28.0 s -15.7 LUFS |
+| 145 | 2026-12-18 | ¿Cómo entrega el producto una máquina expendedora? | PRODUCED | — | https://www.tiktok.com/@curiolabstudio30/video/7720644269995805965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 28 s -15.7 LUFS |
 | 146 | 2026-12-18 | ¿Cómo cobra un peaje sin detenerte? | PRODUCED | — | https://www.tiktok.com/@curiolabstudio30/video/7720706473025686815?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 | PASS 28.067 s -15.6 LUFS |
 | 147 | 2026-12-18 | ¿Cómo quita la grasa el jabón? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7720783159914220813 | PASS 26.067 s -15.8 LUFS |
 | 148 | 2026-12-19 | ¿Cómo mide la fiebre un termómetro de oído? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721015426993376525 | PASS 29.167 s -15.9 LUFS |
@@ -174,17 +174,17 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 | 153 | 2026-12-20 | ¿Por qué jadean los perros? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721525430687108366 | PASS 25.567 s -15.7 LUFS |
 | 154 | 2026-12-21 | ¿Cómo gira un cubo de colores sin desarmarse? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721757723439713550 | PASS 26.733 s -15.8 LUFS |
 | 155 | 2026-12-21 | ¿Por qué se baja el interruptor diferencial? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721820020350799118 | PASS 29.3 s -15.7 LUFS |
-| 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721896558119193869 | PASS 27.0 s -15.6 LUFS |
-| 157 | 2026-12-22 | ¿Cómo se mantiene quieto un dron en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722128682243935501 | PASS 27.0 s -15.8 LUFS |
+| 156 | 2026-12-21 | ¿Por qué se arruga la piel en el agua? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7721896558119193869 | PASS 27 s -15.6 LUFS |
+| 157 | 2026-12-22 | ¿Cómo se mantiene quieto un dron en el aire? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722128682243935501 | PASS 27 s -15.8 LUFS |
 | 158 | 2026-12-22 | ¿Cómo hace agujeros una perforadora de papel? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722190804541902093 | PASS 26.467 s -15.9 LUFS |
-| 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722267602134895885 | PASS 26.0 s -15.6 LUFS |
+| 159 | 2026-12-22 | ¿Cómo se forman las montañas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722267602134895885 | PASS 26 s -15.6 LUFS |
 | 160 | 2026-12-23 | ¿Cómo sopla un ventilador sin aspas? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722499706214960397 | PASS 26.033 s -15.5 LUFS |
 | 161 | 2026-12-23 | ¿Cómo limpia el aire un purificador? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722561905952410893 | PASS 29.433 s -15.6 LUFS |
 | 162 | 2026-12-23 | ¿Por qué el diamante es tan duro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722638664886488333 | PASS 27.2 s -15.6 LUFS |
 | 163 | 2026-12-24 | ¿Cómo baja escaleras un resorte de juguete? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722870904786521357 | PASS 28.367 s -15.7 LUFS |
 | 164 | 2026-12-24 | ¿Cómo se cierra un broche de presión? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7722932999347604749 | PASS 26.4 s -15.8 LUFS |
 | 165 | 2026-12-24 | ¿Por qué parece haber agua en la carretera caliente? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7723009734885838093 | PASS 25.433 s -15.7 LUFS |
-| 166 | 2026-12-25 | ¿Cómo mide la presión un tensiómetro? | PRODUCED | — | — | PASS 26.733 s -15.6 LUFS |
+| 166 | 2026-12-25 | ¿Cómo mide la presión un tensiómetro? | PRODUCED | — | https://tiktok.com/@curiolabstudio30/video/7723241651400920334 | PASS 26.733 s -15.6 LUFS |
 | 167 | 2026-12-25 | ¿Cómo limpia el agua un filtro de carbón? | PRODUCED | — | — | PASS 27.367 s -15.7 LUFS |
 | 168 | 2026-12-25 | ¿Por qué los girasoles jóvenes siguen al Sol? | PRODUCED | — | — | PASS 25.733 s -15.5 LUFS |
 | 169 | 2026-12-26 | ¿Cómo copia una hoja una fotocopiadora? | PRODUCED | — | — | PASS 28.233 s -15.8 LUFS |
@@ -322,7 +322,7 @@ Actualizado: 2026-12-25T07:05-05:00 (America/New_York) · Costo real: US$0
 - 127 · 2026-12-12 · Mecanismo · ¿Cómo lee tu huella el celular? · PUBLISHED
 - 128 · 2026-12-12 · Mecanismo · ¿Cómo avanza un carrito de juguete a fricción? · PUBLISHED
 - 129 · 2026-12-12 · Ciencia · ¿Por qué flotan los astronautas? · PUBLISHED
-- 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PRODUCED
+- 130 · 2026-12-13 · Mecanismo · ¿Cómo hace vapor una plancha? · PUBLISHED
 - 131 · 2026-12-13 · Mecanismo · ¿Cómo gira una rueda de la fortuna? · PRODUCED
 - 132 · 2026-12-13 · Ciencia · ¿Por qué duele la cabeza al comer helado rápido? · PRODUCED
 - 133 · 2026-12-14 · Mecanismo · ¿Cómo se sumerge un submarino? · PRODUCED

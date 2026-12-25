@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-25T07:05-05:00",
+ "actualizado": "2026-12-25T13:40-05:00",
  "estados": {
-  "PUBLISHED": 129,
-  "PRODUCED": 42,
+  "PUBLISHED": 130,
+  "PRODUCED": 41,
   "PLANNED": 189
  },
  "costo_real_usd": 0,
@@ -415,7 +415,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 30.0,
+    "duration_s": 30,
     "lufs": -15.6,
     "checks": {
      "resolution_1080x1920": true,
@@ -511,7 +511,7 @@
     },
     "editorial": {
      "duration_s": 27.7,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -569,7 +569,7 @@
     },
     "editorial": {
      "duration_s": 26.733,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -627,7 +627,7 @@
     },
     "editorial": {
      "duration_s": 26.6,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -685,7 +685,7 @@
     },
     "editorial": {
      "duration_s": 27.233,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -746,7 +746,7 @@
     },
     "editorial": {
      "duration_s": 27.767,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -807,7 +807,7 @@
     },
     "editorial": {
      "duration_s": 26.567,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -868,7 +868,7 @@
     },
     "editorial": {
      "duration_s": 26.567,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -935,7 +935,7 @@
     },
     "editorial": {
      "duration_s": 26.133,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -1002,7 +1002,7 @@
     },
     "editorial": {
      "duration_s": 26.233,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -1069,7 +1069,7 @@
     },
     "editorial": {
      "duration_s": 25.7,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -1139,7 +1139,7 @@
     },
     "editorial": {
      "duration_s": 25.467,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -1209,7 +1209,7 @@
     },
     "editorial": {
      "duration_s": 25.567,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -1279,7 +1279,7 @@
     },
     "editorial": {
      "duration_s": 27.033,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -1352,7 +1352,7 @@
     },
     "editorial": {
      "duration_s": 25.333,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -1425,7 +1425,7 @@
     },
     "editorial": {
      "duration_s": 26.067,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -1498,7 +1498,7 @@
     },
     "editorial": {
      "duration_s": 26.333,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -1574,7 +1574,7 @@
     },
     "editorial": {
      "duration_s": 26.767,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -1650,7 +1650,7 @@
     },
     "editorial": {
      "duration_s": 26.867,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -1726,7 +1726,7 @@
     },
     "editorial": {
      "duration_s": 26.533,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -1786,7 +1786,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 27.0,
+    "duration_s": 27,
     "lufs": -15.7,
     "checks": {
      "resolution_1080x1920": true,
@@ -1801,8 +1801,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 27.0,
-     "target_max_s": 28.0,
+     "duration_s": 27,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -1862,7 +1862,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 26.0,
+    "duration_s": 26,
     "lufs": -15.6,
     "checks": {
      "resolution_1080x1920": true,
@@ -1877,8 +1877,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 26.0,
-     "target_max_s": 28.0,
+     "duration_s": 26,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -1939,7 +1939,7 @@
    "qa": {
     "all_pass": true,
     "duration_s": 26.867,
-    "lufs": -16.0,
+    "lufs": -16,
     "checks": {
      "resolution_1080x1920": true,
      "fps_30": true,
@@ -1954,7 +1954,7 @@
     },
     "editorial": {
      "duration_s": 26.867,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 9,
@@ -2036,7 +2036,7 @@
     },
     "editorial": {
      "duration_s": 26.3,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -2118,7 +2118,7 @@
     },
     "editorial": {
      "duration_s": 26.433,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 9,
@@ -2200,7 +2200,7 @@
     },
     "editorial": {
      "duration_s": 26.333,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 9,
@@ -2285,7 +2285,7 @@
     },
     "editorial": {
      "duration_s": 26.6,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 9,
@@ -2370,7 +2370,7 @@
     },
     "editorial": {
      "duration_s": 27.7,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 9,
@@ -2455,7 +2455,7 @@
     },
     "editorial": {
      "duration_s": 25.833,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 9,
@@ -2543,7 +2543,7 @@
     },
     "editorial": {
      "duration_s": 26.5,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 9,
@@ -2631,7 +2631,7 @@
     },
     "editorial": {
      "duration_s": 25.933,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 4,
      "hook_max_words": 9,
@@ -2719,7 +2719,7 @@
     },
     "editorial": {
      "duration_s": 25.867,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 9,
@@ -2810,7 +2810,7 @@
     },
     "editorial": {
      "duration_s": 26.1,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 9,
@@ -2901,7 +2901,7 @@
     },
     "editorial": {
      "duration_s": 25.933,
-     "target_max_s": 28.0,
+     "target_max_s": 28,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 9,
@@ -2992,7 +2992,7 @@
     },
     "editorial": {
      "duration_s": 27.4,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 12,
@@ -3086,7 +3086,7 @@
     },
     "editorial": {
      "duration_s": 27.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -3180,7 +3180,7 @@
     },
     "editorial": {
      "duration_s": 27.933,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -3274,7 +3274,7 @@
     },
     "editorial": {
      "duration_s": 26.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -3371,7 +3371,7 @@
     },
     "editorial": {
      "duration_s": 29.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -3468,7 +3468,7 @@
     },
     "editorial": {
      "duration_s": 28.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -3565,7 +3565,7 @@
     },
     "editorial": {
      "duration_s": 27.267,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -3665,7 +3665,7 @@
     },
     "editorial": {
      "duration_s": 25.633,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -3765,7 +3765,7 @@
     },
     "editorial": {
      "duration_s": 26.533,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -3865,7 +3865,7 @@
     },
     "editorial": {
      "duration_s": 26.467,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -3968,7 +3968,7 @@
     },
     "editorial": {
      "duration_s": 26.467,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -4071,7 +4071,7 @@
     },
     "editorial": {
      "duration_s": 26.7,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -4174,7 +4174,7 @@
     },
     "editorial": {
      "duration_s": 27.9,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -4280,7 +4280,7 @@
     },
     "editorial": {
      "duration_s": 26.767,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -4386,7 +4386,7 @@
     },
     "editorial": {
      "duration_s": 27.433,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -4492,7 +4492,7 @@
     },
     "editorial": {
      "duration_s": 28.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -4601,7 +4601,7 @@
     },
     "editorial": {
      "duration_s": 28.033,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -4710,7 +4710,7 @@
     },
     "editorial": {
      "duration_s": 25.9,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 12,
@@ -4819,7 +4819,7 @@
     },
     "editorial": {
      "duration_s": 26.833,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -4931,7 +4931,7 @@
     },
     "editorial": {
      "duration_s": 28.467,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -5043,7 +5043,7 @@
     },
     "editorial": {
      "duration_s": 25.867,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -5155,7 +5155,7 @@
     },
     "editorial": {
      "duration_s": 29.467,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -5270,7 +5270,7 @@
     },
     "editorial": {
      "duration_s": 29.833,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -5385,7 +5385,7 @@
     },
     "editorial": {
      "duration_s": 28.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 12,
@@ -5500,7 +5500,7 @@
     },
     "editorial": {
      "duration_s": 30.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -5618,7 +5618,7 @@
     },
     "editorial": {
      "duration_s": 29.233,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -5736,7 +5736,7 @@
     },
     "editorial": {
      "duration_s": 29.967,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -5854,7 +5854,7 @@
     },
     "editorial": {
      "duration_s": 27.633,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -5975,7 +5975,7 @@
     },
     "editorial": {
      "duration_s": 27.467,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -6096,7 +6096,7 @@
     },
     "editorial": {
      "duration_s": 26.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -6217,7 +6217,7 @@
     },
     "editorial": {
      "duration_s": 30.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -6341,7 +6341,7 @@
     },
     "editorial": {
      "duration_s": 29.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 12,
@@ -6465,7 +6465,7 @@
     },
     "editorial": {
      "duration_s": 30.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -6589,7 +6589,7 @@
     },
     "editorial": {
      "duration_s": 29.733,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -6716,7 +6716,7 @@
     },
     "editorial": {
      "duration_s": 28.2,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -6843,7 +6843,7 @@
     },
     "editorial": {
      "duration_s": 29.433,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -6970,7 +6970,7 @@
     },
     "editorial": {
      "duration_s": 25.033,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -7100,7 +7100,7 @@
     },
     "editorial": {
      "duration_s": 26.967,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -7230,7 +7230,7 @@
     },
     "editorial": {
      "duration_s": 27.133,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -7360,7 +7360,7 @@
     },
     "editorial": {
      "duration_s": 28.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -7493,7 +7493,7 @@
     },
     "editorial": {
      "duration_s": 25.233,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -7626,7 +7626,7 @@
     },
     "editorial": {
      "duration_s": 25.933,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -7743,7 +7743,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 29.0,
+    "duration_s": 29,
     "lufs": -15.7,
     "checks": {
      "resolution_1080x1920": true,
@@ -7758,8 +7758,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 29.0,
-     "target_max_s": 33.0,
+     "duration_s": 29,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -7895,7 +7895,7 @@
     },
     "editorial": {
      "duration_s": 27.9,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -8031,7 +8031,7 @@
     },
     "editorial": {
      "duration_s": 28.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -8167,7 +8167,7 @@
     },
     "editorial": {
      "duration_s": 28.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -8317,7 +8317,7 @@
     },
     "editorial": {
      "duration_s": 29.033,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -8467,7 +8467,7 @@
     },
     "editorial": {
      "duration_s": 27.133,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -8617,7 +8617,7 @@
     },
     "editorial": {
      "duration_s": 27.3,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 4,
      "hook_max_words": 12,
@@ -8767,7 +8767,7 @@
     },
     "editorial": {
      "duration_s": 28.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -8917,7 +8917,7 @@
     },
     "editorial": {
      "duration_s": 26.933,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 12,
@@ -9067,7 +9067,7 @@
     },
     "editorial": {
      "duration_s": 28.933,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -9218,7 +9218,7 @@
     },
     "editorial": {
      "duration_s": 27.833,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 5,
      "hook_max_words": 12,
@@ -9369,7 +9369,7 @@
     },
     "editorial": {
      "duration_s": 28.033,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -9520,7 +9520,7 @@
     },
     "editorial": {
      "duration_s": 25.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -9674,7 +9674,7 @@
     },
     "editorial": {
      "duration_s": 26.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -9828,7 +9828,7 @@
     },
     "editorial": {
      "duration_s": 26.267,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -9982,7 +9982,7 @@
     },
     "editorial": {
      "duration_s": 27.433,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -10139,7 +10139,7 @@
     },
     "editorial": {
      "duration_s": 28.9,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 7,
      "hook_max_words": 12,
@@ -10296,7 +10296,7 @@
     },
     "editorial": {
      "duration_s": 28.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -10453,7 +10453,7 @@
     },
     "editorial": {
      "duration_s": 27.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -10613,7 +10613,7 @@
     },
     "editorial": {
      "duration_s": 28.1,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -10773,7 +10773,7 @@
     },
     "editorial": {
      "duration_s": 27.633,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -10933,7 +10933,7 @@
     },
     "editorial": {
      "duration_s": 25.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -11096,7 +11096,7 @@
     },
     "editorial": {
      "duration_s": 26.3,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -11259,7 +11259,7 @@
     },
     "editorial": {
      "duration_s": 25.333,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -11422,7 +11422,7 @@
     },
     "editorial": {
      "duration_s": 26.6,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 4,
      "hook_max_words": 12,
@@ -11588,7 +11588,7 @@
     },
     "editorial": {
      "duration_s": 27.3,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -11754,7 +11754,7 @@
     },
     "editorial": {
      "duration_s": 27.3,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -11921,7 +11921,7 @@
     },
     "editorial": {
      "duration_s": 25.9,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -12090,7 +12090,7 @@
     },
     "editorial": {
      "duration_s": 25.8,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -12259,7 +12259,7 @@
     },
     "editorial": {
      "duration_s": 26.167,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -12428,7 +12428,7 @@
     },
     "editorial": {
      "duration_s": 25.867,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 6,
      "hook_max_words": 12,
@@ -12600,7 +12600,7 @@
     },
     "editorial": {
      "duration_s": 25.167,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -12772,7 +12772,7 @@
     },
     "editorial": {
      "duration_s": 26.233,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -12944,7 +12944,7 @@
     },
     "editorial": {
      "duration_s": 26.1,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -13120,7 +13120,7 @@
     },
     "editorial": {
      "duration_s": 27.2,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -13295,7 +13295,7 @@
     },
     "editorial": {
      "duration_s": 26.933,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -13470,7 +13470,7 @@
     },
     "editorial": {
      "duration_s": 26.433,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -13660,7 +13660,7 @@
     },
     "editorial": {
      "duration_s": 25.767,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -13839,7 +13839,7 @@
     },
     "editorial": {
      "duration_s": 25.4,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -14022,7 +14022,7 @@
     },
     "editorial": {
      "duration_s": 27.767,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -14208,7 +14208,7 @@
     },
     "editorial": {
      "duration_s": 27.5,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -14394,7 +14394,7 @@
     },
     "editorial": {
      "duration_s": 28.1,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -14542,7 +14542,7 @@
    "fecha": "2026-12-13",
    "titulo": "¿Cómo hace vapor una plancha?",
    "categoria": "Mecanismo",
-   "estado": "PRODUCED",
+   "estado": "PUBLISHED",
    "posts": {
     "tiktok": {
      "post_id": "6b1d9658e4127730e1796f36",
@@ -14553,12 +14553,13 @@
     "youtube": {
      "post_id": "HMqu7_iga9c",
      "source": "youtube_studio",
-     "status": "scheduled",
+     "status": "sent",
      "url": "https://www.youtube.com/shorts/HMqu7_iga9c",
-     "recorded": "2026-12-24T18:49:57-05:00",
-     "verified_at": "2026-12-24T18:49:57-05:00",
+     "recorded": "2026-12-25T10:22:55-06:00",
+     "verified_at": "2026-12-25T10:22:55-06:00",
      "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
-     "dueAt": "2026-12-25T09:00:00-05:00"
+     "dueAt": "2026-12-25T09:00:00-05:00",
+     "published_date": "2026-12-25"
     }
    },
    "qa": {
@@ -14579,7 +14580,7 @@
     },
     "editorial": {
      "duration_s": 28.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -14741,17 +14742,17 @@
     "youtube": {
      "post_id": "qHSecDzaTM4",
      "source": "youtube_studio",
-     "status": "scheduled",
+     "status": "private",
      "url": "https://www.youtube.com/shorts/qHSecDzaTM4",
-     "recorded": "2026-12-24T18:49:57-05:00",
-     "verified_at": "2026-12-24T18:49:57-05:00",
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00",
      "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
-     "dueAt": "2026-12-25T13:00:00-05:00"
+     "previous_scheduled_at": "2026-12-25T13:00:00-05:00"
     }
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 29.0,
+    "duration_s": 29,
     "lufs": -15.6,
     "checks": {
      "resolution_1080x1920": true,
@@ -14766,8 +14767,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 29.0,
-     "target_max_s": 33.0,
+     "duration_s": 29,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -14929,12 +14930,12 @@
     "youtube": {
      "post_id": "UYnQVCb70lA",
      "source": "youtube_studio",
-     "status": "scheduled",
+     "status": "private",
      "url": "https://www.youtube.com/shorts/UYnQVCb70lA",
-     "recorded": "2026-12-24T18:52:13-05:00",
-     "verified_at": "2026-12-24T18:52:13-05:00",
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00",
      "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
-     "dueAt": "2026-12-26T09:00:00-05:00"
+     "previous_scheduled_at": "2026-12-26T09:00:00-05:00"
     }
    },
    "qa": {
@@ -14955,7 +14956,7 @@
     },
     "editorial": {
      "duration_s": 26.1,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -15117,12 +15118,12 @@
     "youtube": {
      "post_id": "H50BLEvVdl8",
      "source": "youtube_studio",
-     "status": "scheduled",
+     "status": "private",
      "url": "https://www.youtube.com/shorts/H50BLEvVdl8",
-     "recorded": "2026-12-24T18:52:13-05:00",
-     "verified_at": "2026-12-24T18:52:13-05:00",
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00",
      "studio_channel_id": "UCZUR4lHvbewJMwZYoeEHUww",
-     "dueAt": "2026-12-26T13:00:00-05:00"
+     "previous_scheduled_at": "2026-12-26T13:00:00-05:00"
     }
    },
    "qa": {
@@ -15143,7 +15144,7 @@
     },
     "editorial": {
      "duration_s": 27.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -15324,7 +15325,7 @@
     },
     "editorial": {
      "duration_s": 28.4,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -15505,7 +15506,7 @@
     },
     "editorial": {
      "duration_s": 28.133,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -15686,7 +15687,7 @@
     },
     "editorial": {
      "duration_s": 27.333,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -15870,7 +15871,7 @@
     },
     "editorial": {
      "duration_s": 28.333,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -16054,7 +16055,7 @@
     },
     "editorial": {
      "duration_s": 26.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -16238,7 +16239,7 @@
     },
     "editorial": {
      "duration_s": 27.667,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 8,
      "hook_max_words": 12,
@@ -16425,7 +16426,7 @@
     },
     "editorial": {
      "duration_s": 29.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -16612,7 +16613,7 @@
     },
     "editorial": {
      "duration_s": 29.533,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -16799,7 +16800,7 @@
     },
     "editorial": {
      "duration_s": 28.2,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -16989,7 +16990,7 @@
     },
     "editorial": {
      "duration_s": 28.867,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -17179,7 +17180,7 @@
     },
     "editorial": {
      "duration_s": 28.833,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -17353,7 +17354,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 28.0,
+    "duration_s": 28,
     "lufs": -15.7,
     "checks": {
      "resolution_1080x1920": true,
@@ -17368,8 +17369,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 28.0,
-     "target_max_s": 33.0,
+     "duration_s": 28,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -17562,7 +17563,7 @@
     },
     "editorial": {
      "duration_s": 28.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -17755,7 +17756,7 @@
     },
     "editorial": {
      "duration_s": 26.067,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -17948,7 +17949,7 @@
     },
     "editorial": {
      "duration_s": 29.167,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -18144,7 +18145,7 @@
     },
     "editorial": {
      "duration_s": 29.567,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -18340,7 +18341,7 @@
     },
     "editorial": {
      "duration_s": 27.133,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -18536,7 +18537,7 @@
     },
     "editorial": {
      "duration_s": 26.567,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -18735,7 +18736,7 @@
     },
     "editorial": {
      "duration_s": 27.033,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -18934,7 +18935,7 @@
     },
     "editorial": {
      "duration_s": 25.567,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -19133,7 +19134,7 @@
     },
     "editorial": {
      "duration_s": 26.733,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -19335,7 +19336,7 @@
     },
     "editorial": {
      "duration_s": 29.3,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -19521,7 +19522,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 27.0,
+    "duration_s": 27,
     "lufs": -15.6,
     "checks": {
      "resolution_1080x1920": true,
@@ -19536,8 +19537,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 27.0,
-     "target_max_s": 33.0,
+     "duration_s": 27,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -19723,7 +19724,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 27.0,
+    "duration_s": 27,
     "lufs": -15.8,
     "checks": {
      "resolution_1080x1920": true,
@@ -19738,8 +19739,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 27.0,
-     "target_max_s": 33.0,
+     "duration_s": 27,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -19944,7 +19945,7 @@
     },
     "editorial": {
      "duration_s": 26.467,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -20133,7 +20134,7 @@
    },
    "qa": {
     "all_pass": true,
-    "duration_s": 26.0,
+    "duration_s": 26,
     "lufs": -15.6,
     "checks": {
      "resolution_1080x1920": true,
@@ -20148,8 +20149,8 @@
      "loudness_-17_to_-12_LUFS": true
     },
     "editorial": {
-     "duration_s": 26.0,
-     "target_max_s": 33.0,
+     "duration_s": 26,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -20354,7 +20355,7 @@
     },
     "editorial": {
      "duration_s": 26.033,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -20562,7 +20563,7 @@
     },
     "editorial": {
      "duration_s": 29.433,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -20770,7 +20771,7 @@
     },
     "editorial": {
      "duration_s": 27.2,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 10,
      "hook_max_words": 12,
@@ -20978,7 +20979,7 @@
     },
     "editorial": {
      "duration_s": 28.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -21189,7 +21190,7 @@
     },
     "editorial": {
      "duration_s": 26.4,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -21400,7 +21401,7 @@
     },
     "editorial": {
      "duration_s": 25.433,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -21588,9 +21589,9 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2d09a2a67e7d5caa8df59e",
-     "status": "scheduled",
-     "url": "",
-     "recorded": "2026-12-24T07:01:41-05:00"
+     "status": "sent",
+     "url": "https://tiktok.com/@curiolabstudio30/video/7723241651400920334",
+     "recorded": "2026-12-25T13:39:16-05:00"
     }
    },
    "qa": {
@@ -21611,7 +21612,7 @@
     },
     "editorial": {
      "duration_s": 26.733,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -21802,9 +21803,10 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2d09a9f3f624c49fdbf5d5",
-     "status": "scheduled",
+     "status": "draft",
      "url": "",
-     "recorded": "2026-12-24T07:01:47-05:00"
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00"
     }
    },
    "qa": {
@@ -21825,7 +21827,7 @@
     },
     "editorial": {
      "duration_s": 27.367,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -22016,9 +22018,10 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2d09affbf01ead730e41c0",
-     "status": "scheduled",
+     "status": "draft",
      "url": "",
-     "recorded": "2026-12-24T07:01:53-05:00"
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00"
     }
    },
    "qa": {
@@ -22039,7 +22042,7 @@
     },
     "editorial": {
      "duration_s": 25.733,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 12,
      "hook_max_words": 12,
@@ -22230,9 +22233,10 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2e5bc92b0a871074cbba7b",
-     "status": "scheduled",
+     "status": "draft",
      "url": "",
-     "recorded": "2026-12-25T07:04:28-05:00"
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00"
     }
    },
    "qa": {
@@ -22253,7 +22257,7 @@
     },
     "editorial": {
      "duration_s": 28.233,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 9,
      "hook_max_words": 12,
@@ -22447,9 +22451,10 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2e5bd06a8dfd2bf7c1cc6a",
-     "status": "scheduled",
+     "status": "draft",
      "url": "",
-     "recorded": "2026-12-25T07:04:35-05:00"
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00"
     }
    },
    "qa": {
@@ -22470,7 +22475,7 @@
     },
     "editorial": {
      "duration_s": 27.267,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
@@ -22664,9 +22669,10 @@
    "posts": {
     "tiktok": {
      "post_id": "6b2e5bd8b153ef714d254faa",
-     "status": "scheduled",
+     "status": "draft",
      "url": "",
-     "recorded": "2026-12-25T07:04:43-05:00"
+     "recorded": "2026-12-25T10:33:44-06:00",
+     "verified_at": "2026-12-25T10:33:44-06:00"
     }
    },
    "qa": {
@@ -22687,7 +22693,7 @@
     },
     "editorial": {
      "duration_s": 26.1,
-     "target_max_s": 33.0,
+     "target_max_s": 33,
      "duration_ok": true,
      "hook_words": 11,
      "hook_max_words": 12,
