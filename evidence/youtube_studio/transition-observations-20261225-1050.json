@@ -1,0 +1,154 @@
+{
+ "source": "Nio, verificación de Studio y Buffer; no respuesta API",
+ "verified_at": "2026-12-25T10:50:09-06:00",
+ "summary": {
+  "youtube_scheduled": 6,
+  "tiktok_scheduled": 7,
+  "old_tiktok_drafts": 5,
+  "remaining_youtube": [
+   "183"
+  ],
+  "verified_at": "2026-12-25T10:50:09-06:00"
+ },
+ "assets": [
+  {
+   "id": "180",
+   "title": "¿Por qué un lápiz parece quebrado dentro del agua? | Profe Curi 3D",
+   "proposed_at": "2026-12-26T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "9GPKILJvYDw",
+    "scheduled_at": "2026-12-26T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, programado y comprobaciones sin problemas, confirmado por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-26T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Por qué un lápiz parece quebrado dentro del agua?"
+   }
+  },
+  {
+   "id": "182",
+   "title": "¿Cómo encuentra monedas un detector de metales? | Profe Curi 3D",
+   "proposed_at": "2026-12-27T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "O-GcHTfhXgk",
+    "scheduled_at": "2026-12-27T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, programado y comprobaciones sin problemas, confirmado por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-27T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Cómo encuentra monedas un detector de metales?"
+   }
+  },
+  {
+   "id": "185",
+   "title": "¿Cómo transforma una guitarra eléctrica las vibraciones en sonido? | Profe Curi 3D",
+   "proposed_at": "2026-12-28T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "IVQhnB8Vv2k",
+    "scheduled_at": "2026-12-28T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, programado y comprobaciones sin problemas, confirmado por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-28T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Cómo transforma una guitarra eléctrica las vibraciones en sonido?"
+   }
+  },
+  {
+   "id": "217",
+   "title": "¿Cómo sabe un auto que está cerca de una pared? | Profe Curi 3D",
+   "proposed_at": "2026-12-29T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "NRzaEUJe76I",
+    "scheduled_at": "2026-12-29T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, programado y comprobaciones sin problemas, confirmado por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-29T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Cómo sabe un auto que está cerca de una pared?"
+   }
+  },
+  {
+   "id": "220",
+   "title": "¿Por qué tu auto no sigue rebotando después de un bache? | Profe Curi 3D",
+   "proposed_at": "2026-12-30T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "K_yYv97jnY4",
+    "scheduled_at": "2026-12-30T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, programado y comprobaciones sin problemas, confirmado por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-30T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Por qué tu auto no sigue rebotando después de un bache?"
+   }
+  },
+  {
+   "id": "186",
+   "title": "¿Cómo encuentran las hormigas el camino hacia la comida? | Profe Curi 3D",
+   "proposed_at": "2026-12-31T18:00:00-05:00",
+   "youtube": {
+    "status": "scheduled",
+    "youtube_id": "D7FNZhwnqLs",
+    "scheduled_at": "2026-12-31T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, programado y comprobaciones sin problemas, confirmado por Nio"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-31T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Cómo encuentran las hormigas el camino hacia la comida?"
+   }
+  },
+  {
+   "id": "183",
+   "title": "¿Por qué se derrama la leche cuando hierve? | Profe Curi 3D",
+   "proposed_at": "2027-01-01T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_upload_limit",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "YouTube Studio, subida rechazada por límite diario; no se creó ID ni borrador",
+    "retry": "2026-12-26: verificar Studio antes de intentar, no duplicar"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "scheduled_at": "2027-01-01T18:00:00-05:00",
+    "verified_at": "2026-12-25T10:50:09-06:00",
+    "source": "Buffer: cola de siete confirmada por Nio",
+    "post_id": null,
+    "title": "¿Por qué se derrama la leche cuando hierve?"
+   }
+  }
+ ]
+}

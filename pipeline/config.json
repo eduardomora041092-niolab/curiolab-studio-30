@@ -106,7 +106,7 @@
   },
   "authorized": "2026-12-25: Eduardo — cancelar la cola anterior no publicada, conservar publicados y material, iniciar un 3D diario en ambas plataformas",
   "new_batch": {
-   "status": "pending_verification",
+   "status": "partially_scheduled",
    "tentative_start": "2026-12-26",
    "max_daily_per_platform": 1,
    "registry": "pipeline/profe_curi_e_batch_20261225.json"
