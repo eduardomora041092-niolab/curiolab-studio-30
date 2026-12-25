@@ -1,5 +1,31 @@
 {
  "run_id": "0c9d5c",
  "started": "2026-12-25T18:38:19-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 7/10, crear 0, en espera 0",
+   "at": "2026-12-25T18:39:18-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "2 posts capturados",
+   "at": "2026-12-25T18:39:30-05:00"
+  },
+  "pre-create": {
+   "status": "PASS",
+   "msg": "ocupados 7/10, crear 0, en espera 0",
+   "at": "2026-12-25T18:39:57-05:00"
+  },
+  "scheduling": {
+   "status": "PASS",
+   "msg": "sin creación: plan create=[]; transición 3D bloquea create-next (REFUSED esperado); 0 fallos",
+   "at": "2026-12-25T18:40:00-05:00"
+  },
+  "confirm": {
+   "status": "FAIL",
+   "msg": "NO VERIFICADO 169 tiktok 6b2e5bc92b0a871074cbba7b: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 170 tiktok 6b2e5bd06a8dfd2bf7c1cc6a: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 171 tiktok 6b2e5bd8b153ef714d254faa: no aparece en Buffer con el canal/hora del plan",
+   "at": "2026-12-25T18:40:17-05:00"
+  }
+ }
 }
