@@ -109,7 +109,7 @@
    "status": "pending_verification",
    "tentative_start": "2026-12-26",
    "max_daily_per_platform": 1,
-   "assets": []
+   "registry": "pipeline/profe_curi_e_batch_20261225.json"
   },
   "note": "No producir, alojar ni crear publicaciones de catálogo antiguo; conservar historial y archivar pendientes. Solo conciliación de publicaciones existentes. La nueva cola usa activos 3D aprobados y verificaciones nativas."
  }

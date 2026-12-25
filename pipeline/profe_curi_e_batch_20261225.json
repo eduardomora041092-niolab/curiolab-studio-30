@@ -1,0 +1,105 @@
+{
+ "batch_id": "profe-curi-e-20261225",
+ "approved": "2026-12-25",
+ "status": "pending_verification",
+ "source": "siete activos 3D formato E aprobados; archivos preservados fuera del repositorio público",
+ "max_daily_per_platform": 1,
+ "timezone": "America/New_York",
+ "assets": [
+  {
+   "id": "180",
+   "title": "¿Por qué un lápiz se ve quebrado dentro del agua?",
+   "proposed_at": "2026-12-26T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  },
+  {
+   "id": "182",
+   "title": "¿Cómo encuentra metal un detector de metales?",
+   "proposed_at": "2026-12-27T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  },
+  {
+   "id": "185",
+   "title": "¿Cómo suena una guitarra eléctrica?",
+   "proposed_at": "2026-12-28T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  },
+  {
+   "id": "217",
+   "title": "¿Cómo avisa un sensor de estacionamiento?",
+   "proposed_at": "2026-12-29T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  },
+  {
+   "id": "220",
+   "title": "¿Cómo absorben los baches los amortiguadores?",
+   "proposed_at": "2026-12-30T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  },
+  {
+   "id": "186",
+   "title": "¿Cómo siguen el camino las hormigas?",
+   "proposed_at": "2026-12-31T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  },
+  {
+   "id": "183",
+   "title": "¿Por qué la leche se derrama al hervir?",
+   "proposed_at": "2027-01-01T18:00:00-05:00",
+   "youtube": {
+    "status": "pending_verification"
+   },
+   "tiktok": {
+    "status": "pending_verification"
+   }
+  }
+ ],
+ "historical_cancellations": {
+  "youtube": [
+   {
+    "id": "131",
+    "status": "pending_verification"
+   },
+   {
+    "id": "132",
+    "status": "pending_verification"
+   },
+   {
+    "id": "133",
+    "status": "pending_verification"
+   }
+  ],
+  "tiktok": "pending_verified_snapshot"
+ },
+ "note": "No publicar basándose solamente en la propuesta; verificar ambas plataformas y ausencia de duplicados antes de actuar. Cualquier activo actual, futuro o cancelado necesita estado observado; jamás tratar una fecha como confirmación."
+}
