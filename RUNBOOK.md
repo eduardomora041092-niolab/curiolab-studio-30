@@ -28,6 +28,12 @@ ejecución nunca debe crear publicaciones duplicadas.
 - Métricas semanales de YouTube: el dato Buffer es cobertura parcial desde la migración. No declarar total de canal a partir de Buffer. Usar export real YouTube Studio con período exacto; si falta, indicar FALTANTE. No sustituir métricas de YouTube por TikTok. En cierre de ejecución, distinguir «Buffer/TikTok COMPLETO» de «YouTube Studio: nº pendientes, nº programados sin verificar, nº confirmados públicos»; no equiparar la finalización de Buffer con la de YouTube.
 - Pruebas locales: `python3 pipeline/test_studio_direct.py .` (fixtures ficticios, nunca evidencia de producción).
 
+## Formato editorial Profe Curi E — aprobado 24-dic-2026
+- Eduardo aprobó el piloto E: personaje original recurrente, demostración de mecanismos en 3D, señala y mira la pieza al explicarla, subtítulos debajo de las manos. Desde el nuevo vídeo **169** en adelante; NO editar ni regenerar los vídeos 001–168 ya producidos, ni cambiar la cola.
+- Lee `template/profe_curi/README.md` antes de redactar un spec nuevo. El compositor visual reutilizable se activa tanto en preview como en render; exige `VISUAL_FORMAT = "profe-curi-e"` y `GESTURES` con referencias reales del objeto. Nunca sustituye una vista plana por volumen automáticamente: construye geometría en perspectiva, iluminación y corte interior en cada nuevo spec. No uses la versión D, animación de mandíbula o lipsync deformado.
+- Verificar visualmente las manos, orientación de ojos y dedo en cada gesto, mecanismo 3D anatómico/mecánico correcto, objeto reconocible desde el primer fotograma y subtítulos dentro de la zona segura antes de alojar. En `visual_review.md` registrar «Formato E: sí», «3D: [qué muestra]», «Gestos: [frases y pieza]», «subtítulos/manos: PASS»; si no cumple, no alojar ni publicar. Mantener guion, voz, calendario y plataformas según reglas vigentes, sin gastos adicionales.
+- Hipótesis de mejora visual, no resultado de métricas. Comparar por edad y plataforma desde 169, mantener el seguimiento semanal y no introducir otro cambio editorial hasta evaluar esta hipótesis.
+
 ## Temporada 2 — reglas adicionales (autorización del dueño del 2026-11-29, ver DEPENDENCIAS.md)
 - **Voz latino neutra:** cada `template/videos/vNNN.py` desde 091 declara `LANG = "es-419"` (Kokoro con fonética
   latinoamericana, seseo). Con `"es"` sonaba como en España (θ). El QA editorial falla si falta.

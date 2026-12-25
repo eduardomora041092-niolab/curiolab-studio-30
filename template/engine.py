@@ -247,8 +247,12 @@ def sfx_mix(segs, narr_wav, cues, out_wav):
     sf.write(out_wav, m, sr)
 
 # ---------- render + mux ----------
+def visual_timeline(spec,segs):
+    from profe_curi.visual import use_format, PresenterTimeline
+    return PresenterTimeline(__import__(__name__),spec,segs) if use_format(spec) else Timeline(spec,segs)
+
 def render(spec, segs, out_mp4):
-    tl = Timeline(spec, segs); nfr = int(tl.total * FPS)
+    tl = visual_timeline(spec, segs); nfr = int(tl.total * FPS)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                            "-pix_fmt", "yuv420p", out_mp4], stdin=subprocess.PIPE)
@@ -263,7 +267,7 @@ def mux(video, wav, out):
                     "-shortest", "-movflags", "+faststart", out], check=True)
 
 def preview(spec, segs, times, prefix):
-    tl = Timeline(spec, segs); paths = []
+    tl = visual_timeline(spec, segs); paths = []
     for t in times:
         p = f"{prefix}_{t:.2f}.png"; tl.frame(t).save(p); paths.append(p)
     return paths

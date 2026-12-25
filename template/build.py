@@ -14,6 +14,8 @@ def load_spec(path):
     for k, v in (("VOICE", "em_alex"), ("SPEED", 1.08), ("SUBTITLE", "¿CÓMO FUNCIONA POR DENTRO?")):
         if not hasattr(m, k): setattr(m, k, v)
     if not hasattr(m, "sfx"): m.sfx = lambda segs: []
+    from profe_curi.visual import validate
+    validate(m)  # fail before preparing any media if the new visual spec is incomplete
     return m
 
 def probe(path):
