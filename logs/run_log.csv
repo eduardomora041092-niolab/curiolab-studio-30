@@ -2712,3 +2712,18 @@ timestamp_local,level,message
 2026-12-25T18:40:17-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
 2026-12-25T18:40:17-05:00,ERROR,etapa confirm: FAIL NO VERIFICADO 169 tiktok 6b2e5bc92b0a871074cbba7b: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 170 tiktok 6b2e5bd06a8dfd2bf7c1cc6a: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 171 tiktok 6b2e5bd8b153ef714d254faa: no aparece en Buffer con el canal/hora del plan
 2026-12-25T18:40:35-05:00,WARN,"run 2026-12-25 1837: solo lectura por transición 3D; métricas 159, 165; confirm FAIL heredado: 169-171 TikTok del plan de las 06:37 siguen en borrador (cancelación documentada)"
+2026-12-26T06:39:12-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-26T06:39:12-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-26T06:39:12-05:00,INFO,"etapa reconcile: PASS ocupados 7/10, crear 0, en espera 0"
+2026-12-26T06:39:15-05:00,WARN,etapa metrics: PENDING 13 capturas pendientes
+2026-12-26T06:39:33-05:00,WARN,etapa metrics: PENDING 13 capturas pendientes
+2026-12-26T06:39:33-05:00,INFO,metrics appended for 13 posts
+2026-12-26T06:39:33-05:00,INFO,etapa metrics: PASS 13 posts capturados
+2026-12-26T06:40:00-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-26T06:40:00-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-26T06:40:00-05:00,INFO,"etapa pre-create: PASS ocupados 7/10, crear 0, en espera 0"
+2026-12-26T06:40:05-05:00,INFO,etapa scheduling: PASS sin creación: plan create=[]; transición 3D bloquea create-next (REFUSED esperado); 0 fallos
+2026-12-26T06:40:23-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-26T06:40:23-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-26T06:40:23-05:00,ERROR,etapa confirm: FAIL NO VERIFICADO 169 tiktok 6b2e5bc92b0a871074cbba7b: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 170 tiktok 6b2e5bd06a8dfd2bf7c1cc6a: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 171 tiktok 6b2e5bd8b153ef714d254faa: no aparece en Buffer con el canal/hora del plan
+2026-12-26T06:40:29-05:00,WARN,run 2026-12-26 0637: solo lectura por transición 3D; métricas 154-166 (13 TikTok); confirm FAIL heredado: 169-171 TikTok del plan del 25-dic 06:37 siguen en borrador (cancelación documentada)
