@@ -1,7 +1,7 @@
 {
  "batch_id": "profe-curi-e-20261225",
  "approved": "2026-12-25",
- "status": "partially_scheduled",
+ "status": "scheduled",
  "source": "siete activos 3D formato E aprobados; archivos preservados fuera del repositorio público",
  "max_daily_per_platform": 1,
  "timezone": "America/New_York",
@@ -131,10 +131,11 @@
    "title": "¿Por qué se derrama la leche cuando hierve? | Profe Curi 3D",
    "proposed_at": "2027-01-01T18:00:00-05:00",
    "youtube": {
-    "status": "pending_upload_limit",
-    "verified_at": "2026-12-25T10:50:09-06:00",
-    "source": "YouTube Studio, subida rechazada por límite diario; no se creó ID ni borrador",
-    "retry": "2026-12-26: verificar Studio antes de intentar, no duplicar"
+    "status": "scheduled",
+    "youtube_id": "7BOEP5SS9VA",
+    "scheduled_at": "2027-01-01T18:00:00-05:00",
+    "verified_at": "2026-12-26T10:25:00-06:00",
+    "source": "YouTube Studio: confirmación de programación del 1 ene 2027 a las 17:00 GMT-0600; fila Programado y comprobaciones completadas sin problemas. Sin duplicado."
    },
    "tiktok": {
     "status": "scheduled",
@@ -225,12 +226,10 @@
  },
  "note": "No publicar basándose solamente en la propuesta; verificar ambas plataformas y ausencia de duplicados antes de actuar. Cualquier activo actual, futuro o cancelado necesita estado observado; jamás tratar una fecha como confirmación.",
  "summary": {
-  "youtube_scheduled": 6,
+  "youtube_scheduled": 7,
   "tiktok_scheduled": 7,
   "old_tiktok_drafts": 5,
-  "remaining_youtube": [
-   "183"
-  ],
-  "verified_at": "2026-12-25T10:50:09-06:00"
+  "remaining_youtube": [],
+  "verified_at": "2026-12-26T10:25:00-06:00"
  }
 }
