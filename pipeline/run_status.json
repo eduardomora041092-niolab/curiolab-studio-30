@@ -1,5 +1,36 @@
 {
  "run_id": "afa263",
  "started": "2026-12-26T13:38:40-05:00",
- "stages": {}
+ "stages": {
+  "reconcile": {
+   "status": "PASS",
+   "msg": "ocupados 7/10, crear 0, en espera 0",
+   "at": "2026-12-26T13:39:39-05:00"
+  },
+  "metrics": {
+   "status": "PASS",
+   "msg": "1 posts capturados",
+   "at": "2026-12-26T13:40:04-05:00"
+  },
+  "pre-create": {
+   "status": "SKIP",
+   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
+   "at": "2026-12-26T13:40:33-05:00"
+  },
+  "scheduling": {
+   "status": "SKIP",
+   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
+   "at": "2026-12-26T13:40:33-05:00"
+  },
+  "confirm": {
+   "status": "SKIP",
+   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
+   "at": "2026-12-26T13:40:33-05:00"
+  },
+  "production": {
+   "status": "SKIP",
+   "msg": "transición 3D: no se produce catálogo 091-360",
+   "at": "2026-12-26T13:40:34-05:00"
+  }
+ }
 }

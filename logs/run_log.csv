@@ -2727,3 +2727,14 @@ timestamp_local,level,message
 2026-12-26T06:40:23-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
 2026-12-26T06:40:23-05:00,ERROR,etapa confirm: FAIL NO VERIFICADO 169 tiktok 6b2e5bc92b0a871074cbba7b: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 170 tiktok 6b2e5bd06a8dfd2bf7c1cc6a: no aparece en Buffer con el canal/hora del plan; NO VERIFICADO 171 tiktok 6b2e5bd8b153ef714d254faa: no aparece en Buffer con el canal/hora del plan
 2026-12-26T06:40:29-05:00,WARN,run 2026-12-26 0637: solo lectura por transición 3D; métricas 154-166 (13 TikTok); confirm FAIL heredado: 169-171 TikTok del plan del 25-dic 06:37 siguen en borrador (cancelación documentada)
+2026-12-26T13:39:39-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-26T13:39:39-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-26T13:39:39-05:00,INFO,"etapa reconcile: PASS ocupados 7/10, crear 0, en espera 0"
+2026-12-26T13:39:54-05:00,WARN,etapa metrics: PENDING 1 capturas pendientes
+2026-12-26T13:40:04-05:00,INFO,metrics appended for 1 posts
+2026-12-26T13:40:04-05:00,INFO,etapa metrics: PASS 1 posts capturados
+2026-12-26T13:40:33-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-26T13:40:33-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-26T13:40:33-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-26T13:40:34-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2026-12-26T13:40:34-05:00,INFO,"run 2026-12-26 1337: solo lectura por transición 3D; métricas 161 TikTok 72h; 7 TikTok 3D programados en Buffer (180,182,185,…); YouTube por Studio (operador)"
