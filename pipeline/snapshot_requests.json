@@ -1,14 +1,5 @@
 [
  {
-  "nonce": "a5b917601af7",
-  "mode": "mcp",
-  "issued": "2026-12-05T13:42:38-05:00",
-  "purpose": "pre-create",
-  "since": "2026-12-03T18:42:38Z",
-  "dir": "/tmp/curiolab_snap/pre-create_a5b917601af7",
-  "used": "2026-12-05T13:44:33-05:00"
- },
- {
   "nonce": "f2af41be33ec",
   "mode": "mcp",
   "issued": "2026-12-05T13:45:06-05:00",
@@ -1798,5 +1789,14 @@
   "since": "2026-12-21T23:38:47Z",
   "dir": "/tmp/curiolab_snap/reconcile_fbd2a917907a",
   "used": "2026-12-26T18:39:22-05:00"
+ },
+ {
+  "nonce": "2ed48b44ad8a",
+  "mode": "mcp",
+  "issued": "2026-12-27T06:38:27-05:00",
+  "purpose": "reconcile",
+  "since": "2026-12-22T11:38:27Z",
+  "dir": "/tmp/curiolab_snap/reconcile_2ed48b44ad8a",
+  "used": "2026-12-27T06:39:04-05:00"
  }
 ]
