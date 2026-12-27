@@ -1,36 +1,5 @@
 {
- "run_id": "78eac5",
- "started": "2026-12-27T06:38:21-05:00",
- "stages": {
-  "reconcile": {
-   "status": "PASS",
-   "msg": "ocupados 6/10, crear 0, en espera 0",
-   "at": "2026-12-27T06:39:08-05:00"
-  },
-  "metrics": {
-   "status": "PASS",
-   "msg": "10 posts capturados",
-   "at": "2026-12-27T06:39:26-05:00"
-  },
-  "pre-create": {
-   "status": "SKIP",
-   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
-   "at": "2026-12-27T06:39:45-05:00"
-  },
-  "scheduling": {
-   "status": "SKIP",
-   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
-   "at": "2026-12-27T06:39:45-05:00"
-  },
-  "confirm": {
-   "status": "SKIP",
-   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
-   "at": "2026-12-27T06:39:45-05:00"
-  },
-  "production": {
-   "status": "SKIP",
-   "msg": "transición 3D: no se produce catálogo 091-360",
-   "at": "2026-12-27T06:39:45-05:00"
-  }
- }
+ "run_id": "1a1dfa",
+ "started": "2026-12-27T13:38:40-05:00",
+ "stages": {}
 }
