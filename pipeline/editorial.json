@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:40:11-05:00",
+ "updated": "2026-12-27T18:39:13-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -1971,10 +1971,10 @@
    "categoria": "Ciencia",
    "slot": 3,
    "duration_s": 25.433,
-   "tt_views": 170.0,
+   "tt_views": 171.0,
    "yt_views": null,
-   "tt_avg_watch_s": 9.28,
-   "tt_retention": 0.365,
+   "tt_avg_watch_s": 9.42,
+   "tt_retention": 0.37,
    "comments": 0.0,
    "comment_metrics": 1
   },

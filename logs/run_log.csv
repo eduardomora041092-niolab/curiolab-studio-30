@@ -2774,3 +2774,14 @@ timestamp_local,level,message
 2026-12-27T13:40:34-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
 2026-12-27T13:40:34-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
 2026-12-27T13:40:48-05:00,INFO,run 2026-12-27 1337: solo lectura por transición 3D; métricas TikTok 164 a 72h (141 vistas); 6 TikTok 3D programados 27-dic→1-ene (18:00 ET); sin RETRASO/DUPLICADO; YouTube por Studio (operador); weekly DONE
+2026-12-27T18:39:02-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-27T18:39:02-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-27T18:39:02-05:00,INFO,"etapa reconcile: PASS ocupados 5/10, crear 0, en espera 0"
+2026-12-27T18:39:05-05:00,WARN,etapa metrics: PENDING 1 capturas pendientes
+2026-12-27T18:39:13-05:00,INFO,metrics appended for 1 posts
+2026-12-27T18:39:13-05:00,INFO,etapa metrics: PASS 1 posts capturados
+2026-12-27T18:39:18-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-27T18:39:18-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-27T18:39:18-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-27T18:39:18-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2026-12-27T18:39:35-05:00,INFO,"run 2026-12-27 1837: solo lectura por transición 3D; métricas TikTok 165 a 72h (171 vistas); 3D detector de metales publicado 27-dic 18:00 (TT 6b2e9ad6b2ce59cef59ac218, YT 6b3198f77a069d006a8b1131); 5 TikTok 3D programados 28-dic→1-ene (18:00 ET); sin RETRASO/DUPLICADO; YouTube por Studio (operador); weekly DONE"
