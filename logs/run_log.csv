@@ -2809,3 +2809,13 @@ timestamp_local,level,message
 2026-12-28T13:41:42-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
 2026-12-28T13:41:42-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
 2026-12-28T13:41:42-05:00,INFO,"run 2026-12-28 1337: solo lectura por transición 3D; sin capturas de métricas pendientes; 3D detector de metales enviado 27-dic 18:00 (TT 6b2e9ad6b2ce59cef59ac218, YT 6b3198f77a069d006a8b1131); 5 TikTok 3D programados 28-dic→1-ene (18:00 ET); sin RETRASO/DUPLICADO; YouTube por Studio (operador); weekly DONE"
+2026-12-28T18:39:20-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-28T18:39:20-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-28T18:39:20-05:00,INFO,"etapa reconcile: PASS ocupados 4/10, crear 0, en espera 0"
+2026-12-28T18:39:37-05:00,INFO,etapa metrics: PASS sin capturas pendientes
+2026-12-28T18:39:44-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-28T18:39:44-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-28T18:39:44-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-28T18:39:44-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2026-12-28T18:39:44-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
+2026-12-28T18:39:44-05:00,INFO,"run 2026-12-28 1837: solo lectura por transición 3D; sin capturas de métricas pendientes; 3D guitarra eléctrica (185) enviado 28-dic 18:00 (TT 6b2e9db7f17b1290381ad149, YT 6b32ea6ce7843a80b968b6d7); 4 TikTok 3D programados 29-dic→1-ene (18:00 ET); sin RETRASO/DUPLICADO; YouTube por Studio (operador); weekly DONE"
