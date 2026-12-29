@@ -1,6 +1,6 @@
 # CurioLab Studio 30 — Manifiesto maestro
 
-Actualizado: 2026-12-29T13:39-05:00 (America/New_York) · Costo real: US$0
+Actualizado: 2026-12-29T18:39-05:00 (America/New_York) · Costo real: US$0
 
 ## Estado
 
