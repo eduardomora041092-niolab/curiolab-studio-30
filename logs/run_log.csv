@@ -2831,3 +2831,17 @@ timestamp_local,level,message
 2026-12-29T06:39:52-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
 2026-12-29T06:39:52-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
 2026-12-29T06:39:52-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-29T13:38:46-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-29T13:38:46-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-29T13:38:46-05:00,INFO,"etapa reconcile: PASS ocupados 4/10, crear 0, en espera 0"
+2026-12-29T13:38:46-05:00,INFO,etapa metrics: PASS sin capturas pendientes
+2026-12-29T13:38:50-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-29T13:38:50-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-29T13:38:50-05:00,INFO,"etapa reconcile: PASS ocupados 4/10, crear 0, en espera 0"
+2026-12-29T13:38:55-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-29T13:38:55-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-29T13:38:55-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-29T13:38:55-05:00,INFO,etapa metrics: PASS sin capturas pendientes (metrics-due vacío)
+2026-12-29T13:38:55-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2026-12-29T13:38:55-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
+2026-12-29T13:39:07-05:00,INFO,"run 2026-12-29 1337: solo lectura por transición 3D; reconcile PASS (ocupados 4/10); sin envíos nuevos desde 06:37; sin capturas de métricas pendientes; 4 TikTok 3D programados 29-dic→1-ene 18:00 ET (217 hoy: 6b2e9df0a34c240ddf63e4d8); sin RETRASO/DUPLICADO; YouTube por Studio (operador, no verificable aquí); weekly DONE 2026-12-21"
