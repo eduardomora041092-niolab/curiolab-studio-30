@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:39:09-05:00",
+ "updated": "2026-12-29T06:39:38-05:00",
  "rules": {
   "target_max_s": 33.0,
   "hook_max_words": 12,
@@ -1947,10 +1947,10 @@
    "categoria": "Mecanismo",
    "slot": 1,
    "duration_s": 28.367,
-   "tt_views": 131.0,
+   "tt_views": 134.0,
    "yt_views": null,
-   "tt_avg_watch_s": 17.55,
-   "tt_retention": 0.619,
+   "tt_avg_watch_s": 19.06,
+   "tt_retention": 0.672,
    "comments": 0.0,
    "comment_metrics": 1
   },
