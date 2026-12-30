@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:39:02-05:00",
+ "generated": "2026-12-30T13:39:10-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 3,
@@ -35,16 +35,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20261230T063902_reconcile_4d9e6a78a0f4/",
+   "file": "evidence/buffer/20261230T133910_reconcile_3b416c24ede9/",
    "files": {
-    "account.json": "f22736cc218bbc9f1d226c3dbea5a5191e1a8a40c8760107158ef0eeaf8b3d53",
-    "errors.json": "fe59bfeecb921708b790b9d0d9f8c3839931638a250bede085e646712c51aee4",
-    "open.json": "02689e1c83f45f42a807a3a8c5e7d7cf34a6b8fab27dad79b1fba6ed5fcee5ba",
-    "recent.json": "4d0c96de4c0782672d3f84f90dd19373e9c56995b778e0cf4fc68e1ebedd149c"
+    "account.json": "d9fbb01a1fe30e4e84c6e80c27317324fa34b5c1b9a551feac5e9aab49aff558",
+    "errors.json": "df787cee7ff4b30566d0f3d359e23da915056f4b3c4a6de9ad98816b2f8b7c70",
+    "open.json": "efe29357aa0be2dbd9354406d91495aa7b23913f46720b67ee64f0bfad2158a4",
+    "recent.json": "5b383d1c0a2c9f9bc197c6356a673b98c92c62281cca8f308ae83453e1c538aa"
    },
-   "nonce": "4d9e6a78a0f4",
-   "nonce_issued": "2026-12-30T06:38:22-05:00",
-   "buffer_time": "2026-12-30T06:38:50-05:00",
+   "nonce": "3b416c24ede9",
+   "nonce_issued": "2026-12-30T13:38:34-05:00",
+   "buffer_time": "2026-12-30T13:38:45-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
