@@ -2859,3 +2859,18 @@ timestamp_local,level,message
 2026-12-29T18:39:34-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
 2026-12-29T18:39:34-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
 2026-12-29T18:39:34-05:00,INFO,"run 2026-12-29 1837: solo lectura por transición 3D; reconcile PASS (ocupados 3/10); 18:00 ET enviados: TikTok 6b2e9df0a34c240ddf63e4d8 (https://tiktok.com/@curiolabstudio30/video/7724865771712613645) y YouTube 6b343bca4090099f298f4531 vía network/Studio (https://www.youtube.com/shorts/NRzaEUJe76I); 3 TikTok 3D programados 30-dic→1-ene 18:00 ET; sin RETRASO/DUPLICADO; sin capturas de métricas pendientes; weekly DONE 2026-12-21; nota: instantánea reconcile archivada dos veces (queue ejecutado 2 veces, misma petición b63af9e0a5c7)"
+2026-12-30T06:38:59-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-30T06:38:59-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-30T06:38:59-05:00,INFO,"etapa reconcile: PASS ocupados 3/10, crear 0, en espera 0"
+2026-12-30T06:39:02-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-30T06:39:02-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-30T06:39:02-05:00,INFO,"etapa reconcile: PASS ocupados 3/10, crear 0, en espera 0"
+2026-12-30T06:39:08-05:00,WARN,etapa metrics: PENDING 1 capturas pendientes
+2026-12-30T06:39:16-05:00,INFO,metrics appended for 1 posts
+2026-12-30T06:39:16-05:00,INFO,etapa metrics: PASS 1 posts capturados
+2026-12-30T06:39:16-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-30T06:39:16-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-30T06:39:16-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-30T06:39:16-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2026-12-30T06:39:16-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
+2026-12-30T06:39:32-05:00,INFO,"run 2026-12-30 0637: solo lectura por transición 3D; reconcile PASS (ocupados 3/10); sin envíos nuevos desde 29-dic 18:00; 3 TikTok 3D programados 30-dic→1-ene 18:00 ET; sin RETRASO/DUPLICADO; métricas 166 TT capturadas; weekly DONE 2026-12-21; nota: instantánea reconcile archivada dos veces (queue ejecutado 2 veces, misma petición 4d9e6a78a0f4)"
