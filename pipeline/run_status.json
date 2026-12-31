@@ -1,41 +1,5 @@
 {
- "run_id": "92f756",
- "started": "2026-12-31T06:38:33-05:00",
- "stages": {
-  "reconcile": {
-   "status": "PASS",
-   "msg": "ocupados 2/10, crear 0, en espera 0",
-   "at": "2026-12-31T06:39:21-05:00"
-  },
-  "metrics": {
-   "status": "PASS",
-   "msg": "sin capturas pendientes",
-   "at": "2026-12-31T06:39:26-05:00"
-  },
-  "pre-create": {
-   "status": "SKIP",
-   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
-   "at": "2026-12-31T06:39:31-05:00"
-  },
-  "scheduling": {
-   "status": "SKIP",
-   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
-   "at": "2026-12-31T06:39:31-05:00"
-  },
-  "confirm": {
-   "status": "SKIP",
-   "msg": "transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada",
-   "at": "2026-12-31T06:39:31-05:00"
-  },
-  "production": {
-   "status": "SKIP",
-   "msg": "transición 3D: no se produce catálogo 091-360",
-   "at": "2026-12-31T06:39:31-05:00"
-  },
-  "weekly": {
-   "status": "SKIP",
-   "msg": "DONE 2026-12-21",
-   "at": "2026-12-31T06:39:31-05:00"
-  }
- }
+ "run_id": "0be48c",
+ "started": "2026-12-31T13:38:25-05:00",
+ "stages": {}
 }
