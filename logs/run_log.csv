@@ -2898,3 +2898,13 @@ timestamp_local,level,message
 2026-12-30T18:39:39-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
 2026-12-30T18:39:39-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
 2026-12-30T18:39:53-05:00,INFO,run 2026-12-30 1837: solo lectura por transición 3D; reconcile PASS (ocupados 2/10); publicado 30-dic 18:00 3D «bache» TT 6b2e9e44a5883fe1b1d977e2 y YT 6b358d65ddab61a0f0e828b5 (K_yYv97jnY4); 2 TikTok 3D programados 31-dic y 1-ene 18:00 ET; sin RETRASO/DUPLICADO; sin capturas de métricas pendientes; weekly DONE 2026-12-21
+2026-12-31T06:39:21-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2026-12-31T06:39:21-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2026-12-31T06:39:21-05:00,INFO,"etapa reconcile: PASS ocupados 2/10, crear 0, en espera 0"
+2026-12-31T06:39:26-05:00,INFO,etapa metrics: PASS sin capturas pendientes
+2026-12-31T06:39:31-05:00,INFO,"etapa pre-create: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-31T06:39:31-05:00,INFO,"etapa scheduling: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-31T06:39:31-05:00,INFO,"etapa confirm: SKIP transición 3D activa (config.json transition_3d.enabled=true): ejecución de solo lectura, Buffer no crea nada"
+2026-12-31T06:39:31-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2026-12-31T06:39:31-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
+2026-12-31T06:39:46-05:00,INFO,"run 2026-12-31 0637: solo lectura por transición 3D; reconcile PASS (ocupados 2/10); sin envíos nuevos desde 30-dic 18:00 (TT 6b2e9e44a5883fe1b1d977e2, YT 6b358d65ddab61a0f0e828b5); 2 TikTok 3D programados 31-dic y 1-ene 18:00 ET; sin RETRASO/DUPLICADO; sin capturas de métricas pendientes; weekly DONE 2026-12-21; nota: salidas list_posts guardadas desde el archivo del conector desenvolviendo el array de bloques (bytes de cada bloque intactos)"
