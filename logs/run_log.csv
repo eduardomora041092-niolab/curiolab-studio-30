@@ -2962,3 +2962,16 @@ timestamp_local,level,message
 2027-01-01T18:39:29-05:00,INFO,"etapa scheduling: SKIP transición 3D activa: solo lectura, sin creación"
 2027-01-01T18:39:29-05:00,INFO,"etapa confirm: SKIP transición 3D activa: solo lectura, sin creación"
 2027-01-01T18:39:29-05:00,INFO,"run 2027-01-01 1837: solo lectura por transición 3D; reconcile PASS (ocupados 0/10); enviados 1-ene 18:00: TT 6b2e9ead4e51eb64bf381682 y YT 6b383070e32032aa3c843358 (183 leche, vía network/Studio); lote 3D de siete completado (26-dic a 1-ene); cola de Buffer vacía: sin publicaciones programadas desde el 2-ene; errores antiguos sin cambios (11); sin RETRASO/DUPLICADO; sin capturas de métricas; weekly DONE 2026-12-21; reconcile archivado dos veces por error (183900 y 183904, misma instantánea); fichas editoriales 3D semanales aún no preparadas"
+2027-01-02T06:39:11-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2027-01-02T06:39:11-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2027-01-02T06:39:11-05:00,INFO,"etapa reconcile: PASS ocupados 0/10, crear 0, en espera 0"
+2027-01-02T06:39:14-05:00,WARN,TRANSICIÓN 3D: catálogo anterior archivado; Buffer no crea publicaciones de este catálogo.
+2027-01-02T06:39:14-05:00,WARN,YT DIRECTO: YouTube Studio nativo; Buffer no crea YouTube. El hold anterior se conserva como protección histórica.
+2027-01-02T06:39:14-05:00,INFO,"etapa reconcile: PASS ocupados 0/10, crear 0, en espera 0"
+2027-01-02T06:39:14-05:00,INFO,etapa metrics: PASS sin capturas pendientes
+2027-01-02T06:39:24-05:00,INFO,"etapa pre-create: SKIP transición 3D activa: solo lectura, sin creación"
+2027-01-02T06:39:24-05:00,INFO,"etapa scheduling: SKIP transición 3D activa: solo lectura, sin creación"
+2027-01-02T06:39:24-05:00,INFO,"etapa confirm: SKIP transición 3D activa: solo lectura, sin creación"
+2027-01-02T06:39:24-05:00,INFO,etapa production: SKIP transición 3D: no se produce catálogo 091-360
+2027-01-02T06:39:24-05:00,INFO,etapa weekly: SKIP DONE 2026-12-21
+2027-01-02T06:39:31-05:00,INFO,"run 2027-01-02 0637: solo lectura por transición 3D; reconcile PASS (ocupados 0/10); sin envíos nuevos desde 1-ene 18:00; cola de Buffer vacía (ninguna publicación programada); errores antiguos sin cambios (11); sin RETRASO/DUPLICADO; sin capturas de métricas pendientes; compare-arms 72h: sin diferencia (ya registrado); weekly DONE 2026-12-21; reconcile archivado dos veces (063911 y 063914, misma instantánea); cycle PARCIAL solo por etapas de creación en SKIP; fichas editoriales 3D semanales aún no preparadas"

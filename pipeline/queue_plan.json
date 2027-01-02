@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:39:04-05:00",
+ "generated": "2027-01-02T06:39:14-05:00",
  "limit": 10,
  "safety_margin": 1,
  "occupied": 0,
@@ -9,7 +9,7 @@
    "channelId": "6ad73b1a778b240e2f677dbf",
    "platform": "youtube",
    "scheduled": 0,
-   "sent": 1,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   },
@@ -17,7 +17,7 @@
    "channelId": "6ad739bd778b240e2f677654",
    "platform": "tiktok",
    "scheduled": 0,
-   "sent": 1,
+   "sent": 0,
    "limit": null,
    "isAtLimit": null
   }
@@ -35,16 +35,16 @@
  ],
  "snapshots": [
   {
-   "file": "evidence/buffer/20270101T183904_reconcile_0d810abebbc9/",
+   "file": "evidence/buffer/20270102T063914_reconcile_e7202ca66611/",
    "files": {
-    "account.json": "93bc3ab2420c85f07e22d197728dc6ed8d48573cc054cdd260425cfe61bea04e",
-    "errors.json": "5b6f210fc8838a2b3b52b02072258206e14d875e313aae4fa868ef638571ce7c",
-    "open.json": "e0011127d8fb60de59149eee0ea1c16518a723c3a6e93d5dc8536edb7e411b0f",
-    "recent.json": "b942ca81f3df6a704e25c47eba49dfb52520d72fa611626ad93500fedebf30ee"
+    "account.json": "544d566202b6d09d7edb2253e2f81fb4370da222855679242ef57bb55b69e49b",
+    "errors.json": "63964dc9210fd4e8d8d0205205e05a0843f76e12504ca05422ddc0daa8128f75",
+    "open.json": "b461520cb8763bee217e4f8e519401571bddebcb0d1aac664721f1ed31e489db",
+    "recent.json": "0278ac86f5b89b1d7613c67231aba522a4420cde35dbcbb2fbe193adeba2b60c"
    },
-   "nonce": "0d810abebbc9",
-   "nonce_issued": "2027-01-01T18:38:19-05:00",
-   "buffer_time": "2027-01-01T18:38:33-05:00",
+   "nonce": "e7202ca66611",
+   "nonce_issued": "2027-01-02T06:38:36-05:00",
+   "buffer_time": "2027-01-02T06:39:02-05:00",
    "source": "mcp",
    "pages": {
     "open": 1,
